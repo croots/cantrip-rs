@@ -3,7 +3,7 @@
 The engine still lacks about 19,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 22 December 2026, from `main` at `28ef216b8a`. Claims are made on [the sprint issue](ISSUE): **the comments there are always newer than the tables here.**
+Lists made on 22 December 2026, from `main` at `28ef216b8a`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
@@ -22,7 +22,7 @@ Lists made on 22 December 2026, from `main` at `28ef216b8a`. Claims are made on 
 
 ## Claim a cluster
 
-1. **Choose** a cluster marked `open` in [the tables](#the-clusters), and look through the comments on [the sprint issue](ISSUE) for
+1. **Choose** a cluster marked `open` in [the tables](#the-clusters), and look through the comments on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406) for
    anyone who took it since. For a first one, take a small cluster with few "harder" cards and none that wait on the engine.
    A cluster of more than about 60 cards is claimed one batch at a time (`M001-03`); the batches are in the cluster's file.
 2. **Comment** on the sprint issue: `Claiming F112` (or `Claiming M001-03`). If two people claim the same one, the earlier comment has it.
