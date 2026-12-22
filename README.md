@@ -185,11 +185,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M040](clusters/M040.md) | Cascade, discover, miracle | 1 | 0 | 1 | 0 | leftovers |
 | M041 | Split cards | 44 | – | – | – | **taken** (PR #4382) |
 | [M042](clusters/M042.md) | Amass | 2 | 1 | 1 | 0 | leftovers |
-| M043 | Converge, sunburst, adamant | 43 | – | – | – | **taken** (issue #4368) |
+| M043 | Converge, sunburst, adamant | 43 | – | – | – | **taken** (PR #4408) |
 | M044 | Bestow | 0 | 0 | 0 | 0 | done |
 | [M045](clusters/M045.md) | Foretell | 2 | 0 | 2 | 0 | leftovers |
 | [M046](clusters/M046.md) | Living weapon, For Mirrodin!, reconfigure | 1 | 1 | 0 | 0 | leftovers |
-| M047 | Morbid and revolt | 37 | – | – | – | **taken** (issue #4366) |
+| M047 | Morbid and revolt | 37 | – | – | – | **taken** (PR #4407) |
 | [M048](clusters/M048.md) | Fuse and aftermath split cards | 1 | 1 | 0 | 0 | leftovers |
 | [M049](clusters/M049.md) | Venture into the dungeon | 37 | 0 | 0 | 37 (Venture into the dungeon) | open |
 | M050 | Buyback | 0 | 0 | 0 | 0 | done |
@@ -200,7 +200,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M055](clusters/M055.md) | Daybound | 1 | 0 | 1 | 0 | leftovers |
 | M056 | Mutate | 32 | – | – | – | **taken** (issue #4376) |
 | [M057](clusters/M057.md) | Constellation | 1 | 1 | 0 | 0 | leftovers |
-| M058 | Exert | 31 | – | – | – | **taken** (issue #4375) |
+| M058 | Exert | 31 | – | – | – | **taken** (PR #4409) |
 | [M059](clusters/M059.md) | Afterlife, afflict, soulshift, haunt | 31 | 0 | 20 | 11 (Afterlife) | open |
 | M060 | Clash and kinship | 29 | – | – | – | **taken** (issue #4401) |
 | M061 | Rebound | 0 | 0 | 0 | 0 | done |
