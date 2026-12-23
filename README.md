@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 1,966 |
-| **Free to claim** | **16,597 in 277 clusters** |
+| In an open pull request, or being written now | 2,120 |
+| **Free to claim** | **16,443 in 272 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -225,10 +225,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M080 | Classes and Cases | 17 | – | – | – | **taken** (PR #4468) |
 | M081 | Embalm, eternalize, scavenge | 0 | 0 | 0 | 0 | done |
 | M082 | Awaken | 15 | – | – | – | **taken** (issue #4488) |
-| [M083](clusters/M083.md) | Explore | 15 | 12 | 3 | 0 | open |
-| [M084](clusters/M084.md) | Boast | 15 | 11 | 4 | 0 | open |
+| M083 | Explore | 15 | – | – | – | **taken** (issue #4513) |
+| M084 | Boast | 15 | – | – | – | **taken** (issue #4514) |
 | [M085](clusters/M085.md) | Meld pairs | 15 | 9 | 6 | 0 | open |
-| M086 | Umbra armor | 15 | – | – | – | **taken** (issue #4489) |
+| M086 | Umbra armor | 15 | – | – | – | **taken** (PR #4516) |
 | [M087](clusters/M087.md) | Transformers: living metal, convert | 14 | 0 | 0 | 14 (Convert, Living metal, More Than Meets the Eye) | open |
 | [M088](clusters/M088.md) | Prototype | 13 | 11 | 2 | 0 | open |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
@@ -329,7 +329,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F085](clusters/F085.md) | Creatures: library and graveyard order | 46 | 27 | 19 | 0 | open |
 | [F086](clusters/F086.md) | Creatures: look at or play cards from the library top, when it enters | 47 | 42 | 5 | 0 | open |
 | [F087](clusters/F087.md) | Creatures: stop or force attacks, blocks, spells, activated | 46 | 43 | 3 | 0 | open |
-| [F088](clusters/F088.md) | Creatures: gain life, mixed timing | 46 | 34 | 12 | 0 | open |
+| F088 | Creatures: gain life, mixed timing | 46 | – | – | – | **taken** (issue #4515) |
 | [F089](clusters/F089.md) | Enchantments: create tokens, on other triggers | 46 | 34 | 12 | 0 | open |
 | [F090](clusters/F090.md) | Creatures: return cards from graveyard to hand or library, when it enters | 45 | 44 | 1 | 0 | open |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
@@ -343,13 +343,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (issue #4478) |
 | [F100](clusters/F100.md) | Creatures: put or move counters, in combat | 41 | 27 | 14 | 0 | open |
 | F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (issue #4508) |
-| [F102](clusters/F102.md) | Creatures: pump one creature, in combat | 40 | 34 | 6 | 0 | open |
+| F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (issue #4511) |
 | [F103](clusters/F103.md) | Spells: Unusual effects | 40 | 22 | 18 | 0 | open |
 | [F104](clusters/F104.md) | Enchantments: draw cards, on other triggers | 40 | 30 | 10 | 0 | open |
 | [F105](clusters/F105.md) | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | 30 | 9 | 0 | open |
 | [F106](clusters/F106.md) | Creatures: tap, untap, freeze, on other triggers | 39 | 30 | 9 | 0 | open |
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
-| [F108](clusters/F108.md) | Creatures: fight or bite | 38 | 32 | 6 | 0 | open |
+| F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (issue #4512) |
 | [F109](clusters/F109.md) | Creatures: search a library, mixed timing | 38 | 30 | 8 | 0 | open |
 | [F110](clusters/F110.md) | Creatures: grant abilities, on other triggers | 38 | 29 | 9 | 0 | open |
 | F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
@@ -384,7 +384,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 30 | – | – | – | **taken** (issue #4465) |
 | F141 | Creatures: draw then discard (loot, rummage, wheel) | 30 | – | – | – | **taken** (PR #4475) |
 | F142 | Enchantments: gain life | 30 | – | – | – | **taken** (PR #4493) |
-| F143 | Creatures: create tokens, mixed timing | 30 | – | – | – | **taken** (issue #4462) |
+| F143 | Creatures: create tokens, mixed timing | 30 | – | – | – | **taken** (PR #4517) |
 | F144 | Creatures: make a player sacrifice, on other triggers | 30 | – | – | – | **taken** (PR #4492) |
 | [F145](clusters/F145.md) | Creatures: grant abilities, in combat | 29 | 23 | 6 | 0 | open |
 | [F146](clusters/F146.md) | Creatures: change combat rules, mixed timing | 29 | 15 | 14 | 0 | open |
@@ -411,7 +411,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F167 | Enchantments: prevent or redirect damage | 26 | – | – | – | **taken** (issue #4479) |
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
 | [F169](clusters/F169.md) | Artifacts: draw cards, mixed timing | 26 | 14 | 12 | 0 | open |
-| F170 | Artifacts: gain life | 26 | – | – | – | **taken** (issue #4483) |
+| F170 | Artifacts: gain life | 26 | – | – | – | **taken** (PR #4518) |
 | [F171](clusters/F171.md) | Enchantments: deal damage, mixed timing | 26 | 11 | 15 | 0 | open |
 | [F172](clusters/F172.md) | Spells: Exile and return (flicker) | 25 | 19 | 6 | 0 | open |
 | [F173](clusters/F173.md) | Creatures: look at or play cards from the library top, always on | 24 | 18 | 6 | 0 | open |
