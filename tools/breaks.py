@@ -49,15 +49,18 @@ def auto(card):
             out.append((j, 0, len(src), json.dumps(d, ensure_ascii=False, indent=2) + "\n", f"keyword {k} removed"))
     return out
 plan = {c: [] for c in a.cards}
-bad = []
+bad = []; skipped = set()
 if a.manual and os.path.exists(a.manual):
     for b in json.load(open(a.manual, encoding="utf-8")):
-        if b.get("card") not in plan: continue
+        c = next((c for c in plan if stem(c.split(" // ")[0]) == stem((b.get("card") or "").split(" // ")[0])), None)
+        if c is None: skipped.add(b.get("card")); continue
+        b["card"] = c
         p = os.path.join(R, b["in"]) if b.get("in") else CD + stem(b["card"]) + ".rs"
         src = rd(p) if os.path.exists(p) else ""
         if src.count(b["old"]) != 1:
             bad.append(f"NOT MADE {b['card']}: {b['what']} (old text found {src.count(b['old'])} times in {os.path.relpath(p, R)})"); continue
         s = src.index(b["old"]); plan[b["card"]].append((p, s, s + len(b["old"]), b["new"], "MANUAL " + b["what"]))
+if skipped: print("SKIPPED manual breaks of cards not in this run:", ", ".join(sorted(map(str, skipped))))
 for c in plan: plan[c] += auto(c)
 # rounds: at most one break a card, no file twice, shared files and JSON apart
 rounds = []
@@ -86,10 +89,20 @@ def build():
     r = subprocess.run(["cargo", "build", "-q", "--profile", "mutate", "-p", "cantrip-script", "--bin", "corpus", "-j", a.jobs],
                        cwd=R, capture_output=True, text=True, env=env)
     return r.returncode == 0, r.stderr
+class Stopped(str): pass  # the runner stopped before it played: nothing was judged, so it is never "no failure"
 def play(c):
-    try: o = subprocess.run([R + "/target/mutate/corpus" + EXE, "--card", c, "--brief"], cwd=R, capture_output=True, text=True, env=env, timeout=240).stdout
+    try: r = subprocess.run([R + "/target/mutate/corpus" + EXE, "--card", c, "--brief"], cwd=R, capture_output=True, text=True, env=env, timeout=240)
     except subprocess.TimeoutExpired: return ["(did not finish)"]
-    return [l.split()[1].rstrip(":") for l in o.splitlines() if l.strip().startswith("FAIL")]
+    f = [l.split()[1].rstrip(":") for l in r.stdout.splitlines() if l.strip().startswith("FAIL")]
+    if f: return f
+    needs = [l.strip() for l in r.stdout.splitlines() if l.strip().startswith("needs ")]
+    if needs: return [Stopped("(not played: " + needs[0] + ")")]
+    if r.returncode:
+        err = [l.strip() for l in r.stderr.splitlines() if l.strip() and not l.startswith("note:")]
+        i = next((i for i, l in enumerate(err) if "panicked at" in l), None)
+        why = " ".join(err[i:i + 2]) if i is not None else (err or r.stdout.strip().splitlines() or ["no output"])[-1]
+        return [Stopped(f"(runner stopped, rc {r.returncode}: {why[:200]})")]
+    return []
 res = {c: [] for c in a.cards}
 def run(rnd):
     keep = {b[0]: rd(b[0]) for _, b in rnd}
@@ -98,11 +111,16 @@ def run(rnd):
             t = keep[b[0]]; wr(b[0], t[:b[1]] + b[3] + t[b[2]:])
         ok, err = build()
         if ok:
-            for c, b in rnd:
-                f = [x for x in play(c) if x not in base[c]]
+            got = {c: play(c) for c, _ in rnd}
+            # one card's break can stop the runner for every card of the build (a name defined twice): each is then built alone
+            split = len(rnd) > 1 and any(isinstance(x, Stopped) and x not in base[c] for c, f in got.items() for x in f)
+            for c, b in rnd if not split else []:
+                f = [x for x in got[c] if x not in base[c]]
                 res[c].append((("caught", f[0]) if f else ("SURVIVED", ""), b[4]))
     finally:
         for p, t in keep.items(): wr(p, t)
+    if ok and split:
+        run(rnd[:len(rnd) // 2]); run(rnd[len(rnd) // 2:])
     if not ok:
         if len(rnd) == 1: res[rnd[0][0]].append((("NO BUILD", (re.search(r"error[^\n]*", err) or [""])[0][:120]), rnd[0][1][4]))
         else: run(rnd[:len(rnd) // 2]); run(rnd[len(rnd) // 2:])
@@ -110,6 +128,7 @@ ok, err = build()
 if not ok: sys.exit("BUILD FAILED before any break:\n" + err[-3000:])
 base = {c: play(c) for c in a.cards}
 for c, f in base.items():
+    if any("panicked at" in x for x in f if isinstance(x, Stopped)): sys.exit(f"BUILD FAILED before any break: {c}: {f[0]}")
     if f: print(f"WARNING {c}: already failing with no break: {f}")
 for r in rounds: run(r)
 build()

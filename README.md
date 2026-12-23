@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 1,668 |
-| In an open pull request, or being written now | 1,411 |
-| **Free to claim** | **17,657 in 309 clusters** |
+| In an open pull request, or being written now | 1,443 |
+| **Free to claim** | **17,625 in 308 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -119,7 +119,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T019](clusters/T019.md) | Tribal: Wizard | 53 | 41 | 12 | 0 | open |
 | T020 | Tribal: Merfolk | 0 | 0 | 0 | 0 | done |
 | [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 46 | 33 | 13 | 0 | open |
-| [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 45 | 35 | 10 | 0 | open |
+| [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 44 | 35 | 9 | 0 | open |
 | [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 43 | 31 | 12 | 0 | open |
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 41 | 26 | 15 | 0 | open |
 | [T025](clusters/T025.md) | Tribal: Knight | 40 | 34 | 6 | 0 | open |
@@ -207,7 +207,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M062 | Splice | 0 | 0 | 0 | 0 | done |
 | [M063](clusters/M063.md) | Doctor's companion | 27 | 0 | 0 | 27 (Doctor's companion, Partner with) | open |
 | M064 | Populate | 26 | – | – | – | **taken** (issue #4392) |
-| M065 | Soulshift | 26 | – | – | – | **taken** (issue #4402) |
+| M065 | Soulshift | 26 | – | – | – | **taken** (PR #4427) |
 | M066 | Choose a background | 25 | – | – | – | **taken** (issue #4378) |
 | [M067](clusters/M067.md) | Encore | 25 | 0 | 0 | 25 (Encore) | open |
 | M068 | Disturb | 25 | – | – | – | **taken** (issue #4400) |
@@ -215,11 +215,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M070 | Level Up | 0 | 0 | 0 | 0 | done |
 | [M071](clusters/M071.md) | Soulbond | 1 | 1 | 0 | 0 | leftovers |
 | [M072](clusters/M072.md) | Incubate | 21 | 8 | 13 | 0 | open |
-| M073 | Evoke | 20 | – | – | – | **taken** (issue #4383) |
+| M073 | Evoke | 20 | – | – | – | **taken** (PR #4426) |
 | [M074](clusters/M074.md) | Split second | 1 | 1 | 0 | 0 | leftovers |
 | M075 | Traps | 19 | – | – | – | **taken** (PR #4420) |
 | M076 | Backup | 0 | 0 | 0 | 0 | done |
-| M077 | Connive | 17 | – | – | – | **taken** (issue #4389) |
+| M077 | Connive | 17 | – | – | – | **taken** (PR #4425) |
 | M078 | Enrage | 17 | – | – | – | **taken** (PR #4410) |
 | M079 | Ninjutsu | 17 | – | – | – | **taken** (PR #4414) |
 | M080 | Classes and Cases | 17 | – | – | – | **taken** (issue #4390) |
@@ -374,7 +374,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
 | [F131](clusters/F131.md) | Spells: Add mana | 32 | 28 | 4 | 0 | open |
 | F132 | Creatures: buff a group, activated | 31 | – | – | – | **taken** (issue #4419) |
-| [F133](clusters/F133.md) | Creatures: prevent or redirect damage, always on | 32 | 25 | 7 | 0 | open |
+| [F133](clusters/F133.md) | Creatures: prevent or redirect damage, always on | 31 | 24 | 7 | 0 | open |
 | [F134](clusters/F134.md) | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | 29 | 3 | 0 | open |
 | [F135](clusters/F135.md) | Creatures: copy spells, permanents, tokens, mixed timing | 32 | 17 | 15 | 0 | open |
 | [F136](clusters/F136.md) | Artifacts: tap, untap, freeze | 31 | 27 | 4 | 0 | open |
@@ -391,7 +391,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F147](clusters/F147.md) | Enchantments: deal damage, activated | 29 | 25 | 4 | 0 | open |
 | [F148](clusters/F148.md) | Creatures: gain life, activated | 29 | 25 | 4 | 0 | open |
 | [F149](clusters/F149.md) | Creatures: scry and surveil | 29 | 26 | 3 | 0 | open |
-| [F150](clusters/F150.md) | Creatures: buff a group, in combat | 29 | 26 | 3 | 0 | open |
+| F150 | Creatures: buff a group, in combat | 29 | – | – | – | **taken** (issue #4424) |
 | [F151](clusters/F151.md) | Creatures: unusual effects, activated | 27 | 16 | 11 | 0 | open |
 | [F152](clusters/F152.md) | Creatures: put cards from hand onto the battlefield | 28 | 23 | 5 | 0 | open |
 | [F153](clusters/F153.md) | Enchantments: unusual effects | 28 | 13 | 15 | 0 | open |
@@ -449,7 +449,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F205](clusters/F205.md) | Enchantments: affect every creature or permanent at once | 20 | 11 | 9 | 0 | open |
 | [F206](clusters/F206.md) | Creatures: put or move counters, on damage | 20 | 14 | 6 | 0 | open |
 | [F207](clusters/F207.md) | Enchantments: create tokens, activated | 20 | 14 | 6 | 0 | open |
-| [F208](clusters/F208.md) | Creatures: return creatures from graveyard to battlefield, on other triggers | 20 | 14 | 6 | 0 | open |
+| [F208](clusters/F208.md) | Creatures: return creatures from graveyard to battlefield, on other triggers | 19 | 14 | 5 | 0 | open |
 | F209 | Artifacts: search a library | 0 | 0 | 0 | 0 | done |
 | [F210](clusters/F210.md) | Creatures: destroy or exile one target, always on | 20 | 15 | 5 | 0 | open |
 | [F211](clusters/F211.md) | Creatures: destroy or exile one target, when it dies | 20 | 18 | 2 | 0 | open |
