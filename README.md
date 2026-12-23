@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 1,037 |
-| **Free to claim** | **17,526 in 311 clusters** |
+| In an open pull request, or being written now | 1,123 |
+| **Free to claim** | **17,440 in 308 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -171,7 +171,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M026](clusters/M026.md) | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 82 | 54 | 28 | 0 | open |
 | [M027](clusters/M027.md) | Prowl, freerunning, spectacle, surge (alternative costs) | 2 | 1 | 1 | 0 | leftovers |
 | M028 | Time counters: suspend, time travel | 0 | 0 | 0 | 0 | done |
-| M029 | Goad | 68 | – | – | – | **taken** (issue #4356) |
+| M029 | Goad | 68 | – | – | – | **taken** (PR #4441) |
 | [M030](clusters/M030.md) | Cast from graveyard: retrace, escape, jump-start, dredge, recover | 1 | 0 | 1 | 0 | leftovers |
 | M031 | Evasion keywords: shadow, horsemanship, skulk, unleash, riot | 0 | 0 | 0 | 0 | done |
 | M032 | Monarch and initiative | 0 | 0 | 0 | 0 | done |
@@ -194,24 +194,24 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M049](clusters/M049.md) | Venture into the dungeon | 37 | 0 | 0 | 37 (Venture into the dungeon) | open |
 | M050 | Buyback | 0 | 0 | 0 | 0 | done |
 | M051 | Bushido | 36 | – | – | – | **taken** (issue #4399) |
-| M052 | The Ring tempts you | 35 | – | – | – | **taken** (issue #4374) |
-| M053 | Battles (Sieges) | 34 | – | – | – | **taken** (issue #4377) |
+| M052 | The Ring tempts you | 35 | – | – | – | **taken** (PR #4433) |
+| M053 | Battles (Sieges) | 34 | – | – | – | **taken** (PR #4438) |
 | M054 | Persist, undying, wither | 0 | 0 | 0 | 0 | done |
 | [M055](clusters/M055.md) | Daybound | 1 | 0 | 1 | 0 | leftovers |
 | M056 | Mutate | 0 | 0 | 0 | 0 | done |
 | [M057](clusters/M057.md) | Constellation | 1 | 1 | 0 | 0 | leftovers |
 | M058 | Exert | 0 | 0 | 0 | 0 | done |
 | [M059](clusters/M059.md) | Afterlife, afflict, soulshift, haunt | 31 | 0 | 20 | 11 (Afterlife) | open |
-| M060 | Clash and kinship | 29 | – | – | – | **taken** (issue #4401) |
+| M060 | Clash and kinship | 29 | – | – | – | **taken** (PR #4440) |
 | M061 | Rebound | 0 | 0 | 0 | 0 | done |
 | M062 | Splice | 0 | 0 | 0 | 0 | done |
 | [M063](clusters/M063.md) | Doctor's companion | 27 | 0 | 0 | 27 (Doctor's companion, Partner with) | open |
-| M064 | Populate | 26 | – | – | – | **taken** (issue #4392) |
+| M064 | Populate | 26 | – | – | – | **taken** (PR #4439) |
 | M065 | Soulshift | 26 | – | – | – | **taken** (PR #4427) |
-| M066 | Choose a background | 25 | – | – | – | **taken** (issue #4378) |
-| [M067](clusters/M067.md) | Encore | 25 | 0 | 0 | 25 (Encore) | open |
+| M066 | Choose a background | 25 | – | – | – | **taken** (PR #4435) |
+| M067 | Encore | 25 | – | – | – | **taken** (issue #4442) |
 | M068 | Disturb | 25 | – | – | – | **taken** (issue #4400) |
-| M069 | Exploit | 23 | – | – | – | **taken** (issue #4391) |
+| M069 | Exploit | 23 | – | – | – | **taken** (PR #4434) |
 | M070 | Level Up | 0 | 0 | 0 | 0 | done |
 | [M071](clusters/M071.md) | Soulbond | 1 | 1 | 0 | 0 | leftovers |
 | [M072](clusters/M072.md) | Incubate | 21 | 8 | 13 | 0 | open |
@@ -336,7 +336,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (issue #4418) |
 | [F093](clusters/F093.md) | Creatures: tap, untap, freeze, in combat | 43 | 30 | 13 | 0 | open |
 | F094 | Creatures: counter spells | 43 | – | – | – | **taken** (issue #4430) |
-| F095 | Creatures: regenerate | 42 | – | – | – | **taken** (issue #4397) |
+| F095 | Creatures: regenerate | 42 | – | – | – | **taken** (PR #4437) |
 | F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (issue #4396) |
 | F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (issue #4395) |
 | F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (issue #4398) |
@@ -357,7 +357,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F113](clusters/F113.md) | Artifacts: create tokens | 37 | 27 | 10 | 0 | open |
 | [F114](clusters/F114.md) | Enchantments: put or move counters, on other triggers | 29 | 14 | 15 | 0 | open |
 | [F115](clusters/F115.md) | Creatures: add mana, activated | 1 | 1 | 0 | 0 | leftovers |
-| F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (issue #4393) |
+| F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (PR #4436) |
 | F117 | Creatures: animate or change types and colours, in combat | 37 | – | – | – | **taken** (issue #4417) |
 | [F118](clusters/F118.md) | Creatures: mixed small effects | 35 | 21 | 14 | 0 | open |
 | [F119](clusters/F119.md) | Creatures: draw cards, in combat | 34 | 19 | 15 | 0 | open |
@@ -377,12 +377,12 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F133](clusters/F133.md) | Creatures: prevent or redirect damage, always on | 31 | 24 | 7 | 0 | open |
 | F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (issue #4428) |
 | [F135](clusters/F135.md) | Creatures: copy spells, permanents, tokens, mixed timing | 32 | 17 | 15 | 0 | open |
-| [F136](clusters/F136.md) | Artifacts: tap, untap, freeze | 31 | 27 | 4 | 0 | open |
+| F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (issue #4431) |
 | [F137](clusters/F137.md) | Creatures: destroy or exile one target, in combat | 31 | 26 | 5 | 0 | open |
 | [F138](clusters/F138.md) | Creatures: copy spells, permanents, tokens, activated | 31 | 24 | 7 | 0 | open |
 | F139 | Creatures: search a library, activated | 29 | – | – | – | **taken** (issue #4394) |
 | [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 31 | 23 | 8 | 0 | open |
-| [F141](clusters/F141.md) | Creatures: draw then discard (loot, rummage, wheel) | 30 | 27 | 3 | 0 | open |
+| F141 | Creatures: draw then discard (loot, rummage, wheel) | 30 | – | – | – | **taken** (issue #4432) |
 | [F142](clusters/F142.md) | Enchantments: gain life | 30 | 21 | 9 | 0 | open |
 | [F143](clusters/F143.md) | Creatures: create tokens, mixed timing | 30 | 21 | 9 | 0 | open |
 | [F144](clusters/F144.md) | Creatures: make a player sacrifice, on other triggers | 30 | 25 | 5 | 0 | open |
