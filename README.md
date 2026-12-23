@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,424 |
-| **Free to claim** | **16,139 in 263 clusters** |
+| In an open pull request, or being written now | 2,532 |
+| **Free to claim** | **16,031 in 259 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -191,7 +191,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M046](clusters/M046.md) | Living weapon, For Mirrodin!, reconfigure | 1 | 1 | 0 | 0 | leftovers |
 | [M047](clusters/M047.md) | Morbid and revolt | 1 | 1 | 0 | 0 | leftovers |
 | [M048](clusters/M048.md) | Fuse and aftermath split cards | 1 | 1 | 0 | 0 | leftovers |
-| M049 | Venture into the dungeon | 37 | – | – | – | **taken** (issue #4490) |
+| M049 | Venture into the dungeon | 37 | – | – | – | **taken** (PR #4541) |
 | M050 | Buyback | 0 | 0 | 0 | 0 | done |
 | M051 | Bushido | 36 | – | – | – | **taken** (PR #4449) |
 | M052 | The Ring tempts you | 35 | – | – | – | **taken** (PR #4433) |
@@ -225,18 +225,18 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M080 | Classes and Cases | 17 | – | – | – | **taken** (PR #4468) |
 | M081 | Embalm, eternalize, scavenge | 0 | 0 | 0 | 0 | done |
 | M082 | Awaken | 15 | – | – | – | **taken** (PR #4521) |
-| M083 | Explore | 15 | – | – | – | **taken** (issue #4513) |
+| M083 | Explore | 15 | – | – | – | **taken** (PR #4546) |
 | M084 | Boast | 15 | – | – | – | **taken** (issue #4514) |
 | M085 | Meld pairs | 15 | – | – | – | **taken** (issue #4529) |
 | M086 | Umbra armor | 15 | – | – | – | **taken** (PR #4516) |
 | [M087](clusters/M087.md) | Transformers: living metal, convert | 14 | 0 | 0 | 14 (Convert, Living metal, More Than Meets the Eye) | open |
 | M088 | Prototype | 13 | – | – | – | **taken** (issue #4530) |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
-| [M090](clusters/M090.md) | One-off mechanics | 13 | 4 | 9 | 0 | open |
+| M090 | One-off mechanics | 13 | – | – | – | **taken** (issue #4538) |
 | [M091](clusters/M091.md) | Champion | 12 | 0 | 12 | 0 | open |
 | [M092](clusters/M092.md) | Detain | 12 | 0 | 12 | 0 | open |
 | M093 | Extort | 8 | – | – | – | **taken** (issue #4531) |
-| [M094](clusters/M094.md) | Read Ahead | 8 | 4 | 4 | 0 | open |
+| M094 | Read Ahead | 8 | – | – | – | **taken** (issue #4539) |
 
 ### Function
 
@@ -330,7 +330,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F086 | Creatures: look at or play cards from the library top, when it enters | 47 | – | – | – | **taken** (issue #4527) |
 | F087 | Creatures: stop or force attacks, blocks, spells, activated | 46 | – | – | – | **taken** (issue #4528) |
 | F088 | Creatures: gain life, mixed timing | 46 | – | – | – | **taken** (issue #4515) |
-| [F089](clusters/F089.md) | Enchantments: create tokens, on other triggers | 46 | 34 | 12 | 0 | open |
+| F089 | Enchantments: create tokens, on other triggers | 46 | – | – | – | **taken** (issue #4536) |
 | F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (issue #4526) |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
 | F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (PR #4461) |
@@ -341,7 +341,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (PR #4457) |
 | F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (PR #4447) |
 | F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (issue #4478) |
-| [F100](clusters/F100.md) | Creatures: put or move counters, in combat | 41 | 27 | 14 | 0 | open |
+| F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (issue #4537) |
 | F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (issue #4508) |
 | F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (issue #4511) |
 | [F103](clusters/F103.md) | Spells: Unusual effects | 40 | 22 | 18 | 0 | open |
@@ -427,18 +427,18 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F183](clusters/F183.md) | Creatures: look at or play cards from the library top, mixed timing | 24 | 20 | 4 | 0 | open |
 | F184 | Creatures: mill and graveyard hate, when it enters | 0 | 0 | 0 | 0 | done |
 | [F185](clusters/F185.md) | Creatures: animate or change types and colours, mixed timing | 24 | 18 | 6 | 0 | open |
-| F186 | Creatures: discard and hand attack, activated | 24 | – | – | – | **taken** (issue #4496) |
+| F186 | Creatures: discard and hand attack, activated | 24 | – | – | – | **taken** (PR #4540) |
 | F187 | Artifacts: destroy or exile one target | 24 | – | – | – | **taken** (issue #4497) |
 | [F188](clusters/F188.md) | Creatures: buff a group, mixed timing | 23 | 19 | 4 | 0 | open |
 | F189 | Spells: Draw then discard (loot, rummage, wheel) | 0 | 0 | 0 | 0 | done |
 | [F190](clusters/F190.md) | Creatures: deal damage, always on | 23 | 18 | 5 | 0 | open |
 | [F191](clusters/F191.md) | Artifacts: affect every creature or permanent at once | 23 | 14 | 9 | 0 | open |
-| F192 | Creatures: make a player sacrifice, when it enters | 23 | – | – | – | **taken** (issue #4502) |
+| F192 | Creatures: make a player sacrifice, when it enters | 23 | – | – | – | **taken** (PR #4545) |
 | [F193](clusters/F193.md) | Enchantments: copy spells, permanents, tokens | 22 | 14 | 8 | 0 | open |
 | [F194](clusters/F194.md) | Enchantments: pump one creature | 22 | 18 | 4 | 0 | open |
 | [F195](clusters/F195.md) | Creatures: return cards from graveyard to hand or library, mixed timing | 22 | 19 | 3 | 0 | open |
 | [F196](clusters/F196.md) | Creatures: affect every creature or permanent at once, when it enters | 22 | 15 | 7 | 0 | open |
-| F197 | Creatures: when spells can be cast, how permanents enter | 22 | – | – | – | **taken** (issue #4503) |
+| F197 | Creatures: when spells can be cast, how permanents enter | 22 | – | – | – | **taken** (PR #4542) |
 | [F198](clusters/F198.md) | Artifacts: animate or change types and colours | 22 | 11 | 11 | 0 | open |
 | [F199](clusters/F199.md) | Creatures: doubling and replacement effects | 22 | 10 | 12 | 0 | open |
 | [F200](clusters/F200.md) | Creatures: exile and return (flicker) | 21 | 17 | 4 | 0 | open |
@@ -452,13 +452,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F208](clusters/F208.md) | Creatures: return creatures from graveyard to battlefield, on other triggers | 19 | 14 | 5 | 0 | open |
 | F209 | Artifacts: search a library | 0 | 0 | 0 | 0 | done |
 | [F210](clusters/F210.md) | Creatures: destroy or exile one target, always on | 20 | 15 | 5 | 0 | open |
-| F211 | Creatures: destroy or exile one target, when it dies | 20 | – | – | – | **taken** (issue #4504) |
+| F211 | Creatures: destroy or exile one target, when it dies | 20 | – | – | – | **taken** (PR #4544) |
 | [F212](clusters/F212.md) | Creatures: put or move counters, when it dies | 1 | 0 | 1 | 0 | leftovers |
 | [F213](clusters/F213.md) | Enchantments: discard and hand attack | 19 | 13 | 6 | 0 | open |
 | [F214](clusters/F214.md) | Creatures: copy spells, permanents, tokens, always on | 19 | 16 | 3 | 0 | open |
 | [F215](clusters/F215.md) | Artifacts: grant abilities | 19 | 9 | 10 | 0 | open |
 | [F216](clusters/F216.md) | Spells: Grant abilities | 1 | 0 | 1 | 0 | leftovers |
-| F217 | Lands: creature lands | 19 | – | – | – | **taken** (issue #4505) |
+| F217 | Lands: creature lands | 19 | – | – | – | **taken** (PR #4543) |
 | [F218](clusters/F218.md) | Creatures: add mana, on other triggers | 19 | 15 | 4 | 0 | open |
 | [F219](clusters/F219.md) | Vanilla and keyword-only | 2 | 2 | 0 | 0 | leftovers |
 | [F220](clusters/F220.md) | Creatures: look at or play cards from the library top, on damage | 18 | 16 | 2 | 0 | open |
