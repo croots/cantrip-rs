@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 1,925 |
-| **Free to claim** | **16,638 in 278 clusters** |
+| In an open pull request, or being written now | 1,966 |
+| **Free to claim** | **16,597 in 277 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -342,7 +342,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (PR #4447) |
 | F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (issue #4478) |
 | [F100](clusters/F100.md) | Creatures: put or move counters, in combat | 41 | 27 | 14 | 0 | open |
-| [F101](clusters/F101.md) | Creatures: draw cards, when it enters | 41 | 34 | 7 | 0 | open |
+| F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (issue #4508) |
 | [F102](clusters/F102.md) | Creatures: pump one creature, in combat | 40 | 34 | 6 | 0 | open |
 | [F103](clusters/F103.md) | Spells: Unusual effects | 40 | 22 | 18 | 0 | open |
 | [F104](clusters/F104.md) | Enchantments: draw cards, on other triggers | 40 | 30 | 10 | 0 | open |
@@ -388,7 +388,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F144 | Creatures: make a player sacrifice, on other triggers | 30 | – | – | – | **taken** (PR #4492) |
 | [F145](clusters/F145.md) | Creatures: grant abilities, in combat | 29 | 23 | 6 | 0 | open |
 | [F146](clusters/F146.md) | Creatures: change combat rules, mixed timing | 29 | 15 | 14 | 0 | open |
-| F147 | Enchantments: deal damage, activated | 29 | – | – | – | **taken** (issue #4476) |
+| F147 | Enchantments: deal damage, activated | 29 | – | – | – | **taken** (PR #4510) |
 | F148 | Creatures: gain life, activated | 29 | – | – | – | **taken** (PR #4494) |
 | F149 | Creatures: scry and surveil | 29 | – | – | – | **taken** (PR #4498) |
 | F150 | Creatures: buff a group, in combat | 29 | – | – | – | **taken** (PR #4469) |
