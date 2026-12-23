@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,120 |
-| **Free to claim** | **16,443 in 272 clusters** |
+| In an open pull request, or being written now | 2,250 |
+| **Free to claim** | **16,313 in 269 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -224,7 +224,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M079 | Ninjutsu | 0 | 0 | 0 | 0 | done |
 | M080 | Classes and Cases | 17 | – | – | – | **taken** (PR #4468) |
 | M081 | Embalm, eternalize, scavenge | 0 | 0 | 0 | 0 | done |
-| M082 | Awaken | 15 | – | – | – | **taken** (issue #4488) |
+| M082 | Awaken | 15 | – | – | – | **taken** (PR #4521) |
 | M083 | Explore | 15 | – | – | – | **taken** (issue #4513) |
 | M084 | Boast | 15 | – | – | – | **taken** (issue #4514) |
 | [M085](clusters/M085.md) | Meld pairs | 15 | 9 | 6 | 0 | open |
@@ -321,9 +321,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F077](clusters/F077.md) | Creatures: create tokens, when it dies | 52 | 47 | 5 | 0 | open |
 | [F078](clusters/F078.md) | Artifacts: deal damage | 52 | 45 | 7 | 0 | open |
 | [F079](clusters/F079.md) | Creatures: return permanents to hand, activated | 49 | 47 | 2 | 0 | open |
-| [F080](clusters/F080.md) | Auras on lands | 50 | 42 | 8 | 0 | open |
+| F080 | Auras on lands | 50 | – | – | – | **taken** (issue #4520) |
 | F081 | Enchantments: buff a group | 0 | 0 | 0 | 0 | done |
-| [F082](clusters/F082.md) | Creatures: life loss and drain, activated | 48 | 44 | 4 | 0 | open |
+| F082 | Creatures: life loss and drain, activated | 48 | – | – | – | **taken** (issue #4522) |
 | [F083](clusters/F083.md) | Spells: Copy spells, permanents, tokens | 48 | 36 | 12 | 0 | open |
 | [F084](clusters/F084.md) | Creatures: return creatures from graveyard to battlefield, mixed timing | 48 | 41 | 7 | 0 | open |
 | [F085](clusters/F085.md) | Creatures: library and graveyard order | 46 | 27 | 19 | 0 | open |
@@ -376,12 +376,12 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F132 | Creatures: buff a group, activated | 31 | – | – | – | **taken** (PR #4448) |
 | [F133](clusters/F133.md) | Creatures: prevent or redirect damage, always on | 31 | 24 | 7 | 0 | open |
 | F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (PR #4481) |
-| [F135](clusters/F135.md) | Creatures: copy spells, permanents, tokens, mixed timing | 32 | 17 | 15 | 0 | open |
+| F135 | Creatures: copy spells, permanents, tokens, mixed timing | 32 | – | – | – | **taken** (issue #4519) |
 | F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (PR #4473) |
 | F137 | Creatures: destroy or exile one target, in combat | 31 | – | – | – | **taken** (PR #4500) |
 | F138 | Creatures: copy spells, permanents, tokens, activated | 31 | – | – | – | **taken** (issue #4454) |
 | F139 | Creatures: search a library, activated | 29 | – | – | – | **taken** (PR #4450) |
-| [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 30 | – | – | – | **taken** (issue #4465) |
+| [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 30 | – | – | – | **taken** (PR #4523) |
 | F141 | Creatures: draw then discard (loot, rummage, wheel) | 30 | – | – | – | **taken** (PR #4475) |
 | F142 | Enchantments: gain life | 30 | – | – | – | **taken** (PR #4493) |
 | F143 | Creatures: create tokens, mixed timing | 30 | – | – | – | **taken** (PR #4517) |
