@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 1,476 |
-| **Free to claim** | **17,087 in 296 clusters** |
+| In an open pull request, or being written now | 1,594 |
+| **Free to claim** | **16,969 in 292 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -209,7 +209,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M064 | Populate | 26 | – | – | – | **taken** (PR #4439) |
 | M065 | Soulshift | 26 | – | – | – | **taken** (PR #4427) |
 | M066 | Choose a background | 25 | – | – | – | **taken** (PR #4435) |
-| M067 | Encore | 25 | – | – | – | **taken** (issue #4442) |
+| M067 | Encore | 25 | – | – | – | **taken** (PR #4482) |
 | M068 | Disturb | 25 | – | – | – | **taken** (PR #4458) |
 | M069 | Exploit | 23 | – | – | – | **taken** (PR #4434) |
 | M070 | Level Up | 0 | 0 | 0 | 0 | done |
@@ -340,7 +340,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (PR #4471) |
 | F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (PR #4457) |
 | F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (PR #4447) |
-| [F099](clusters/F099.md) | Enchantments: destroy or exile one target | 39 | 33 | 6 | 0 | open |
+| F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (issue #4478) |
 | [F100](clusters/F100.md) | Creatures: put or move counters, in combat | 41 | 27 | 14 | 0 | open |
 | [F101](clusters/F101.md) | Creatures: draw cards, when it enters | 41 | 34 | 7 | 0 | open |
 | [F102](clusters/F102.md) | Creatures: pump one creature, in combat | 40 | 34 | 6 | 0 | open |
@@ -372,23 +372,23 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F128](clusters/F128.md) | Curses | 33 | 20 | 13 | 0 | open |
 | F129 | Creatures: deal damage, mixed timing | 33 | – | – | – | **taken** (PR #4470) |
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
-| F131 | Spells: Add mana | 32 | – | – | – | **taken** (issue #4429) |
+| F131 | Spells: Add mana | 32 | – | – | – | **taken** (PR #4480) |
 | F132 | Creatures: buff a group, activated | 31 | – | – | – | **taken** (PR #4448) |
 | [F133](clusters/F133.md) | Creatures: prevent or redirect damage, always on | 31 | 24 | 7 | 0 | open |
-| F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (issue #4428) |
+| F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (PR #4481) |
 | [F135](clusters/F135.md) | Creatures: copy spells, permanents, tokens, mixed timing | 32 | 17 | 15 | 0 | open |
 | F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (PR #4473) |
 | F137 | Creatures: destroy or exile one target, in combat | 31 | – | – | – | **taken** (issue #4444) |
-| F138 | Creatures: copy spells, permanents, tokens, activated | 31 | – | – | – | **taken** (issue #4454) |
+| [F138](clusters/F138.md) | Creatures: copy spells, permanents, tokens, activated | 29 | – | – | – | **taken** (issue #4454) |
 | F139 | Creatures: search a library, activated | 29 | – | – | – | **taken** (PR #4450) |
-| F140 | Enchantments: look at or play cards from the library top | 31 | – | – | – | **taken** (issue #4465) |
+| [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 30 | – | – | – | **taken** (issue #4465) |
 | F141 | Creatures: draw then discard (loot, rummage, wheel) | 30 | – | – | – | **taken** (PR #4475) |
 | F142 | Enchantments: gain life | 30 | – | – | – | **taken** (issue #4453) |
 | F143 | Creatures: create tokens, mixed timing | 30 | – | – | – | **taken** (issue #4462) |
 | F144 | Creatures: make a player sacrifice, on other triggers | 30 | – | – | – | **taken** (issue #4455) |
 | [F145](clusters/F145.md) | Creatures: grant abilities, in combat | 29 | 23 | 6 | 0 | open |
 | [F146](clusters/F146.md) | Creatures: change combat rules, mixed timing | 29 | 15 | 14 | 0 | open |
-| [F147](clusters/F147.md) | Enchantments: deal damage, activated | 29 | 25 | 4 | 0 | open |
+| F147 | Enchantments: deal damage, activated | 29 | – | – | – | **taken** (issue #4476) |
 | F148 | Creatures: gain life, activated | 29 | – | – | – | **taken** (issue #4464) |
 | F149 | Creatures: scry and surveil | 29 | – | – | – | **taken** (issue #4466) |
 | F150 | Creatures: buff a group, in combat | 29 | – | – | – | **taken** (PR #4469) |
@@ -401,14 +401,14 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F157](clusters/F157.md) | Spells: Library and graveyard order | 27 | 21 | 6 | 0 | open |
 | [F158](clusters/F158.md) | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | 16 | 11 | 0 | open |
 | [F159](clusters/F159.md) | Enchantments: animate or change types and colours | 27 | 8 | 19 | 0 | open |
-| [F160](clusters/F160.md) | Creatures: gain life, when it enters | 27 | 24 | 3 | 0 | open |
+| F160 | Creatures: gain life, when it enters | 27 | – | – | – | **taken** (issue #4477) |
 | F161 | Creatures: size that counts something, mixed timing | 27 | – | – | – | **taken** (issue #4467) |
 | [F162](clusters/F162.md) | Spells: Mill and graveyard hate | 27 | 16 | 11 | 0 | open |
 | [F163](clusters/F163.md) | Enchantments: draw cards, mixed timing | 27 | 15 | 12 | 0 | open |
 | [F164](clusters/F164.md) | Creatures: discard and hand attack, when it enters | 26 | 22 | 4 | 0 | open |
 | [F165](clusters/F165.md) | Creatures: look at or play cards from the library top, on other triggers | 26 | 22 | 4 | 0 | open |
 | [F166](clusters/F166.md) | Creatures: affect every creature or permanent at once, mixed timing | 26 | 20 | 6 | 0 | open |
-| [F167](clusters/F167.md) | Enchantments: prevent or redirect damage | 26 | 24 | 2 | 0 | open |
+| F167 | Enchantments: prevent or redirect damage | 26 | – | – | – | **taken** (issue #4479) |
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
 | [F169](clusters/F169.md) | Artifacts: draw cards, mixed timing | 26 | 14 | 12 | 0 | open |
 | [F170](clusters/F170.md) | Artifacts: gain life | 26 | 24 | 2 | 0 | open |
