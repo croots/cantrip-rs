@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 1,238 |
-| **Free to claim** | **17,325 in 304 clusters** |
+| In an open pull request, or being written now | 1,299 |
+| **Free to claim** | **17,264 in 302 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -210,7 +210,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M065 | Soulshift | 26 | – | – | – | **taken** (PR #4427) |
 | M066 | Choose a background | 25 | – | – | – | **taken** (PR #4435) |
 | M067 | Encore | 25 | – | – | – | **taken** (issue #4442) |
-| M068 | Disturb | 25 | – | – | – | **taken** (issue #4400) |
+| M068 | Disturb | 25 | – | – | – | **taken** (PR #4458) |
 | M069 | Exploit | 23 | – | – | – | **taken** (PR #4434) |
 | M070 | Level Up | 0 | 0 | 0 | 0 | done |
 | [M071](clusters/M071.md) | Soulbond | 1 | 1 | 0 | 0 | leftovers |
@@ -333,12 +333,12 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F089](clusters/F089.md) | Enchantments: create tokens, on other triggers | 46 | 34 | 12 | 0 | open |
 | [F090](clusters/F090.md) | Creatures: return cards from graveyard to hand or library, when it enters | 45 | 44 | 1 | 0 | open |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
-| F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (issue #4418) |
+| F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (PR #4461) |
 | [F093](clusters/F093.md) | Creatures: tap, untap, freeze, in combat | 43 | 30 | 13 | 0 | open |
 | F094 | Creatures: counter spells | 43 | – | – | – | **taken** (issue #4430) |
 | F095 | Creatures: regenerate | 42 | – | – | – | **taken** (PR #4437) |
 | F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (issue #4396) |
-| F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (issue #4395) |
+| F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (PR #4457) |
 | F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (PR #4447) |
 | [F099](clusters/F099.md) | Enchantments: destroy or exile one target | 39 | 33 | 6 | 0 | open |
 | [F100](clusters/F100.md) | Creatures: put or move counters, in combat | 41 | 27 | 14 | 0 | open |
@@ -352,8 +352,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F108](clusters/F108.md) | Creatures: fight or bite | 38 | 32 | 6 | 0 | open |
 | [F109](clusters/F109.md) | Creatures: search a library, mixed timing | 38 | 30 | 8 | 0 | open |
 | [F110](clusters/F110.md) | Creatures: grant abilities, on other triggers | 38 | 29 | 9 | 0 | open |
-| F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (issue #4405) |
-| F112 | Creatures: look at or play cards from the library top, activated | 35 | – | – | – | **taken** (issue #4412) |
+| F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
+| F112 | Creatures: look at or play cards from the library top, activated | 35 | – | – | – | **taken** (PR #4460) |
 | [F113](clusters/F113.md) | Artifacts: create tokens | 37 | 27 | 10 | 0 | open |
 | [F114](clusters/F114.md) | Enchantments: put or move counters, on other triggers | 29 | 14 | 15 | 0 | open |
 | [F115](clusters/F115.md) | Creatures: add mana, activated | 1 | 1 | 0 | 0 | leftovers |
@@ -379,13 +379,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F135](clusters/F135.md) | Creatures: copy spells, permanents, tokens, mixed timing | 32 | 17 | 15 | 0 | open |
 | F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (issue #4431) |
 | F137 | Creatures: destroy or exile one target, in combat | 31 | – | – | – | **taken** (issue #4444) |
-| [F138](clusters/F138.md) | Creatures: copy spells, permanents, tokens, activated | 31 | 24 | 7 | 0 | open |
+| F138 | Creatures: copy spells, permanents, tokens, activated | 31 | – | – | – | **taken** (issue #4454) |
 | F139 | Creatures: search a library, activated | 29 | – | – | – | **taken** (PR #4450) |
 | [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 31 | 23 | 8 | 0 | open |
 | F141 | Creatures: draw then discard (loot, rummage, wheel) | 30 | – | – | – | **taken** (issue #4432) |
 | F142 | Enchantments: gain life | 30 | – | – | – | **taken** (issue #4453) |
 | [F143](clusters/F143.md) | Creatures: create tokens, mixed timing | 30 | 21 | 9 | 0 | open |
-| [F144](clusters/F144.md) | Creatures: make a player sacrifice, on other triggers | 30 | 25 | 5 | 0 | open |
+| F144 | Creatures: make a player sacrifice, on other triggers | 30 | – | – | – | **taken** (issue #4455) |
 | [F145](clusters/F145.md) | Creatures: grant abilities, in combat | 29 | 23 | 6 | 0 | open |
 | [F146](clusters/F146.md) | Creatures: change combat rules, mixed timing | 29 | 15 | 14 | 0 | open |
 | [F147](clusters/F147.md) | Enchantments: deal damage, activated | 29 | 25 | 4 | 0 | open |
