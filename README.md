@@ -8,9 +8,9 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 1,668 |
-| In an open pull request, or being written now | 1,443 |
-| **Free to claim** | **17,625 in 308 clusters** |
+| Landed on `main` since | 2,173 |
+| In an open pull request, or being written now | 1,037 |
+| **Free to claim** | **17,526 in 311 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -153,7 +153,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M008](clusters/M008.md) | Energy and rad counters | 137 | 93 | 44 | 0 | open |
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 134 | 101 | 33 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 133 | 110 | 23 | 0 | open |
-| [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 129 | 22 | 40 | 67 (Bloodthirst, Bolster, Convert, Living metal, More Than Meets the Eye, Partner with, Renown, Support) | open |
+| [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 129 | 22 | 64 | 43 (Bolster, Convert, Living metal, More Than Meets the Eye, Renown) | open |
 | [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 125 | 54 | 62 | 9 (Amplify) | open |
 | [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 121 | 98 | 23 | 0 | open |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 98 | 83 | 15 | 0 | open |
@@ -170,26 +170,26 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M025](clusters/M025.md) | Snow | 2 | 2 | 0 | 0 | leftovers |
 | [M026](clusters/M026.md) | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 82 | 54 | 28 | 0 | open |
 | [M027](clusters/M027.md) | Prowl, freerunning, spectacle, surge (alternative costs) | 2 | 1 | 1 | 0 | leftovers |
-| M028 | Time counters: suspend, time travel | 74 | – | – | – | **taken** (PR #4384) |
+| M028 | Time counters: suspend, time travel | 0 | 0 | 0 | 0 | done |
 | M029 | Goad | 68 | – | – | – | **taken** (issue #4356) |
 | [M030](clusters/M030.md) | Cast from graveyard: retrace, escape, jump-start, dredge, recover | 1 | 0 | 1 | 0 | leftovers |
 | M031 | Evasion keywords: shadow, horsemanship, skulk, unleash, riot | 0 | 0 | 0 | 0 | done |
-| M032 | Monarch and initiative | 55 | – | – | – | **taken** (PR #4415) |
+| M032 | Monarch and initiative | 0 | 0 | 0 | 0 | done |
 | M033 | Adventures | 0 | 0 | 0 | 0 | done |
 | [M034](clusters/M034.md) | Madness | 2 | 1 | 1 | 0 | leftovers |
-| M035 | Partner with pairs | 48 | – | – | – | **taken** (PR #4422) |
-| M036 | Coin flips | 47 | – | – | – | **taken** (PR #4385) |
-| M037 | Hideaway, imprint, learn | 47 | – | – | – | **taken** (PR #4413) |
-| M038 | Votes and group choices | 46 | – | – | – | **taken** (PR #4386) |
+| [M035](clusters/M035.md) | Partner with pairs | 1 | 0 | 1 | 0 | leftovers |
+| [M036](clusters/M036.md) | Coin flips | 1 | 1 | 0 | 0 | leftovers |
+| [M037](clusters/M037.md) | Hideaway, imprint, learn | 3 | 0 | 3 | 0 | leftovers |
+| [M038](clusters/M038.md) | Votes and group choices | 1 | 0 | 1 | 0 | leftovers |
 | [M039](clusters/M039.md) | Unearth | 4 | 1 | 3 | 0 | leftovers |
 | [M040](clusters/M040.md) | Cascade, discover, miracle | 1 | 0 | 1 | 0 | leftovers |
 | M041 | Split cards | 0 | 0 | 0 | 0 | done |
 | [M042](clusters/M042.md) | Amass | 2 | 1 | 1 | 0 | leftovers |
-| M043 | Converge, sunburst, adamant | 43 | – | – | – | **taken** (PR #4408) |
+| [M043](clusters/M043.md) | Converge, sunburst, adamant | 1 | 0 | 1 | 0 | leftovers |
 | M044 | Bestow | 0 | 0 | 0 | 0 | done |
 | [M045](clusters/M045.md) | Foretell | 2 | 0 | 2 | 0 | leftovers |
 | [M046](clusters/M046.md) | Living weapon, For Mirrodin!, reconfigure | 1 | 1 | 0 | 0 | leftovers |
-| M047 | Morbid and revolt | 37 | – | – | – | **taken** (PR #4407) |
+| [M047](clusters/M047.md) | Morbid and revolt | 1 | 1 | 0 | 0 | leftovers |
 | [M048](clusters/M048.md) | Fuse and aftermath split cards | 1 | 1 | 0 | 0 | leftovers |
 | [M049](clusters/M049.md) | Venture into the dungeon | 37 | 0 | 0 | 37 (Venture into the dungeon) | open |
 | M050 | Buyback | 0 | 0 | 0 | 0 | done |
@@ -198,9 +198,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M053 | Battles (Sieges) | 34 | – | – | – | **taken** (issue #4377) |
 | M054 | Persist, undying, wither | 0 | 0 | 0 | 0 | done |
 | [M055](clusters/M055.md) | Daybound | 1 | 0 | 1 | 0 | leftovers |
-| M056 | Mutate | 32 | – | – | – | **taken** (PR #4421) |
+| M056 | Mutate | 0 | 0 | 0 | 0 | done |
 | [M057](clusters/M057.md) | Constellation | 1 | 1 | 0 | 0 | leftovers |
-| M058 | Exert | 31 | – | – | – | **taken** (PR #4409) |
+| M058 | Exert | 0 | 0 | 0 | 0 | done |
 | [M059](clusters/M059.md) | Afterlife, afflict, soulshift, haunt | 31 | 0 | 20 | 11 (Afterlife) | open |
 | M060 | Clash and kinship | 29 | – | – | – | **taken** (issue #4401) |
 | M061 | Rebound | 0 | 0 | 0 | 0 | done |
@@ -217,11 +217,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M072](clusters/M072.md) | Incubate | 21 | 8 | 13 | 0 | open |
 | M073 | Evoke | 20 | – | – | – | **taken** (PR #4426) |
 | [M074](clusters/M074.md) | Split second | 1 | 1 | 0 | 0 | leftovers |
-| M075 | Traps | 19 | – | – | – | **taken** (PR #4420) |
+| M075 | Traps | 0 | 0 | 0 | 0 | done |
 | M076 | Backup | 0 | 0 | 0 | 0 | done |
 | M077 | Connive | 17 | – | – | – | **taken** (PR #4425) |
-| M078 | Enrage | 17 | – | – | – | **taken** (PR #4410) |
-| M079 | Ninjutsu | 17 | – | – | – | **taken** (PR #4414) |
+| M078 | Enrage | 0 | 0 | 0 | 0 | done |
+| M079 | Ninjutsu | 0 | 0 | 0 | 0 | done |
 | M080 | Classes and Cases | 17 | – | – | – | **taken** (issue #4390) |
 | M081 | Embalm, eternalize, scavenge | 0 | 0 | 0 | 0 | done |
 | [M082](clusters/M082.md) | Awaken | 15 | 0 | 15 | 0 | open |
@@ -234,7 +234,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
 | [M090](clusters/M090.md) | One-off mechanics | 13 | 4 | 9 | 0 | open |
 | [M091](clusters/M091.md) | Champion | 12 | 0 | 12 | 0 | open |
-| [M092](clusters/M092.md) | Detain | 12 | 0 | 0 | 12 (Detain) | open |
+| [M092](clusters/M092.md) | Detain | 12 | 0 | 12 | 0 | open |
 | [M093](clusters/M093.md) | Extort | 8 | 7 | 1 | 0 | open |
 | [M094](clusters/M094.md) | Read Ahead | 8 | 4 | 4 | 0 | open |
 
@@ -244,7 +244,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 |---|---|---|---|---|---|---|
 | [F001](clusters/F001.md) | Spells: Destroy or exile one target | 347 | 285 | 62 | 0 | open |
 | [F002](clusters/F002.md) | Spells: Deal damage | 283 | 243 | 40 | 0 | open |
-| [F003](clusters/F003.md) | Planeswalkers | 236 | 153 | 79 | 4 (Partner with, Rulebreaker, Venture into the dungeon) | open |
+| [F003](clusters/F003.md) | Planeswalkers | 236 | 153 | 81 | 2 (Rulebreaker, Venture into the dungeon) | open |
 | [F004](clusters/F004.md) | Auras with triggers | 228 | 191 | 37 | 0 | open |
 | [F005](clusters/F005.md) | Spells: modal (choose one) | 213 | 165 | 48 | 0 | open |
 | [F006](clusters/F006.md) | Creatures: stop or force attacks, blocks, spells, always on | 210 | 180 | 30 | 0 | open |
@@ -335,7 +335,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
 | F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (issue #4418) |
 | [F093](clusters/F093.md) | Creatures: tap, untap, freeze, in combat | 43 | 30 | 13 | 0 | open |
-| [F094](clusters/F094.md) | Creatures: counter spells | 43 | 38 | 5 | 0 | open |
+| F094 | Creatures: counter spells | 43 | – | – | – | **taken** (issue #4430) |
 | F095 | Creatures: regenerate | 42 | – | – | – | **taken** (issue #4397) |
 | F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (issue #4396) |
 | F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (issue #4395) |
@@ -372,10 +372,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F128](clusters/F128.md) | Curses | 33 | 20 | 13 | 0 | open |
 | F129 | Creatures: deal damage, mixed timing | 33 | – | – | – | **taken** (issue #4411) |
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
-| [F131](clusters/F131.md) | Spells: Add mana | 32 | 28 | 4 | 0 | open |
+| F131 | Spells: Add mana | 32 | – | – | – | **taken** (issue #4429) |
 | F132 | Creatures: buff a group, activated | 31 | – | – | – | **taken** (issue #4419) |
 | [F133](clusters/F133.md) | Creatures: prevent or redirect damage, always on | 31 | 24 | 7 | 0 | open |
-| [F134](clusters/F134.md) | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | 29 | 3 | 0 | open |
+| F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (issue #4428) |
 | [F135](clusters/F135.md) | Creatures: copy spells, permanents, tokens, mixed timing | 32 | 17 | 15 | 0 | open |
 | [F136](clusters/F136.md) | Artifacts: tap, untap, freeze | 31 | 27 | 4 | 0 | open |
 | [F137](clusters/F137.md) | Creatures: destroy or exile one target, in combat | 31 | 26 | 5 | 0 | open |
