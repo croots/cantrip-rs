@@ -205,7 +205,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M060 | Clash and kinship | 29 | – | – | – | **taken** (PR #4440) |
 | M061 | Rebound | 0 | 0 | 0 | 0 | done |
 | M062 | Splice | 0 | 0 | 0 | 0 | done |
-| M063 | Doctor's companion | 27 | – | – | – | **taken** (issue #4491) |
+| M063 | Doctor's companion | 27 | – | – | – | **taken** (PR #4525) |
 | M064 | Populate | 26 | – | – | – | **taken** (PR #4439) |
 | M065 | Soulshift | 26 | – | – | – | **taken** (PR #4427) |
 | M066 | Choose a background | 25 | – | – | – | **taken** (PR #4435) |
@@ -379,7 +379,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F135 | Creatures: copy spells, permanents, tokens, mixed timing | 32 | – | – | – | **taken** (issue #4519) |
 | F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (PR #4473) |
 | F137 | Creatures: destroy or exile one target, in combat | 31 | – | – | – | **taken** (PR #4500) |
-| F138 | Creatures: copy spells, permanents, tokens, activated | 31 | – | – | – | **taken** (issue #4454) |
+| F138 | Creatures: copy spells, permanents, tokens, activated | 31 | – | – | – | **taken** (PR #4524) |
 | F139 | Creatures: search a library, activated | 29 | – | – | – | **taken** (PR #4450) |
 | [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 30 | – | – | – | **taken** (PR #4523) |
 | F141 | Creatures: draw then discard (loot, rummage, wheel) | 30 | – | – | – | **taken** (PR #4475) |
