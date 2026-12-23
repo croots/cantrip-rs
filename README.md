@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,250 |
-| **Free to claim** | **16,313 in 269 clusters** |
+| In an open pull request, or being written now | 2,388 |
+| **Free to claim** | **16,175 in 266 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -327,11 +327,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F083](clusters/F083.md) | Spells: Copy spells, permanents, tokens | 48 | 36 | 12 | 0 | open |
 | [F084](clusters/F084.md) | Creatures: return creatures from graveyard to battlefield, mixed timing | 48 | 41 | 7 | 0 | open |
 | [F085](clusters/F085.md) | Creatures: library and graveyard order | 46 | 27 | 19 | 0 | open |
-| [F086](clusters/F086.md) | Creatures: look at or play cards from the library top, when it enters | 47 | 42 | 5 | 0 | open |
-| [F087](clusters/F087.md) | Creatures: stop or force attacks, blocks, spells, activated | 46 | 43 | 3 | 0 | open |
+| F086 | Creatures: look at or play cards from the library top, when it enters | 47 | – | – | – | **taken** (issue #4527) |
+| F087 | Creatures: stop or force attacks, blocks, spells, activated | 46 | – | – | – | **taken** (issue #4528) |
 | F088 | Creatures: gain life, mixed timing | 46 | – | – | – | **taken** (issue #4515) |
 | [F089](clusters/F089.md) | Enchantments: create tokens, on other triggers | 46 | 34 | 12 | 0 | open |
-| [F090](clusters/F090.md) | Creatures: return cards from graveyard to hand or library, when it enters | 45 | 44 | 1 | 0 | open |
+| F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (issue #4526) |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
 | F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (PR #4461) |
 | [F093](clusters/F093.md) | Creatures: tap, untap, freeze, in combat | 43 | 30 | 13 | 0 | open |
