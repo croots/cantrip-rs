@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 1,791 |
-| **Free to claim** | **16,772 in 284 clusters** |
+| In an open pull request, or being written now | 1,839 |
+| **Free to claim** | **16,724 in 282 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -201,7 +201,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M056 | Mutate | 0 | 0 | 0 | 0 | done |
 | [M057](clusters/M057.md) | Constellation | 1 | 1 | 0 | 0 | leftovers |
 | M058 | Exert | 0 | 0 | 0 | 0 | done |
-| M059 | Afterlife, afflict, soulshift, haunt | 31 | – | – | – | **taken** (issue #4472) |
+| M059 | Afterlife, afflict, soulshift, haunt | 31 | – | – | – | **taken** (PR #4501) |
 | M060 | Clash and kinship | 29 | – | – | – | **taken** (PR #4440) |
 | M061 | Rebound | 0 | 0 | 0 | 0 | done |
 | M062 | Splice | 0 | 0 | 0 | 0 | done |
@@ -367,7 +367,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F123](clusters/F123.md) | Creatures: draw cards, on damage | 33 | 28 | 5 | 0 | open |
 | [F124](clusters/F124.md) | Creatures: add mana, mixed timing | 32 | 27 | 5 | 0 | open |
 | [F125](clusters/F125.md) | Everything else | 33 | 20 | 13 | 0 | open |
-| F126 | Creatures: deal damage, in combat | 33 | – | – | – | **taken** (issue #4445) |
+| F126 | Creatures: deal damage, in combat | 33 | – | – | – | **taken** (PR #4499) |
 | [F127](clusters/F127.md) | Enchantments: life loss and drain | 33 | 26 | 7 | 0 | open |
 | [F128](clusters/F128.md) | Curses | 33 | 20 | 13 | 0 | open |
 | F129 | Creatures: deal damage, mixed timing | 33 | – | – | – | **taken** (PR #4470) |
@@ -378,7 +378,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (PR #4481) |
 | [F135](clusters/F135.md) | Creatures: copy spells, permanents, tokens, mixed timing | 32 | 17 | 15 | 0 | open |
 | F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (PR #4473) |
-| F137 | Creatures: destroy or exile one target, in combat | 31 | – | – | – | **taken** (issue #4444) |
+| F137 | Creatures: destroy or exile one target, in combat | 31 | – | – | – | **taken** (PR #4500) |
 | [F138](clusters/F138.md) | Creatures: copy spells, permanents, tokens, activated | 29 | – | – | – | **taken** (issue #4454) |
 | F139 | Creatures: search a library, activated | 29 | – | – | – | **taken** (PR #4450) |
 | [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 30 | – | – | – | **taken** (issue #4465) |
@@ -390,7 +390,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F146](clusters/F146.md) | Creatures: change combat rules, mixed timing | 29 | 15 | 14 | 0 | open |
 | F147 | Enchantments: deal damage, activated | 29 | – | – | – | **taken** (issue #4476) |
 | F148 | Creatures: gain life, activated | 29 | – | – | – | **taken** (PR #4494) |
-| F149 | Creatures: scry and surveil | 29 | – | – | – | **taken** (issue #4466) |
+| F149 | Creatures: scry and surveil | 29 | – | – | – | **taken** (PR #4498) |
 | F150 | Creatures: buff a group, in combat | 29 | – | – | – | **taken** (PR #4469) |
 | [F151](clusters/F151.md) | Creatures: unusual effects, activated | 27 | 16 | 11 | 0 | open |
 | [F152](clusters/F152.md) | Creatures: put cards from hand onto the battlefield | 28 | 23 | 5 | 0 | open |
@@ -427,8 +427,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F183](clusters/F183.md) | Creatures: look at or play cards from the library top, mixed timing | 24 | 20 | 4 | 0 | open |
 | F184 | Creatures: mill and graveyard hate, when it enters | 0 | 0 | 0 | 0 | done |
 | [F185](clusters/F185.md) | Creatures: animate or change types and colours, mixed timing | 24 | 18 | 6 | 0 | open |
-| [F186](clusters/F186.md) | Creatures: discard and hand attack, activated | 24 | 23 | 1 | 0 | open |
-| [F187](clusters/F187.md) | Artifacts: destroy or exile one target | 24 | 22 | 2 | 0 | open |
+| F186 | Creatures: discard and hand attack, activated | 24 | – | – | – | **taken** (issue #4496) |
+| F187 | Artifacts: destroy or exile one target | 24 | – | – | – | **taken** (issue #4497) |
 | [F188](clusters/F188.md) | Creatures: buff a group, mixed timing | 23 | 19 | 4 | 0 | open |
 | F189 | Spells: Draw then discard (loot, rummage, wheel) | 0 | 0 | 0 | 0 | done |
 | [F190](clusters/F190.md) | Creatures: deal damage, always on | 23 | 18 | 5 | 0 | open |
