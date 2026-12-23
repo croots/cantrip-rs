@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,388 |
-| **Free to claim** | **16,175 in 266 clusters** |
+| In an open pull request, or being written now | 2,424 |
+| **Free to claim** | **16,139 in 263 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -227,15 +227,15 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M082 | Awaken | 15 | – | – | – | **taken** (PR #4521) |
 | M083 | Explore | 15 | – | – | – | **taken** (issue #4513) |
 | M084 | Boast | 15 | – | – | – | **taken** (issue #4514) |
-| [M085](clusters/M085.md) | Meld pairs | 15 | 9 | 6 | 0 | open |
+| M085 | Meld pairs | 15 | – | – | – | **taken** (issue #4529) |
 | M086 | Umbra armor | 15 | – | – | – | **taken** (PR #4516) |
 | [M087](clusters/M087.md) | Transformers: living metal, convert | 14 | 0 | 0 | 14 (Convert, Living metal, More Than Meets the Eye) | open |
-| [M088](clusters/M088.md) | Prototype | 13 | 11 | 2 | 0 | open |
+| M088 | Prototype | 13 | – | – | – | **taken** (issue #4530) |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
 | [M090](clusters/M090.md) | One-off mechanics | 13 | 4 | 9 | 0 | open |
 | [M091](clusters/M091.md) | Champion | 12 | 0 | 12 | 0 | open |
 | [M092](clusters/M092.md) | Detain | 12 | 0 | 12 | 0 | open |
-| [M093](clusters/M093.md) | Extort | 8 | 7 | 1 | 0 | open |
+| M093 | Extort | 8 | – | – | – | **taken** (issue #4531) |
 | [M094](clusters/M094.md) | Read Ahead | 8 | 4 | 4 | 0 | open |
 
 ### Function
@@ -408,21 +408,21 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F164](clusters/F164.md) | Creatures: discard and hand attack, when it enters | 26 | 22 | 4 | 0 | open |
 | [F165](clusters/F165.md) | Creatures: look at or play cards from the library top, on other triggers | 26 | 22 | 4 | 0 | open |
 | [F166](clusters/F166.md) | Creatures: affect every creature or permanent at once, mixed timing | 26 | 20 | 6 | 0 | open |
-| F167 | Enchantments: prevent or redirect damage | 26 | – | – | – | **taken** (issue #4479) |
+| F167 | Enchantments: prevent or redirect damage | 26 | – | – | – | **taken** (PR #4532) |
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
 | [F169](clusters/F169.md) | Artifacts: draw cards, mixed timing | 26 | 14 | 12 | 0 | open |
 | F170 | Artifacts: gain life | 26 | – | – | – | **taken** (PR #4518) |
 | [F171](clusters/F171.md) | Enchantments: deal damage, mixed timing | 26 | 11 | 15 | 0 | open |
 | [F172](clusters/F172.md) | Spells: Exile and return (flicker) | 25 | 19 | 6 | 0 | open |
 | [F173](clusters/F173.md) | Creatures: look at or play cards from the library top, always on | 24 | 18 | 6 | 0 | open |
-| F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 25 | – | – | – | **taken** (issue #4484) |
+| F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 25 | – | – | – | **taken** (PR #4534) |
 | [F175](clusters/F175.md) | Creatures: return permanents to hand, mixed timing | 25 | 20 | 5 | 0 | open |
 | [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 25 | 15 | 10 | 0 | open |
 | [F177](clusters/F177.md) | Creatures: life loss and drain, when it enters | 1 | 0 | 1 | 0 | leftovers |
 | [F178](clusters/F178.md) | Enchantments: return permanents to hand | 24 | 18 | 6 | 0 | open |
 | [F179](clusters/F179.md) | Creatures: destroy or exile one target, on damage | 24 | 18 | 6 | 0 | open |
-| F180 | Creatures: size that counts something, activated | 24 | – | – | – | **taken** (issue #4485) |
-| F181 | Creatures: tap, untap, freeze, mixed timing | 24 | – | – | – | **taken** (issue #4486) |
+| F180 | Creatures: size that counts something, activated | 24 | – | – | – | **taken** (PR #4535) |
+| F181 | Creatures: tap, untap, freeze, mixed timing | 24 | – | – | – | **taken** (PR #4533) |
 | [F182](clusters/F182.md) | Creatures: unusual effects, when it enters | 24 | 16 | 8 | 0 | open |
 | [F183](clusters/F183.md) | Creatures: look at or play cards from the library top, mixed timing | 24 | 20 | 4 | 0 | open |
 | F184 | Creatures: mill and graveyard hate, when it enters | 0 | 0 | 0 | 0 | done |
