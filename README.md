@@ -236,7 +236,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M091](clusters/M091.md) | Champion | 12 | 0 | 12 | 0 | open |
 | [M092](clusters/M092.md) | Detain | 12 | 0 | 12 | 0 | open |
 | M093 | Extort | 8 | – | – | – | **taken** (PR #4557) |
-| M094 | Read Ahead | 8 | – | – | – | **taken** (issue #4539) |
+| M094 | Read Ahead | 8 | – | – | – | **taken** (PR #4569) |
 
 ### Function
 
@@ -323,7 +323,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F079 | Creatures: return permanents to hand, activated | 49 | – | – | – | **taken** (issue #4550) |
 | F080 | Auras on lands | 50 | – | – | – | **taken** (PR #4561) |
 | F081 | Enchantments: buff a group | 0 | 0 | 0 | 0 | done |
-| F082 | Creatures: life loss and drain, activated | 48 | – | – | – | **taken** (issue #4522) |
+| F082 | Creatures: life loss and drain, activated | 48 | – | – | – | **taken** (PR #4570) |
 | [F083](clusters/F083.md) | Spells: Copy spells, permanents, tokens | 48 | 36 | 12 | 0 | open |
 | [F084](clusters/F084.md) | Creatures: return creatures from graveyard to battlefield, mixed timing | 48 | 41 | 7 | 0 | open |
 | [F085](clusters/F085.md) | Creatures: library and graveyard order | 46 | 27 | 19 | 0 | open |
@@ -331,7 +331,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F087 | Creatures: stop or force attacks, blocks, spells, activated | 46 | – | – | – | **taken** (issue #4528) |
 | F088 | Creatures: gain life, mixed timing | 46 | – | – | – | **taken** (issue #4515) |
 | F089 | Enchantments: create tokens, on other triggers | 46 | – | – | – | **taken** (issue #4536) |
-| F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (issue #4526) |
+| F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (PR #4572) |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
 | F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (PR #4461) |
 | F093 | Creatures: tap, untap, freeze, in combat | 43 | – | – | – | **taken** (issue #4551) |
@@ -347,7 +347,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (issue #4547) |
 | F104 | Enchantments: draw cards, on other triggers | 40 | – | – | – | **taken** (issue #4548) |
 | F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (issue #4549) |
-| F106 | Creatures: tap, untap, freeze, on other triggers | 39 | – | – | – | **taken** (issue #4553) |
+| F106 | Creatures: tap, untap, freeze, on other triggers | 39 | – | – | – | **taken** (PR #4571) |
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
 | F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (issue #4512) |
 | F109 | Creatures: search a library, mixed timing | 38 | – | – | – | **taken** (issue #4554) |
