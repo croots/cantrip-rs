@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,651 |
-| **Free to claim** | **15,912 in 256 clusters** |
+| In an open pull request, or being written now | 2,795 |
+| **Free to claim** | **15,768 in 253 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -318,9 +318,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F074](clusters/F074.md) | Spells: Fight or bite | 52 | 51 | 1 | 0 | open |
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 51 | 39 | 12 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 52 | 33 | 19 | 0 | open |
-| [F077](clusters/F077.md) | Creatures: create tokens, when it dies | 52 | 47 | 5 | 0 | open |
+| F077 | Creatures: create tokens, when it dies | 52 | – | – | – | **taken** (issue #4552) |
 | [F078](clusters/F078.md) | Artifacts: deal damage | 52 | 45 | 7 | 0 | open |
-| [F079](clusters/F079.md) | Creatures: return permanents to hand, activated | 49 | 47 | 2 | 0 | open |
+| F079 | Creatures: return permanents to hand, activated | 49 | – | – | – | **taken** (issue #4550) |
 | F080 | Auras on lands | 50 | – | – | – | **taken** (issue #4520) |
 | F081 | Enchantments: buff a group | 0 | 0 | 0 | 0 | done |
 | F082 | Creatures: life loss and drain, activated | 48 | – | – | – | **taken** (issue #4522) |
@@ -334,7 +334,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (issue #4526) |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
 | F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (PR #4461) |
-| [F093](clusters/F093.md) | Creatures: tap, untap, freeze, in combat | 43 | 30 | 13 | 0 | open |
+| F093 | Creatures: tap, untap, freeze, in combat | 43 | – | – | – | **taken** (issue #4551) |
 | F094 | Creatures: counter spells | 43 | – | – | – | **taken** (PR #4495) |
 | F095 | Creatures: regenerate | 42 | – | – | – | **taken** (PR #4437) |
 | F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (PR #4471) |
