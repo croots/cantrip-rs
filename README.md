@@ -232,7 +232,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M087](clusters/M087.md) | Transformers: living metal, convert | 14 | 0 | 0 | 14 (Convert, Living metal, More Than Meets the Eye) | open |
 | M088 | Prototype | 13 | – | – | – | **taken** (PR #4562) |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
-| M090 | One-off mechanics | 13 | – | – | – | **taken** (issue #4538) |
+| M090 | One-off mechanics | 13 | – | – | – | **taken** (PR #4568) |
 | [M091](clusters/M091.md) | Champion | 12 | 0 | 12 | 0 | open |
 | [M092](clusters/M092.md) | Detain | 12 | 0 | 12 | 0 | open |
 | M093 | Extort | 8 | – | – | – | **taken** (PR #4557) |
@@ -340,9 +340,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (PR #4471) |
 | F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (PR #4457) |
 | F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (PR #4447) |
-| F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (issue #4478) |
+| F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (PR #4567) |
 | F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (issue #4537) |
-| F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (issue #4508) |
+| F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (PR #4566) |
 | F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (PR #4563) |
 | F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (issue #4547) |
 | F104 | Enchantments: draw cards, on other triggers | 40 | – | – | – | **taken** (issue #4548) |
