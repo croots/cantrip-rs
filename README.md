@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 4,138 |
-| **Free to claim** | **14,425 in 213 clusters** |
+| In an open pull request, or being written now | 4,166 |
+| **Free to claim** | **14,397 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -163,7 +163,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M018](clusters/M018.md) | Heroic, inspired, radiance | 94 | 76 | 18 | 0 | open |
 | [M019](clusters/M019.md) | Combat keywords: flanking, provoke, rampage, melee, myriad, battle cry, dethrone, exalted | 89 | 77 | 12 | 0 | open |
 | [M020](clusters/M020.md) | Vanishing, fading, echo, cumulative upkeep | 89 | 66 | 23 | 0 | open |
-| [M021](clusters/M021.md) | Spell-copy keywords: replicate, conspire, casualty, demonstrate, storm, cipher | 72 | 58 | 11 | 3 (Gravestorm) | open |
+| [M021](clusters/M021.md) | Spell-copy keywords: replicate, conspire, casualty, demonstrate, storm, cipher | 46 | 34 | 9 | 3 (Gravestorm) | open |
 | [M022](clusters/M022.md) | Dice | 87 | 13 | 74 | 0 | open |
 | [M023](clusters/M023.md) | Modal cost keywords: entwine, escalate, overload, cleave, strive | 35 | 24 | 11 | 0 | open |
 | [M024](clusters/M024.md) | Improvise, affinity, metalcraft | 85 | 65 | 20 | 0 | open |
@@ -273,7 +273,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F029](clusters/F029.md) | Choose a colour | 108 | 85 | 23 | 0 | open |
 | [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 107 | 80 | 27 | 0 | open |
 | [F031](clusters/F031.md) | Creatures: put or move counters, activated | 104 | 88 | 16 | 0 | open |
-| [F032](clusters/F032.md) | Creatures: grant abilities, always on | 103 | 63 | 40 | 0 | open |
+| [F032](clusters/F032.md) | Creatures: grant abilities, always on | 101 | 62 | 39 | 0 | open |
 | [F033](clusters/F033.md) | Creatures: pump one creature, always on | 102 | 98 | 4 | 0 | open |
 | [F034](clusters/F034.md) | Commander matters | 99 | 68 | 31 | 0 | open |
 | [F035](clusters/F035.md) | Spells: Pump one creature | 98 | 96 | 2 | 0 | open |
