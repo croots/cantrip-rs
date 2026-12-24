@@ -334,7 +334,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (PR #4572) |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
 | F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (PR #4461) |
-| F093 | Creatures: tap, untap, freeze, in combat | 43 | – | – | – | **taken** (issue #4551) |
+| F093 | Creatures: tap, untap, freeze, in combat | 43 | – | – | – | **taken** (PR #4581) |
 | F094 | Creatures: counter spells | 43 | – | – | – | **taken** (PR #4495) |
 | F095 | Creatures: regenerate | 42 | – | – | – | **taken** (PR #4437) |
 | F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (PR #4471) |
