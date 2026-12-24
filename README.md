@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 3,145 |
-| **Free to claim** | **15,418 in 243 clusters** |
+| In an open pull request, or being written now | 3,332 |
+| **Free to claim** | **15,231 in 237 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -365,16 +365,16 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F121 | Creatures: return permanents to hand, on other triggers | 34 | – | – | – | **taken** (PR #4451) |
 | F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (issue #4574) |
 | F123 | Creatures: draw cards, on damage | 33 | – | – | – | **taken** (issue #4583) |
-| [F124](clusters/F124.md) | Creatures: add mana, mixed timing | 32 | 27 | 5 | 0 | open |
-| [F125](clusters/F125.md) | Everything else | 33 | 20 | 13 | 0 | open |
+| F124 | Creatures: add mana, mixed timing | 33 | – | – | – | **taken** (issue #4595) |
+| F125 | Everything else | 33 | – | – | – | **taken** (issue #4596) |
 | F126 | Creatures: deal damage, in combat | 33 | – | – | – | **taken** (PR #4499) |
 | F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (issue #4585) |
-| [F128](clusters/F128.md) | Curses | 33 | 20 | 13 | 0 | open |
+| F128 | Curses | 33 | – | – | – | **taken** (issue #4597) |
 | F129 | Creatures: deal damage, mixed timing | 33 | – | – | – | **taken** (PR #4470) |
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
 | F131 | Spells: Add mana | 32 | – | – | – | **taken** (PR #4480) |
 | F132 | Creatures: buff a group, activated | 31 | – | – | – | **taken** (PR #4448) |
-| [F133](clusters/F133.md) | Creatures: prevent or redirect damage, always on | 31 | 24 | 7 | 0 | open |
+| F133 | Creatures: prevent or redirect damage, always on | 32 | – | – | – | **taken** (issue #4598) |
 | F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (PR #4481) |
 | F135 | Creatures: copy spells, permanents, tokens, mixed timing | 32 | – | – | – | **taken** (PR #4580) |
 | F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (PR #4473) |
@@ -386,8 +386,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F142 | Enchantments: gain life | 30 | – | – | – | **taken** (PR #4493) |
 | F143 | Creatures: create tokens, mixed timing | 30 | – | – | – | **taken** (PR #4517) |
 | F144 | Creatures: make a player sacrifice, on other triggers | 30 | – | – | – | **taken** (PR #4492) |
-| [F145](clusters/F145.md) | Creatures: grant abilities, in combat | 29 | 23 | 6 | 0 | open |
-| [F146](clusters/F146.md) | Creatures: change combat rules, mixed timing | 29 | 15 | 14 | 0 | open |
+| F145 | Creatures: grant abilities, in combat | 29 | – | – | – | **taken** (issue #4599) |
+| F146 | Creatures: change combat rules, mixed timing | 29 | – | – | – | **taken** (issue #4600) |
 | F147 | Enchantments: deal damage, activated | 29 | – | – | – | **taken** (PR #4510) |
 | F148 | Creatures: gain life, activated | 29 | – | – | – | **taken** (PR #4494) |
 | F149 | Creatures: scry and surveil | 29 | – | – | – | **taken** (PR #4498) |
