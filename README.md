@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 3,737 |
-| **Free to claim** | **14,826 in 224 clusters** |
+| In an open pull request, or being written now | 4,138 |
+| **Free to claim** | **14,425 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -102,7 +102,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T002](clusters/T002.md) | Tribal: Spirit | 116 | 76 | 40 | 0 | open |
 | [T003](clusters/T003.md) | Tribal: Human | 124 | 88 | 36 | 0 | open |
 | [T004](clusters/T004.md) | Tribal: choose a creature type | 124 | 66 | 58 | 0 | open |
-| [T005](clusters/T005.md) | Tribal: small types | 124 | 69 | 55 | 0 | open |
+| [T005](clusters/T005.md) | Tribal: small types | 122 | 69 | 53 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 2 | 2 (Encore, Fateseal) | leftovers |
 | [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 94 | 77 | 17 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 88 | 56 | 32 | 0 | open |
@@ -111,7 +111,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T011](clusters/T011.md) | Tribal: Ally | 69 | 59 | 10 | 0 | open |
 | [T012](clusters/T012.md) | Tribal: Vampire | 67 | 54 | 13 | 0 | open |
 | [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 66 | 44 | 22 | 0 | open |
-| [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 63 | 30 | 33 | 0 | open |
+| [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 62 | 30 | 32 | 0 | open |
 | [T015](clusters/T015.md) | Tribal: Soldier | 57 | 45 | 12 | 0 | open |
 | [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 56 | 35 | 21 | 0 | open |
 | [T017](clusters/T017.md) | Tribal: Giant, Ogre, Dwarf, Minotaur | 55 | 44 | 11 | 0 | open |
@@ -153,8 +153,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M008](clusters/M008.md) | Energy and rad counters | 137 | 93 | 44 | 0 | open |
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 134 | 101 | 33 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 133 | 110 | 23 | 0 | open |
-| [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 129 | 22 | 64 | 43 (Bolster, Convert, Living metal, More Than Meets the Eye, Renown) | open |
-| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 125 | 54 | 62 | 9 (Amplify) | open |
+| [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 31 | 0 | 30 | 1 (Bolster, Convert, Living metal, More Than Meets the Eye) | leftovers |
+| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 104 | 54 | 41 | 9 (Amplify) | open |
 | [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 121 | 98 | 23 | 0 | open |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 98 | 83 | 15 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 97 | 85 | 12 | 0 | open |
@@ -363,8 +363,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F119 | Creatures: draw cards, in combat | 34 | – | – | – | **taken** (PR #4601) |
 | F120 | Creatures: gain life, on other triggers | 34 | – | – | – | **taken** (PR #4452) |
 | F121 | Creatures: return permanents to hand, on other triggers | 34 | – | – | – | **taken** (PR #4451) |
-| F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (issue #4574) |
-| F123 | Creatures: draw cards, on damage | 33 | – | – | – | **taken** (issue #4583) |
+| F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (PR #4635) |
+| F123 | Creatures: draw cards, on damage | 33 | – | – | – | **taken** (PR #4636) |
 | F124 | Creatures: add mana, mixed timing | 33 | – | – | – | **taken** (issue #4595) |
 | F125 | Everything else | 33 | – | – | – | **taken** (issue #4596) |
 | F126 | Creatures: deal damage, in combat | 33 | – | – | – | **taken** (PR #4499) |
@@ -404,23 +404,23 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F160 | Creatures: gain life, when it enters | 27 | – | – | – | **taken** (PR #4506) |
 | F161 | Creatures: size that counts something, mixed timing | 27 | – | – | – | **taken** (PR #4507) |
 | F162 | Spells: Mill and graveyard hate | 27 | – | – | – | **taken** (issue #4611) |
-| [F163](clusters/F163.md) | Enchantments: draw cards, mixed timing | 27 | 15 | 12 | 0 | open |
-| [F164](clusters/F164.md) | Creatures: discard and hand attack, when it enters | 26 | 22 | 4 | 0 | open |
-| [F165](clusters/F165.md) | Creatures: look at or play cards from the library top, on other triggers | 26 | 22 | 4 | 0 | open |
-| [F166](clusters/F166.md) | Creatures: affect every creature or permanent at once, mixed timing | 26 | 20 | 6 | 0 | open |
+| F163 | Enchantments: draw cards, mixed timing | 27 | – | – | – | **taken** (issue #4624) |
+| F164 | Creatures: discard and hand attack, when it enters | 26 | – | – | – | **taken** (issue #4625) |
+| F165 | Creatures: look at or play cards from the library top, on other triggers | 26 | – | – | – | **taken** (issue #4626) |
+| F166 | Creatures: affect every creature or permanent at once, mixed timing | 26 | – | – | – | **taken** (issue #4627) |
 | F167 | Enchantments: prevent or redirect damage | 26 | – | – | – | **taken** (PR #4532) |
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
-| [F169](clusters/F169.md) | Artifacts: draw cards, mixed timing | 26 | 14 | 12 | 0 | open |
+| F169 | Artifacts: draw cards, mixed timing | 26 | – | – | – | **taken** (issue #4628) |
 | F170 | Artifacts: gain life | 26 | – | – | – | **taken** (PR #4518) |
-| [F171](clusters/F171.md) | Enchantments: deal damage, mixed timing | 26 | 11 | 15 | 0 | open |
-| [F172](clusters/F172.md) | Spells: Exile and return (flicker) | 25 | 19 | 6 | 0 | open |
+| F171 | Enchantments: deal damage, mixed timing | 26 | – | – | – | **taken** (issue #4629) |
+| F172 | Spells: Exile and return (flicker) | 25 | – | – | – | **taken** (issue #4630) |
 | [F173](clusters/F173.md) | Creatures: look at or play cards from the library top, always on | 23 | 17 | 6 | 0 | open |
 | F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 25 | – | – | – | **taken** (PR #4534) |
-| [F175](clusters/F175.md) | Creatures: return permanents to hand, mixed timing | 25 | 20 | 5 | 0 | open |
-| [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 25 | 15 | 10 | 0 | open |
+| F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (issue #4631) |
+| [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 24 | – | – | – | **taken** (issue #4632) |
 | [F177](clusters/F177.md) | Creatures: life loss and drain, when it enters | 1 | 0 | 1 | 0 | leftovers |
-| [F178](clusters/F178.md) | Enchantments: return permanents to hand | 24 | 18 | 6 | 0 | open |
-| [F179](clusters/F179.md) | Creatures: destroy or exile one target, on damage | 24 | 18 | 6 | 0 | open |
+| F178 | Enchantments: return permanents to hand | 24 | – | – | – | **taken** (issue #4633) |
+| F179 | Creatures: destroy or exile one target, on damage | 24 | – | – | – | **taken** (issue #4634) |
 | F180 | Creatures: size that counts something, activated | 24 | – | – | – | **taken** (PR #4535) |
 | F181 | Creatures: tap, untap, freeze, mixed timing | 24 | – | – | – | **taken** (PR #4533) |
 | [F182](clusters/F182.md) | Creatures: unusual effects, when it enters | 24 | 16 | 8 | 0 | open |
