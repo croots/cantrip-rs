@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `24d2c4e8dd`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,933 |
-| In an open pull request, or being written now | 3,401 |
-| **Free to claim** | **14,402 in 217 clusters** |
+| In an open pull request, or being written now | 3,560 |
+| **Free to claim** | **14,243 in 214 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -292,7 +292,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F048](clusters/F048.md) | Creatures: size that counts something, always on | 74 | 61 | 13 | 0 | open |
 | [F049](clusters/F049.md) | Creatures: animate or change types and colours, activated | 74 | 37 | 37 | 0 | open |
 | [F050](clusters/F050.md) | Spells: Put or move counters | 74 | 68 | 6 | 0 | open |
-| [F051](clusters/F051.md) | Creatures: return permanents to hand, when it enters | 74 | 72 | 2 | 0 | open |
+| F051 | Creatures: return permanents to hand, when it enters | 74 | – | – | – | **taken** (issue #4642) |
 | [F052](clusters/F052.md) | Creatures: create tokens, when it enters | 73 | 64 | 9 | 0 | open |
 | [F053](clusters/F053.md) | Spells: Discard and hand attack | 72 | 62 | 10 | 0 | open |
 | [F054](clusters/F054.md) | Spells: Make a player sacrifice | 71 | 60 | 11 | 0 | open |
@@ -302,7 +302,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F058](clusters/F058.md) | Creatures: draw cards, activated | 65 | 52 | 13 | 0 | open |
 | [F059](clusters/F059.md) | Lands: mana only | 6 | 6 | 0 | 0 | leftovers |
 | [F060](clusters/F060.md) | Spells: Buff a group | 62 | 57 | 5 | 0 | open |
-| [F061](clusters/F061.md) | Creatures: pump one creature, on other triggers | 62 | 59 | 3 | 0 | open |
+| F061 | Creatures: pump one creature, on other triggers | 62 | – | – | – | **taken** (issue #4640) |
 | [F062](clusters/F062.md) | Creatures: life loss and drain, on other triggers | 62 | 48 | 14 | 0 | open |
 | [F063](clusters/F063.md) | Spells: Life loss and drain | 62 | 50 | 12 | 0 | open |
 | [F064](clusters/F064.md) | Spells: Gain life | 61 | 45 | 16 | 0 | open |
@@ -414,7 +414,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F170 | Artifacts: gain life | 26 | – | – | – | **taken** (PR #4518) |
 | F171 | Enchantments: deal damage, mixed timing | 26 | – | – | – | **taken** (issue #4629) |
 | F172 | Spells: Exile and return (flicker) | 25 | – | – | – | **taken** (issue #4630) |
-| [F173](clusters/F173.md) | Creatures: look at or play cards from the library top, always on | 23 | 17 | 6 | 0 | open |
+| F173 | Creatures: look at or play cards from the library top, always on | 24 | – | – | – | **taken** (issue #4644) |
 | F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 25 | – | – | – | **taken** (PR #4534) |
 | F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (issue #4631) |
 | [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 24 | – | – | – | **taken** (issue #4632) |
