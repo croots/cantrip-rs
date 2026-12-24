@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 3,332 |
-| **Free to claim** | **15,231 in 237 clusters** |
+| In an open pull request, or being written now | 3,497 |
+| **Free to claim** | **15,066 in 231 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -392,13 +392,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F148 | Creatures: gain life, activated | 29 | – | – | – | **taken** (PR #4494) |
 | F149 | Creatures: scry and surveil | 29 | – | – | – | **taken** (PR #4498) |
 | F150 | Creatures: buff a group, in combat | 29 | – | – | – | **taken** (PR #4469) |
-| [F151](clusters/F151.md) | Creatures: unusual effects, activated | 27 | 16 | 11 | 0 | open |
-| [F152](clusters/F152.md) | Creatures: put cards from hand onto the battlefield | 28 | 23 | 5 | 0 | open |
+| F151 | Creatures: unusual effects, activated | 27 | – | – | – | **taken** (issue #4602) |
+| F152 | Creatures: put cards from hand onto the battlefield | 28 | – | – | – | **taken** (issue #4603) |
 | [F153](clusters/F153.md) | Enchantments: unusual effects | 28 | 13 | 15 | 0 | open |
-| [F154](clusters/F154.md) | Creatures: draw cards, mixed timing | 28 | 21 | 7 | 0 | open |
-| [F155](clusters/F155.md) | Spells: Stop or force attacks, blocks, spells | 28 | 21 | 7 | 0 | open |
-| [F156](clusters/F156.md) | Enchantments: put or move counters, mixed timing | 27 | 20 | 7 | 0 | open |
-| [F157](clusters/F157.md) | Spells: Library and graveyard order | 27 | 21 | 6 | 0 | open |
+| F154 | Creatures: draw cards, mixed timing | 28 | – | – | – | **taken** (issue #4604) |
+| F155 | Spells: Stop or force attacks, blocks, spells | 28 | – | – | – | **taken** (issue #4605) |
+| F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (issue #4606) |
+| F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (issue #4607) |
 | [F158](clusters/F158.md) | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | 16 | 11 | 0 | open |
 | [F159](clusters/F159.md) | Enchantments: animate or change types and colours | 27 | 8 | 19 | 0 | open |
 | F160 | Creatures: gain life, when it enters | 27 | – | – | – | **taken** (PR #4506) |
