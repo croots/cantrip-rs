@@ -368,7 +368,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F124 | Creatures: add mana, mixed timing | 33 | – | – | – | **taken** (issue #4595) |
 | F125 | Everything else | 33 | – | – | – | **taken** (issue #4596) |
 | F126 | Creatures: deal damage, in combat | 33 | – | – | – | **taken** (PR #4499) |
-| F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (issue #4585) |
+| F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (PR #4637) |
 | F128 | Curses | 33 | – | – | – | **taken** (issue #4597) |
 | F129 | Creatures: deal damage, mixed timing | 33 | – | – | – | **taken** (PR #4470) |
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
