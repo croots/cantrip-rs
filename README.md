@@ -376,7 +376,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F132 | Creatures: buff a group, activated | 31 | – | – | – | **taken** (PR #4448) |
 | [F133](clusters/F133.md) | Creatures: prevent or redirect damage, always on | 31 | 24 | 7 | 0 | open |
 | F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (PR #4481) |
-| F135 | Creatures: copy spells, permanents, tokens, mixed timing | 32 | – | – | – | **taken** (issue #4519) |
+| F135 | Creatures: copy spells, permanents, tokens, mixed timing | 32 | – | – | – | **taken** (PR #4580) |
 | F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (PR #4473) |
 | F137 | Creatures: destroy or exile one target, in combat | 31 | – | – | – | **taken** (PR #4500) |
 | F138 | Creatures: copy spells, permanents, tokens, activated | 31 | – | – | – | **taken** (PR #4524) |
