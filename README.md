@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,872 |
-| **Free to claim** | **15,691 in 251 clusters** |
+| In an open pull request, or being written now | 2,947 |
+| **Free to claim** | **15,616 in 249 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -230,7 +230,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M085 | Meld pairs | 15 | – | – | – | **taken** (PR #4558) |
 | M086 | Umbra armor | 15 | – | – | – | **taken** (PR #4516) |
 | [M087](clusters/M087.md) | Transformers: living metal, convert | 14 | 0 | 0 | 14 (Convert, Living metal, More Than Meets the Eye) | open |
-| M088 | Prototype | 13 | – | – | – | **taken** (issue #4530) |
+| M088 | Prototype | 13 | – | – | – | **taken** (PR #4562) |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
 | M090 | One-off mechanics | 13 | – | – | – | **taken** (issue #4538) |
 | [M091](clusters/M091.md) | Champion | 12 | 0 | 12 | 0 | open |
@@ -321,7 +321,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F077 | Creatures: create tokens, when it dies | 52 | – | – | – | **taken** (issue #4552) |
 | [F078](clusters/F078.md) | Artifacts: deal damage | 52 | 45 | 7 | 0 | open |
 | F079 | Creatures: return permanents to hand, activated | 49 | – | – | – | **taken** (issue #4550) |
-| F080 | Auras on lands | 50 | – | – | – | **taken** (issue #4520) |
+| F080 | Auras on lands | 50 | – | – | – | **taken** (PR #4561) |
 | F081 | Enchantments: buff a group | 0 | 0 | 0 | 0 | done |
 | F082 | Creatures: life loss and drain, activated | 48 | – | – | – | **taken** (issue #4522) |
 | [F083](clusters/F083.md) | Spells: Copy spells, permanents, tokens | 48 | 36 | 12 | 0 | open |
@@ -343,7 +343,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (issue #4478) |
 | F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (issue #4537) |
 | F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (issue #4508) |
-| F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (issue #4511) |
+| F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (PR #4563) |
 | F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (issue #4547) |
 | F104 | Enchantments: draw cards, on other triggers | 40 | – | – | – | **taken** (issue #4548) |
 | F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (issue #4549) |
@@ -351,10 +351,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
 | F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (issue #4512) |
 | F109 | Creatures: search a library, mixed timing | 38 | – | – | – | **taken** (issue #4554) |
-| [F110](clusters/F110.md) | Creatures: grant abilities, on other triggers | 38 | 29 | 9 | 0 | open |
+| F110 | Creatures: grant abilities, on other triggers | 38 | – | – | – | **taken** (issue #4560) |
 | F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
 | F112 | Creatures: look at or play cards from the library top, activated | 35 | – | – | – | **taken** (PR #4460) |
-| [F113](clusters/F113.md) | Artifacts: create tokens | 37 | 27 | 10 | 0 | open |
+| F113 | Artifacts: create tokens | 37 | – | – | – | **taken** (issue #4559) |
 | [F114](clusters/F114.md) | Enchantments: put or move counters, on other triggers | 29 | 14 | 15 | 0 | open |
 | [F115](clusters/F115.md) | Creatures: add mana, activated | 1 | 1 | 0 | 0 | leftovers |
 | F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (PR #4436) |
