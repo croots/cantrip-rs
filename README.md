@@ -360,7 +360,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (PR #4436) |
 | F117 | Creatures: animate or change types and colours, in combat | 37 | – | – | – | **taken** (PR #4446) |
 | F118 | Creatures: mixed small effects | 35 | – | – | – | **taken** (PR #4592) |
-| F119 | Creatures: draw cards, in combat | 34 | – | – | – | **taken** (issue #4573) |
+| F119 | Creatures: draw cards, in combat | 34 | – | – | – | **taken** (PR #4601) |
 | F120 | Creatures: gain life, on other triggers | 34 | – | – | – | **taken** (PR #4452) |
 | F121 | Creatures: return permanents to hand, on other triggers | 34 | – | – | – | **taken** (PR #4451) |
 | F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (issue #4574) |
