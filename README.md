@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 3,079 |
-| **Free to claim** | **15,484 in 245 clusters** |
+| In an open pull request, or being written now | 3,112 |
+| **Free to claim** | **15,451 in 244 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -364,7 +364,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F120 | Creatures: gain life, on other triggers | 34 | – | – | – | **taken** (PR #4452) |
 | F121 | Creatures: return permanents to hand, on other triggers | 34 | – | – | – | **taken** (PR #4451) |
 | F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (issue #4574) |
-| [F123](clusters/F123.md) | Creatures: draw cards, on damage | 33 | 28 | 5 | 0 | open |
+| F123 | Creatures: draw cards, on damage | 33 | – | – | – | **taken** (issue #4583) |
 | [F124](clusters/F124.md) | Creatures: add mana, mixed timing | 32 | 27 | 5 | 0 | open |
 | [F125](clusters/F125.md) | Everything else | 33 | 20 | 13 | 0 | open |
 | F126 | Creatures: deal damage, in combat | 33 | – | – | – | **taken** (PR #4499) |
