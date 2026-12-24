@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,532 |
-| **Free to claim** | **16,031 in 259 clusters** |
+| In an open pull request, or being written now | 2,651 |
+| **Free to claim** | **15,912 in 256 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -344,9 +344,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (issue #4537) |
 | F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (issue #4508) |
 | F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (issue #4511) |
-| [F103](clusters/F103.md) | Spells: Unusual effects | 40 | 22 | 18 | 0 | open |
-| [F104](clusters/F104.md) | Enchantments: draw cards, on other triggers | 40 | 30 | 10 | 0 | open |
-| [F105](clusters/F105.md) | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | 30 | 9 | 0 | open |
+| F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (issue #4547) |
+| F104 | Enchantments: draw cards, on other triggers | 40 | – | – | – | **taken** (issue #4548) |
+| F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (issue #4549) |
 | [F106](clusters/F106.md) | Creatures: tap, untap, freeze, on other triggers | 39 | 30 | 9 | 0 | open |
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
 | F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (issue #4512) |
