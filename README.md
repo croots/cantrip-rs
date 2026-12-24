@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,947 |
-| **Free to claim** | **15,616 in 249 clusters** |
+| In an open pull request, or being written now | 3,011 |
+| **Free to claim** | **15,552 in 247 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -355,11 +355,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
 | F112 | Creatures: look at or play cards from the library top, activated | 35 | – | – | – | **taken** (PR #4460) |
 | F113 | Artifacts: create tokens | 37 | – | – | – | **taken** (issue #4559) |
-| [F114](clusters/F114.md) | Enchantments: put or move counters, on other triggers | 29 | 14 | 15 | 0 | open |
+| F114 | Enchantments: put or move counters, on other triggers | 29 | – | – | – | **taken** (issue #4564) |
 | [F115](clusters/F115.md) | Creatures: add mana, activated | 1 | 1 | 0 | 0 | leftovers |
 | F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (PR #4436) |
 | F117 | Creatures: animate or change types and colours, in combat | 37 | – | – | – | **taken** (PR #4446) |
-| [F118](clusters/F118.md) | Creatures: mixed small effects | 35 | 21 | 14 | 0 | open |
+| F118 | Creatures: mixed small effects | 35 | – | – | – | **taken** (issue #4565) |
 | [F119](clusters/F119.md) | Creatures: draw cards, in combat | 34 | 19 | 15 | 0 | open |
 | F120 | Creatures: gain life, on other triggers | 34 | – | – | – | **taken** (PR #4452) |
 | F121 | Creatures: return permanents to hand, on other triggers | 34 | – | – | – | **taken** (PR #4451) |
