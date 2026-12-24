@@ -318,7 +318,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F074](clusters/F074.md) | Spells: Fight or bite | 52 | 51 | 1 | 0 | open |
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 51 | 39 | 12 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 52 | 33 | 19 | 0 | open |
-| F077 | Creatures: create tokens, when it dies | 52 | – | – | – | **taken** (issue #4552) |
+| F077 | Creatures: create tokens, when it dies | 52 | – | – | – | **taken** (PR #4584) |
 | [F078](clusters/F078.md) | Artifacts: deal damage | 52 | 45 | 7 | 0 | open |
 | F079 | Creatures: return permanents to hand, activated | 49 | – | – | – | **taken** (PR #4582) |
 | F080 | Auras on lands | 50 | – | – | – | **taken** (PR #4561) |
