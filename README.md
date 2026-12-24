@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 3,497 |
-| **Free to claim** | **15,066 in 231 clusters** |
+| In an open pull request, or being written now | 3,606 |
+| **Free to claim** | **14,957 in 227 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -394,16 +394,16 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F150 | Creatures: buff a group, in combat | 29 | – | – | – | **taken** (PR #4469) |
 | F151 | Creatures: unusual effects, activated | 27 | – | – | – | **taken** (issue #4602) |
 | F152 | Creatures: put cards from hand onto the battlefield | 28 | – | – | – | **taken** (issue #4603) |
-| [F153](clusters/F153.md) | Enchantments: unusual effects | 28 | 13 | 15 | 0 | open |
+| F153 | Enchantments: unusual effects | 28 | – | – | – | **taken** (issue #4608) |
 | F154 | Creatures: draw cards, mixed timing | 28 | – | – | – | **taken** (issue #4604) |
 | F155 | Spells: Stop or force attacks, blocks, spells | 28 | – | – | – | **taken** (issue #4605) |
 | F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (issue #4606) |
 | F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (issue #4607) |
-| [F158](clusters/F158.md) | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | 16 | 11 | 0 | open |
-| [F159](clusters/F159.md) | Enchantments: animate or change types and colours | 27 | 8 | 19 | 0 | open |
+| F158 | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | – | – | – | **taken** (issue #4609) |
+| F159 | Enchantments: animate or change types and colours | 27 | – | – | – | **taken** (issue #4610) |
 | F160 | Creatures: gain life, when it enters | 27 | – | – | – | **taken** (PR #4506) |
 | F161 | Creatures: size that counts something, mixed timing | 27 | – | – | – | **taken** (PR #4507) |
-| [F162](clusters/F162.md) | Spells: Mill and graveyard hate | 27 | 16 | 11 | 0 | open |
+| F162 | Spells: Mill and graveyard hate | 27 | – | – | – | **taken** (issue #4611) |
 | [F163](clusters/F163.md) | Enchantments: draw cards, mixed timing | 27 | 15 | 12 | 0 | open |
 | [F164](clusters/F164.md) | Creatures: discard and hand attack, when it enters | 26 | 22 | 4 | 0 | open |
 | [F165](clusters/F165.md) | Creatures: look at or play cards from the library top, on other triggers | 26 | 22 | 4 | 0 | open |
