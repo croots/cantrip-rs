@@ -350,7 +350,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F106 | Creatures: tap, untap, freeze, on other triggers | 39 | – | – | – | **taken** (PR #4571) |
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
 | F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (PR #4577) |
-| F109 | Creatures: search a library, mixed timing | 38 | – | – | – | **taken** (issue #4554) |
+| F109 | Creatures: search a library, mixed timing | 38 | – | – | – | **taken** (PR #4594) |
 | F110 | Creatures: grant abilities, on other triggers | 38 | – | – | – | **taken** (PR #4588) |
 | F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
 | F112 | Creatures: look at or play cards from the library top, activated | 35 | – | – | – | **taken** (PR #4460) |
