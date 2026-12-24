@@ -327,7 +327,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F083](clusters/F083.md) | Spells: Copy spells, permanents, tokens | 48 | 36 | 12 | 0 | open |
 | [F084](clusters/F084.md) | Creatures: return creatures from graveyard to battlefield, mixed timing | 48 | 41 | 7 | 0 | open |
 | [F085](clusters/F085.md) | Creatures: library and graveyard order | 46 | 27 | 19 | 0 | open |
-| F086 | Creatures: look at or play cards from the library top, when it enters | 47 | – | – | – | **taken** (issue #4527) |
+| F086 | Creatures: look at or play cards from the library top, when it enters | 47 | – | – | – | **taken** (PR #4579) |
 | F087 | Creatures: stop or force attacks, blocks, spells, activated | 46 | – | – | – | **taken** (PR #4575) |
 | F088 | Creatures: gain life, mixed timing | 46 | – | – | – | **taken** (PR #4576) |
 | F089 | Enchantments: create tokens, on other triggers | 46 | – | – | – | **taken** (issue #4536) |
@@ -341,7 +341,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (PR #4457) |
 | F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (PR #4447) |
 | F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (PR #4567) |
-| F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (issue #4537) |
+| F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (PR #4578) |
 | F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (PR #4566) |
 | F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (PR #4563) |
 | F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (issue #4547) |
