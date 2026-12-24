@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 2,795 |
-| **Free to claim** | **15,768 in 253 clusters** |
+| In an open pull request, or being written now | 2,872 |
+| **Free to claim** | **15,691 in 251 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -226,8 +226,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M081 | Embalm, eternalize, scavenge | 0 | 0 | 0 | 0 | done |
 | M082 | Awaken | 15 | – | – | – | **taken** (PR #4521) |
 | M083 | Explore | 15 | – | – | – | **taken** (PR #4546) |
-| M084 | Boast | 15 | – | – | – | **taken** (issue #4514) |
-| M085 | Meld pairs | 15 | – | – | – | **taken** (issue #4529) |
+| M084 | Boast | 15 | – | – | – | **taken** (PR #4556) |
+| M085 | Meld pairs | 15 | – | – | – | **taken** (PR #4558) |
 | M086 | Umbra armor | 15 | – | – | – | **taken** (PR #4516) |
 | [M087](clusters/M087.md) | Transformers: living metal, convert | 14 | 0 | 0 | 14 (Convert, Living metal, More Than Meets the Eye) | open |
 | M088 | Prototype | 13 | – | – | – | **taken** (issue #4530) |
@@ -235,7 +235,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M090 | One-off mechanics | 13 | – | – | – | **taken** (issue #4538) |
 | [M091](clusters/M091.md) | Champion | 12 | 0 | 12 | 0 | open |
 | [M092](clusters/M092.md) | Detain | 12 | 0 | 12 | 0 | open |
-| M093 | Extort | 8 | – | – | – | **taken** (issue #4531) |
+| M093 | Extort | 8 | – | – | – | **taken** (PR #4557) |
 | M094 | Read Ahead | 8 | – | – | – | **taken** (issue #4539) |
 
 ### Function
@@ -347,10 +347,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (issue #4547) |
 | F104 | Enchantments: draw cards, on other triggers | 40 | – | – | – | **taken** (issue #4548) |
 | F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (issue #4549) |
-| [F106](clusters/F106.md) | Creatures: tap, untap, freeze, on other triggers | 39 | 30 | 9 | 0 | open |
+| F106 | Creatures: tap, untap, freeze, on other triggers | 39 | – | – | – | **taken** (issue #4553) |
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
 | F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (issue #4512) |
-| [F109](clusters/F109.md) | Creatures: search a library, mixed timing | 38 | 30 | 8 | 0 | open |
+| F109 | Creatures: search a library, mixed timing | 38 | – | – | – | **taken** (issue #4554) |
 | [F110](clusters/F110.md) | Creatures: grant abilities, on other triggers | 38 | 29 | 9 | 0 | open |
 | F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
 | F112 | Creatures: look at or play cards from the library top, activated | 35 | – | – | – | **taken** (PR #4460) |
@@ -428,7 +428,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F184 | Creatures: mill and graveyard hate, when it enters | 0 | 0 | 0 | 0 | done |
 | [F185](clusters/F185.md) | Creatures: animate or change types and colours, mixed timing | 24 | 18 | 6 | 0 | open |
 | F186 | Creatures: discard and hand attack, activated | 24 | – | – | – | **taken** (PR #4540) |
-| F187 | Artifacts: destroy or exile one target | 24 | – | – | – | **taken** (issue #4497) |
+| F187 | Artifacts: destroy or exile one target | 24 | – | – | – | **taken** (PR #4555) |
 | [F188](clusters/F188.md) | Creatures: buff a group, mixed timing | 23 | 19 | 4 | 0 | open |
 | F189 | Spells: Draw then discard (loot, rummage, wheel) | 0 | 0 | 0 | 0 | done |
 | [F190](clusters/F190.md) | Creatures: deal damage, always on | 23 | 18 | 5 | 0 | open |
