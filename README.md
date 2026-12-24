@@ -344,7 +344,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (PR #4578) |
 | F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (PR #4566) |
 | F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (PR #4563) |
-| F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (issue #4547) |
+| F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (PR #4586) |
 | F104 | Enchantments: draw cards, on other triggers | 40 | – | – | – | **taken** (issue #4548) |
 | F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (issue #4549) |
 | F106 | Creatures: tap, untap, freeze, on other triggers | 39 | – | – | – | **taken** (PR #4571) |
