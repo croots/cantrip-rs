@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 3,112 |
-| **Free to claim** | **15,451 in 244 clusters** |
+| In an open pull request, or being written now | 3,145 |
+| **Free to claim** | **15,418 in 243 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -368,7 +368,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F124](clusters/F124.md) | Creatures: add mana, mixed timing | 32 | 27 | 5 | 0 | open |
 | [F125](clusters/F125.md) | Everything else | 33 | 20 | 13 | 0 | open |
 | F126 | Creatures: deal damage, in combat | 33 | – | – | – | **taken** (PR #4499) |
-| [F127](clusters/F127.md) | Enchantments: life loss and drain | 33 | 26 | 7 | 0 | open |
+| F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (issue #4585) |
 | [F128](clusters/F128.md) | Curses | 33 | 20 | 13 | 0 | open |
 | F129 | Creatures: deal damage, mixed timing | 33 | – | – | – | **taken** (PR #4470) |
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
