@@ -1,16 +1,16 @@
 # Card sprint: every remaining card, by cluster
 
-The engine still lacks about 19,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
+The engine still lacks about 18,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
+Lists made on 24 December 2026, from `main` at `24d2c4e8dd`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 4,166 |
-| **Free to claim** | **14,397 in 213 clusters** |
+| Landed on `main` since | 2,933 |
+| In an open pull request, or being written now | 3,401 |
+| **Free to claim** | **14,402 in 217 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -103,7 +103,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T003](clusters/T003.md) | Tribal: Human | 124 | 88 | 36 | 0 | open |
 | [T004](clusters/T004.md) | Tribal: choose a creature type | 124 | 66 | 58 | 0 | open |
 | [T005](clusters/T005.md) | Tribal: small types | 122 | 69 | 53 | 0 | open |
-| [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 2 | 2 (Encore, Fateseal) | leftovers |
+| [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
 | [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 94 | 77 | 17 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 88 | 56 | 32 | 0 | open |
 | [T009](clusters/T009.md) | Tribal: Goblin | 86 | 71 | 15 | 0 | open |
@@ -171,7 +171,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M026](clusters/M026.md) | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 82 | 54 | 28 | 0 | open |
 | [M027](clusters/M027.md) | Prowl, freerunning, spectacle, surge (alternative costs) | 2 | 1 | 1 | 0 | leftovers |
 | M028 | Time counters: suspend, time travel | 0 | 0 | 0 | 0 | done |
-| M029 | Goad | 68 | – | – | – | **taken** (PR #4441) |
+| M029 | Goad | 0 | 0 | 0 | 0 | done |
 | [M030](clusters/M030.md) | Cast from graveyard: retrace, escape, jump-start, dredge, recover | 1 | 0 | 1 | 0 | leftovers |
 | M031 | Evasion keywords: shadow, horsemanship, skulk, unleash, riot | 0 | 0 | 0 | 0 | done |
 | M032 | Monarch and initiative | 0 | 0 | 0 | 0 | done |
@@ -193,25 +193,25 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M048](clusters/M048.md) | Fuse and aftermath split cards | 1 | 1 | 0 | 0 | leftovers |
 | M049 | Venture into the dungeon | 37 | – | – | – | **taken** (PR #4541) |
 | M050 | Buyback | 0 | 0 | 0 | 0 | done |
-| M051 | Bushido | 36 | – | – | – | **taken** (PR #4449) |
+| [M051](clusters/M051.md) | Bushido | 1 | 0 | 1 | 0 | leftovers |
 | M052 | The Ring tempts you | 35 | – | – | – | **taken** (PR #4433) |
-| M053 | Battles (Sieges) | 34 | – | – | – | **taken** (PR #4438) |
+| M053 | Battles (Sieges) | 0 | 0 | 0 | 0 | done |
 | M054 | Persist, undying, wither | 0 | 0 | 0 | 0 | done |
 | [M055](clusters/M055.md) | Daybound | 1 | 0 | 1 | 0 | leftovers |
 | M056 | Mutate | 0 | 0 | 0 | 0 | done |
 | [M057](clusters/M057.md) | Constellation | 1 | 1 | 0 | 0 | leftovers |
 | M058 | Exert | 0 | 0 | 0 | 0 | done |
-| M059 | Afterlife, afflict, soulshift, haunt | 31 | – | – | – | **taken** (PR #4501) |
-| M060 | Clash and kinship | 29 | – | – | – | **taken** (PR #4440) |
+| M059 | Afterlife, afflict, soulshift, haunt | 0 | 0 | 0 | 0 | done |
+| M060 | Clash and kinship | 0 | 0 | 0 | 0 | done |
 | M061 | Rebound | 0 | 0 | 0 | 0 | done |
 | M062 | Splice | 0 | 0 | 0 | 0 | done |
-| M063 | Doctor's companion | 27 | – | – | – | **taken** (PR #4525) |
+| [M063](clusters/M063.md) | Doctor's companion | 1 | 0 | 1 | 0 | leftovers |
 | M064 | Populate | 26 | – | – | – | **taken** (PR #4439) |
-| M065 | Soulshift | 26 | – | – | – | **taken** (PR #4427) |
-| M066 | Choose a background | 25 | – | – | – | **taken** (PR #4435) |
-| M067 | Encore | 25 | – | – | – | **taken** (PR #4482) |
-| M068 | Disturb | 25 | – | – | – | **taken** (PR #4458) |
-| M069 | Exploit | 23 | – | – | – | **taken** (PR #4434) |
+| M065 | Soulshift | 0 | 0 | 0 | 0 | done |
+| [M066](clusters/M066.md) | Choose a background | 3 | 1 | 2 | 0 | leftovers |
+| M067 | Encore | 0 | 0 | 0 | 0 | done |
+| M068 | Disturb | 0 | 0 | 0 | 0 | done |
+| M069 | Exploit | 0 | 0 | 0 | 0 | done |
 | M070 | Level Up | 0 | 0 | 0 | 0 | done |
 | [M071](clusters/M071.md) | Soulbond | 1 | 1 | 0 | 0 | leftovers |
 | M072 | Incubate | 21 | – | – | – | **taken** (PR #4474) |
@@ -219,16 +219,16 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M074](clusters/M074.md) | Split second | 1 | 1 | 0 | 0 | leftovers |
 | M075 | Traps | 0 | 0 | 0 | 0 | done |
 | M076 | Backup | 0 | 0 | 0 | 0 | done |
-| M077 | Connive | 17 | – | – | – | **taken** (PR #4425) |
+| M077 | Connive | 0 | 0 | 0 | 0 | done |
 | M078 | Enrage | 0 | 0 | 0 | 0 | done |
 | M079 | Ninjutsu | 0 | 0 | 0 | 0 | done |
-| M080 | Classes and Cases | 17 | – | – | – | **taken** (PR #4468) |
+| M080 | Classes and Cases | 0 | 0 | 0 | 0 | done |
 | M081 | Embalm, eternalize, scavenge | 0 | 0 | 0 | 0 | done |
-| M082 | Awaken | 15 | – | – | – | **taken** (PR #4521) |
+| M082 | Awaken | 0 | 0 | 0 | 0 | done |
 | M083 | Explore | 15 | – | – | – | **taken** (PR #4546) |
 | M084 | Boast | 15 | – | – | – | **taken** (PR #4556) |
 | M085 | Meld pairs | 15 | – | – | – | **taken** (PR #4558) |
-| M086 | Umbra armor | 15 | – | – | – | **taken** (PR #4516) |
+| M086 | Umbra armor | 0 | 0 | 0 | 0 | done |
 | M087 | Transformers: living metal, convert | 14 | – | – | – | **taken** (issue #4616) |
 | M088 | Prototype | 13 | – | – | – | **taken** (PR #4562) |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
@@ -333,12 +333,12 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F089 | Enchantments: create tokens, on other triggers | 46 | – | – | – | **taken** (PR #4590) |
 | F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (PR #4572) |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
-| F092 | Creatures: discard and hand attack, mixed timing | 45 | – | – | – | **taken** (PR #4461) |
+| F092 | Creatures: discard and hand attack, mixed timing | 0 | 0 | 0 | 0 | done |
 | F093 | Creatures: tap, untap, freeze, in combat | 43 | – | – | – | **taken** (PR #4581) |
-| F094 | Creatures: counter spells | 43 | – | – | – | **taken** (PR #4495) |
+| F094 | Creatures: counter spells | 42 | – | – | – | **taken** (PR #4495) |
 | F095 | Creatures: regenerate | 42 | – | – | – | **taken** (PR #4437) |
 | F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (PR #4471) |
-| F097 | Creatures: deal damage, when it enters | 41 | – | – | – | **taken** (PR #4457) |
+| F097 | Creatures: deal damage, when it enters | 0 | 0 | 0 | 0 | done |
 | F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (PR #4447) |
 | F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (PR #4567) |
 | F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (PR #4578) |
@@ -358,16 +358,16 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F114 | Enchantments: put or move counters, on other triggers | 29 | – | – | – | **taken** (PR #4593) |
 | [F115](clusters/F115.md) | Creatures: add mana, activated | 1 | 1 | 0 | 0 | leftovers |
 | F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (PR #4436) |
-| F117 | Creatures: animate or change types and colours, in combat | 37 | – | – | – | **taken** (PR #4446) |
+| F117 | Creatures: animate or change types and colours, in combat | 0 | 0 | 0 | 0 | done |
 | F118 | Creatures: mixed small effects | 35 | – | – | – | **taken** (PR #4592) |
 | F119 | Creatures: draw cards, in combat | 34 | – | – | – | **taken** (PR #4601) |
-| F120 | Creatures: gain life, on other triggers | 34 | – | – | – | **taken** (PR #4452) |
-| F121 | Creatures: return permanents to hand, on other triggers | 34 | – | – | – | **taken** (PR #4451) |
+| F120 | Creatures: gain life, on other triggers | 0 | 0 | 0 | 0 | done |
+| F121 | Creatures: return permanents to hand, on other triggers | 0 | 0 | 0 | 0 | done |
 | F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (PR #4635) |
 | F123 | Creatures: draw cards, on damage | 33 | – | – | – | **taken** (PR #4636) |
-| F124 | Creatures: add mana, mixed timing | 33 | – | – | – | **taken** (issue #4595) |
+| F124 | Creatures: add mana, mixed timing | 32 | – | – | – | **taken** (issue #4595) |
 | F125 | Everything else | 33 | – | – | – | **taken** (issue #4596) |
-| F126 | Creatures: deal damage, in combat | 33 | – | – | – | **taken** (PR #4499) |
+| F126 | Creatures: deal damage, in combat | 0 | 0 | 0 | 0 | done |
 | F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (PR #4637) |
 | F128 | Curses | 33 | – | – | – | **taken** (issue #4597) |
 | F129 | Creatures: deal damage, mixed timing | 33 | – | – | – | **taken** (PR #4470) |
@@ -378,19 +378,19 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (PR #4481) |
 | F135 | Creatures: copy spells, permanents, tokens, mixed timing | 32 | – | – | – | **taken** (PR #4580) |
 | F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (PR #4473) |
-| F137 | Creatures: destroy or exile one target, in combat | 31 | – | – | – | **taken** (PR #4500) |
-| F138 | Creatures: copy spells, permanents, tokens, activated | 31 | – | – | – | **taken** (PR #4524) |
+| F137 | Creatures: destroy or exile one target, in combat | 0 | 0 | 0 | 0 | done |
+| F138 | Creatures: copy spells, permanents, tokens, activated | 0 | 0 | 0 | 0 | done |
 | F139 | Creatures: search a library, activated | 29 | – | – | – | **taken** (PR #4450) |
-| [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 30 | – | – | – | **taken** (PR #4523) |
+| [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 1 | 0 | 1 | 0 | leftovers |
 | F141 | Creatures: draw then discard (loot, rummage, wheel) | 30 | – | – | – | **taken** (PR #4475) |
 | F142 | Enchantments: gain life | 30 | – | – | – | **taken** (PR #4493) |
-| F143 | Creatures: create tokens, mixed timing | 30 | – | – | – | **taken** (PR #4517) |
+| F143 | Creatures: create tokens, mixed timing | 29 | – | – | – | **taken** (PR #4517) |
 | F144 | Creatures: make a player sacrifice, on other triggers | 30 | – | – | – | **taken** (PR #4492) |
 | F145 | Creatures: grant abilities, in combat | 29 | – | – | – | **taken** (issue #4599) |
 | F146 | Creatures: change combat rules, mixed timing | 29 | – | – | – | **taken** (issue #4600) |
-| F147 | Enchantments: deal damage, activated | 29 | – | – | – | **taken** (PR #4510) |
+| F147 | Enchantments: deal damage, activated | 0 | 0 | 0 | 0 | done |
 | F148 | Creatures: gain life, activated | 29 | – | – | – | **taken** (PR #4494) |
-| F149 | Creatures: scry and surveil | 29 | – | – | – | **taken** (PR #4498) |
+| F149 | Creatures: scry and surveil | 28 | – | – | – | **taken** (PR #4498) |
 | F150 | Creatures: buff a group, in combat | 29 | – | – | – | **taken** (PR #4469) |
 | F151 | Creatures: unusual effects, activated | 27 | – | – | – | **taken** (issue #4602) |
 | F152 | Creatures: put cards from hand onto the battlefield | 28 | – | – | – | **taken** (issue #4603) |
