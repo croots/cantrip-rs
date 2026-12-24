@@ -9,8 +9,8 @@ Lists made on 22 December 2026, from `main` at `775845035d`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 2,173 |
-| In an open pull request, or being written now | 3,011 |
-| **Free to claim** | **15,552 in 247 clusters** |
+| In an open pull request, or being written now | 3,079 |
+| **Free to claim** | **15,484 in 245 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -328,8 +328,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F084](clusters/F084.md) | Creatures: return creatures from graveyard to battlefield, mixed timing | 48 | 41 | 7 | 0 | open |
 | [F085](clusters/F085.md) | Creatures: library and graveyard order | 46 | 27 | 19 | 0 | open |
 | F086 | Creatures: look at or play cards from the library top, when it enters | 47 | – | – | – | **taken** (issue #4527) |
-| F087 | Creatures: stop or force attacks, blocks, spells, activated | 46 | – | – | – | **taken** (issue #4528) |
-| F088 | Creatures: gain life, mixed timing | 46 | – | – | – | **taken** (issue #4515) |
+| F087 | Creatures: stop or force attacks, blocks, spells, activated | 46 | – | – | – | **taken** (PR #4575) |
+| F088 | Creatures: gain life, mixed timing | 46 | – | – | – | **taken** (PR #4576) |
 | F089 | Enchantments: create tokens, on other triggers | 46 | – | – | – | **taken** (issue #4536) |
 | F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (PR #4572) |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
@@ -349,7 +349,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (issue #4549) |
 | F106 | Creatures: tap, untap, freeze, on other triggers | 39 | – | – | – | **taken** (PR #4571) |
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
-| F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (issue #4512) |
+| F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (PR #4577) |
 | F109 | Creatures: search a library, mixed timing | 38 | – | – | – | **taken** (issue #4554) |
 | F110 | Creatures: grant abilities, on other triggers | 38 | – | – | – | **taken** (issue #4560) |
 | F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
@@ -360,10 +360,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (PR #4436) |
 | F117 | Creatures: animate or change types and colours, in combat | 37 | – | – | – | **taken** (PR #4446) |
 | F118 | Creatures: mixed small effects | 35 | – | – | – | **taken** (issue #4565) |
-| [F119](clusters/F119.md) | Creatures: draw cards, in combat | 34 | 19 | 15 | 0 | open |
+| F119 | Creatures: draw cards, in combat | 34 | – | – | – | **taken** (issue #4573) |
 | F120 | Creatures: gain life, on other triggers | 34 | – | – | – | **taken** (PR #4452) |
 | F121 | Creatures: return permanents to hand, on other triggers | 34 | – | – | – | **taken** (PR #4451) |
-| [F122](clusters/F122.md) | Creatures: make a player sacrifice, mixed timing | 34 | 24 | 10 | 0 | open |
+| F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (issue #4574) |
 | [F123](clusters/F123.md) | Creatures: draw cards, on damage | 33 | 28 | 5 | 0 | open |
 | [F124](clusters/F124.md) | Creatures: add mana, mixed timing | 32 | 27 | 5 | 0 | open |
 | [F125](clusters/F125.md) | Everything else | 33 | 20 | 13 | 0 | open |
