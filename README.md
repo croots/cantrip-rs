@@ -346,15 +346,15 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (PR #4563) |
 | F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (PR #4586) |
 | F104 | Enchantments: draw cards, on other triggers | 40 | – | – | – | **taken** (issue #4548) |
-| F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (issue #4549) |
+| F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (PR #4589) |
 | F106 | Creatures: tap, untap, freeze, on other triggers | 39 | – | – | – | **taken** (PR #4571) |
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
 | F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (PR #4577) |
 | F109 | Creatures: search a library, mixed timing | 38 | – | – | – | **taken** (issue #4554) |
-| F110 | Creatures: grant abilities, on other triggers | 38 | – | – | – | **taken** (issue #4560) |
+| F110 | Creatures: grant abilities, on other triggers | 38 | – | – | – | **taken** (PR #4588) |
 | F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
 | F112 | Creatures: look at or play cards from the library top, activated | 35 | – | – | – | **taken** (PR #4460) |
-| F113 | Artifacts: create tokens | 37 | – | – | – | **taken** (issue #4559) |
+| F113 | Artifacts: create tokens | 37 | – | – | – | **taken** (PR #4587) |
 | F114 | Enchantments: put or move counters, on other triggers | 29 | – | – | – | **taken** (issue #4564) |
 | [F115](clusters/F115.md) | Creatures: add mana, activated | 1 | 1 | 0 | 0 | leftovers |
 | F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (PR #4436) |
