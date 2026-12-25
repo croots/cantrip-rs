@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 1,590 |
-| **Free to claim** | **13,970 in 227 clusters** |
+| In an open pull request, or being written now | 1,654 |
+| **Free to claim** | **13,906 in 226 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 172 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -276,7 +276,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F032](clusters/F032.md) | Creatures: grant abilities, always on | 101 | 62 | 39 | 0 | open |
 | [F033](clusters/F033.md) | Creatures: pump one creature, always on | 102 | 98 | 4 | 0 | open |
 | [F034](clusters/F034.md) | Commander matters | 99 | 68 | 31 | 0 | open |
-| [F035](clusters/F035.md) | Spells: Pump one creature | 98 | 96 | 2 | 0 | open |
+| [F035](clusters/F035.md) | Spells: Pump one creature | 64 | – | – | – | **taken** (issue #4675) |
 | [F036](clusters/F036.md) | Creatures: create tokens, on other triggers | 94 | 75 | 19 | 0 | open |
 | [F037](clusters/F037.md) | Spells: Create tokens | 93 | 76 | 17 | 0 | open |
 | [F038](clusters/F038.md) | Spells: Return cards from graveyard to hand or library | 92 | 80 | 12 | 0 | open |
