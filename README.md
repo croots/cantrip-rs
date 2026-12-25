@@ -387,7 +387,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F143](clusters/F143.md) | Creatures: create tokens, mixed timing | 2 | 0 | 2 | 0 | leftovers |
 | F144 | Creatures: make a player sacrifice, on other triggers | 0 | 0 | 0 | 0 | done |
 | F145 | Creatures: grant abilities, in combat | 29 | – | – | – | **taken** (PR #4647) |
-| F146 | Creatures: change combat rules, mixed timing | 29 | – | – | – | **taken** (issue #4600) |
+| F146 | Creatures: change combat rules, mixed timing | 29 | – | – | – | **taken** (PR #4728) |
 | F147 | Enchantments: deal damage, activated | 0 | 0 | 0 | 0 | done |
 | F148 | Creatures: gain life, activated | 0 | 0 | 0 | 0 | done |
 | F149 | Creatures: scry and surveil | 0 | 0 | 0 | 0 | done |
