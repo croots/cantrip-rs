@@ -233,7 +233,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M088 | Prototype | 0 | 0 | 0 | 0 | done |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
 | M090 | One-off mechanics | 0 | 0 | 0 | 0 | done |
-| M091 | Champion | 12 | – | – | – | **taken** (issue #4617) |
+| M091 | Champion | 12 | – | – | – | **taken** (PR #4658) |
 | M092 | Detain | 12 | – | – | – | **taken** (issue #4618) |
 | M093 | Extort | 0 | 0 | 0 | 0 | done |
 | M094 | Read Ahead | 0 | 0 | 0 | 0 | done |
@@ -396,7 +396,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F152 | Creatures: put cards from hand onto the battlefield | 28 | – | – | – | **taken** (PR #4651) |
 | F153 | Enchantments: unusual effects | 28 | – | – | – | **taken** (issue #4608) |
 | F154 | Creatures: draw cards, mixed timing | 28 | – | – | – | **taken** (issue #4604) |
-| F155 | Spells: Stop or force attacks, blocks, spells | 28 | – | – | – | **taken** (issue #4605) |
+| F155 | Spells: Stop or force attacks, blocks, spells | 28 | – | – | – | **taken** (PR #4657) |
 | F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (issue #4606) |
 | F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (PR #4649) |
 | F158 | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | – | – | – | **taken** (issue #4609) |
