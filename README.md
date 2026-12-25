@@ -365,7 +365,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F121 | Creatures: return permanents to hand, on other triggers | 0 | 0 | 0 | 0 | done |
 | F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (PR #4635) |
 | F123 | Creatures: draw cards, on damage | 33 | – | – | – | **taken** (PR #4636) |
-| F124 | Creatures: add mana, mixed timing | 32 | – | – | – | **taken** (issue #4595) |
+| F124 | Creatures: add mana, mixed timing | 32 | – | – | – | **taken** (PR #4690) |
 | F125 | Everything else | 33 | – | – | – | **taken** (issue #4596) |
 | F126 | Creatures: deal damage, in combat | 0 | 0 | 0 | 0 | done |
 | F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (PR #4637) |
@@ -374,7 +374,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
 | [F131](clusters/F131.md) | Spells: Add mana | 3 | 2 | 1 | 0 | leftovers |
 | F132 | Creatures: buff a group, activated | 0 | 0 | 0 | 0 | done |
-| F133 | Creatures: prevent or redirect damage, always on | 31 | – | – | – | **taken** (issue #4598) |
+| F133 | Creatures: prevent or redirect damage, always on | 31 | – | – | – | **taken** (PR #4689) |
 | F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 0 | 0 | 0 | 0 | done |
 | F135 | Creatures: copy spells, permanents, tokens, mixed timing | 0 | 0 | 0 | 0 | done |
 | F136 | Artifacts: tap, untap, freeze | 0 | 0 | 0 | 0 | done |
@@ -403,11 +403,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F159 | Enchantments: animate or change types and colours | 27 | – | – | – | **taken** (PR #4673) |
 | F160 | Creatures: gain life, when it enters | 0 | 0 | 0 | 0 | done |
 | F161 | Creatures: size that counts something, mixed timing | 0 | 0 | 0 | 0 | done |
-| F162 | Spells: Mill and graveyard hate | 27 | – | – | – | **taken** (issue #4611) |
+| F162 | Spells: Mill and graveyard hate | 27 | – | – | – | **taken** (PR #4691) |
 | F163 | Enchantments: draw cards, mixed timing | 27 | – | – | – | **taken** (issue #4624) |
-| F164 | Creatures: discard and hand attack, when it enters | 26 | – | – | – | **taken** (issue #4625) |
+| F164 | Creatures: discard and hand attack, when it enters | 26 | – | – | – | **taken** (PR #4692) |
 | F165 | Creatures: look at or play cards from the library top, on other triggers | 26 | – | – | – | **taken** (PR #4665) |
-| F166 | Creatures: affect every creature or permanent at once, mixed timing | 26 | – | – | – | **taken** (issue #4627) |
+| F166 | Creatures: affect every creature or permanent at once, mixed timing | 26 | – | – | – | **taken** (PR #4693) |
 | F167 | Enchantments: prevent or redirect damage | 0 | 0 | 0 | 0 | done |
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
 | F169 | Artifacts: draw cards, mixed timing | 26 | – | – | – | **taken** (issue #4628) |
