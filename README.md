@@ -386,7 +386,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F142 | Enchantments: gain life | 0 | 0 | 0 | 0 | done |
 | [F143](clusters/F143.md) | Creatures: create tokens, mixed timing | 2 | 0 | 2 | 0 | leftovers |
 | F144 | Creatures: make a player sacrifice, on other triggers | 0 | 0 | 0 | 0 | done |
-| F145 | Creatures: grant abilities, in combat | 29 | – | – | – | **taken** (issue #4599) |
+| F145 | Creatures: grant abilities, in combat | 29 | – | – | – | **taken** (PR #4647) |
 | F146 | Creatures: change combat rules, mixed timing | 29 | – | – | – | **taken** (issue #4600) |
 | F147 | Enchantments: deal damage, activated | 0 | 0 | 0 | 0 | done |
 | F148 | Creatures: gain life, activated | 0 | 0 | 0 | 0 | done |
@@ -398,7 +398,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F154 | Creatures: draw cards, mixed timing | 28 | – | – | – | **taken** (issue #4604) |
 | F155 | Spells: Stop or force attacks, blocks, spells | 28 | – | – | – | **taken** (issue #4605) |
 | F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (issue #4606) |
-| F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (issue #4607) |
+| F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (PR #4649) |
 | F158 | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | – | – | – | **taken** (issue #4609) |
 | F159 | Enchantments: animate or change types and colours | 27 | – | – | – | **taken** (issue #4610) |
 | F160 | Creatures: gain life, when it enters | 0 | 0 | 0 | 0 | done |
