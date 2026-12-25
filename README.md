@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 2,471 |
-| **Free to claim** | **13,103 in 223 clusters** |
+| In an open pull request, or being written now | 2,551 |
+| **Free to claim** | **13,023 in 222 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -307,10 +307,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F063](clusters/F063.md) | Spells: Life loss and drain | 60 | 48 | 12 | 0 | open |
 | [F064](clusters/F064.md) | Spells: Gain life | 60 | 45 | 15 | 0 | open |
 | F065 | Creatures: tap, untap, freeze, activated | 59 | – | – | – | **taken** (issue #4652) |
-| [F066](clusters/F066.md) | Creatures: unusual effects, always on | 60 | 29 | 31 | 0 | open |
+| [F066](clusters/F066.md) | Creatures: unusual effects, always on | 32 | 22 | 10 | 0 | open |
 | [F067](clusters/F067.md) | Creatures: copy spells, permanents, tokens, on other triggers | 45 | 22 | 23 | 0 | open |
 | [F068](clusters/F068.md) | Auras on other things | 59 | 41 | 18 | 0 | open |
-| [F069](clusters/F069.md) | Spells: Gain or exchange control | 52 | 34 | 18 | 0 | open |
+| F069 | Spells: Gain or exchange control | 0 | 0 | 0 | 0 | done |
 | [F070](clusters/F070.md) | Spells: Tap, untap, freeze | 58 | 51 | 7 | 0 | open |
 | [F071](clusters/F071.md) | Spells: Prevent or redirect damage | 47 | 41 | 6 | 0 | open |
 | [F072](clusters/F072.md) | Creatures: prevent or redirect damage, activated | 42 | 37 | 5 | 0 | open |
