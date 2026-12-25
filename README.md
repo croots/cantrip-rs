@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 2,551 |
-| **Free to claim** | **13,023 in 222 clusters** |
+| In an open pull request, or being written now | 2,588 |
+| **Free to claim** | **12,986 in 222 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -313,7 +313,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F069 | Spells: Gain or exchange control | 0 | 0 | 0 | 0 | done |
 | [F070](clusters/F070.md) | Spells: Tap, untap, freeze | 58 | 51 | 7 | 0 | open |
 | [F071](clusters/F071.md) | Spells: Prevent or redirect damage | 47 | 41 | 6 | 0 | open |
-| [F072](clusters/F072.md) | Creatures: prevent or redirect damage, activated | 42 | 37 | 5 | 0 | open |
+| [F072](clusters/F072.md) | Creatures: prevent or redirect damage, activated | 5 | 4 | 1 | 0 | leftovers |
 | [F073](clusters/F073.md) | Artifacts: put or move counters | 55 | 37 | 18 | 0 | open |
 | [F074](clusters/F074.md) | Spells: Fight or bite | 52 | 51 | 1 | 0 | open |
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 49 | 39 | 10 | 0 | open |
