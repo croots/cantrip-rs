@@ -276,7 +276,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F032](clusters/F032.md) | Creatures: grant abilities, always on | 97 | 61 | 36 | 0 | open |
 | [F033](clusters/F033.md) | Creatures: pump one creature, always on | 101 | 97 | 4 | 0 | open |
 | [F034](clusters/F034.md) | Commander matters | 95 | 65 | 30 | 0 | open |
-| F035 | Spells: Pump one creature | 98 | – | – | – | **taken** (issue #4675) |
+| F035 | Spells: Pump one creature | 98 | – | – | – | **taken** (PR #4740) |
 | [F036](clusters/F036.md) | Creatures: create tokens, on other triggers | 94 | 75 | 19 | 0 | open |
 | [F037](clusters/F037.md) | Spells: Create tokens | 91 | 75 | 16 | 0 | open |
 | [F038](clusters/F038.md) | Spells: Return cards from graveyard to hand or library | 90 | 78 | 12 | 0 | open |
@@ -410,11 +410,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F166 | Creatures: affect every creature or permanent at once, mixed timing | 26 | – | – | – | **taken** (PR #4693) |
 | F167 | Enchantments: prevent or redirect damage | 0 | 0 | 0 | 0 | done |
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
-| F169 | Artifacts: draw cards, mixed timing | 26 | – | – | – | **taken** (issue #4628) |
+| F169 | Artifacts: draw cards, mixed timing | 26 | – | – | – | **taken** (PR #4741) |
 | [F170](clusters/F170.md) | Artifacts: gain life | 1 | 0 | 1 | 0 | leftovers |
 | F171 | Enchantments: deal damage, mixed timing | 26 | – | – | – | **taken** (issue #4629) |
 | F172 | Spells: Exile and return (flicker) | 25 | – | – | – | **taken** (PR #4720) |
-| F173 | Creatures: look at or play cards from the library top, always on | 24 | – | – | – | **taken** (issue #4644) |
+| F173 | Creatures: look at or play cards from the library top, always on | 24 | – | – | – | **taken** (PR #4742) |
 | F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 0 | 0 | 0 | 0 | done |
 | F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (PR #4696) |
 | [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 24 | – | – | – | **taken** (PR #4712) |
