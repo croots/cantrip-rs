@@ -1,16 +1,16 @@
 # Card sprint: every remaining card, by cluster
 
-The engine still lacks about 18,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
+The engine still lacks about 16,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 24 December 2026, from `main` at `24d2c4e8dd`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
+Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 2,933 |
-| In an open pull request, or being written now | 3,560 |
-| **Free to claim** | **14,243 in 214 clusters** |
+| Landed on `main` since | 5,189 |
+| In an open pull request, or being written now | 1,280 |
+| **Free to claim** | **14,267 in 228 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -191,10 +191,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M046](clusters/M046.md) | Living weapon, For Mirrodin!, reconfigure | 1 | 1 | 0 | 0 | leftovers |
 | [M047](clusters/M047.md) | Morbid and revolt | 1 | 1 | 0 | 0 | leftovers |
 | [M048](clusters/M048.md) | Fuse and aftermath split cards | 1 | 1 | 0 | 0 | leftovers |
-| M049 | Venture into the dungeon | 37 | – | – | – | **taken** (PR #4541) |
+| M049 | Venture into the dungeon | 0 | 0 | 0 | 0 | done |
 | M050 | Buyback | 0 | 0 | 0 | 0 | done |
 | [M051](clusters/M051.md) | Bushido | 1 | 0 | 1 | 0 | leftovers |
-| M052 | The Ring tempts you | 35 | – | – | – | **taken** (PR #4433) |
+| M052 | The Ring tempts you | 0 | 0 | 0 | 0 | done |
 | M053 | Battles (Sieges) | 0 | 0 | 0 | 0 | done |
 | M054 | Persist, undying, wither | 0 | 0 | 0 | 0 | done |
 | [M055](clusters/M055.md) | Daybound | 1 | 0 | 1 | 0 | leftovers |
@@ -206,7 +206,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M061 | Rebound | 0 | 0 | 0 | 0 | done |
 | M062 | Splice | 0 | 0 | 0 | 0 | done |
 | [M063](clusters/M063.md) | Doctor's companion | 1 | 0 | 1 | 0 | leftovers |
-| M064 | Populate | 26 | – | – | – | **taken** (PR #4439) |
+| M064 | Populate | 0 | 0 | 0 | 0 | done |
 | M065 | Soulshift | 0 | 0 | 0 | 0 | done |
 | [M066](clusters/M066.md) | Choose a background | 3 | 1 | 2 | 0 | leftovers |
 | M067 | Encore | 0 | 0 | 0 | 0 | done |
@@ -214,8 +214,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M069 | Exploit | 0 | 0 | 0 | 0 | done |
 | M070 | Level Up | 0 | 0 | 0 | 0 | done |
 | [M071](clusters/M071.md) | Soulbond | 1 | 1 | 0 | 0 | leftovers |
-| M072 | Incubate | 21 | – | – | – | **taken** (PR #4474) |
-| M073 | Evoke | 20 | – | – | – | **taken** (PR #4426) |
+| M072 | Incubate | 0 | 0 | 0 | 0 | done |
+| M073 | Evoke | 0 | 0 | 0 | 0 | done |
 | [M074](clusters/M074.md) | Split second | 1 | 1 | 0 | 0 | leftovers |
 | M075 | Traps | 0 | 0 | 0 | 0 | done |
 | M076 | Backup | 0 | 0 | 0 | 0 | done |
@@ -225,18 +225,18 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M080 | Classes and Cases | 0 | 0 | 0 | 0 | done |
 | M081 | Embalm, eternalize, scavenge | 0 | 0 | 0 | 0 | done |
 | M082 | Awaken | 0 | 0 | 0 | 0 | done |
-| M083 | Explore | 15 | – | – | – | **taken** (PR #4546) |
-| M084 | Boast | 15 | – | – | – | **taken** (PR #4556) |
-| M085 | Meld pairs | 15 | – | – | – | **taken** (PR #4558) |
+| M083 | Explore | 0 | 0 | 0 | 0 | done |
+| M084 | Boast | 0 | 0 | 0 | 0 | done |
+| [M085](clusters/M085.md) | Meld pairs | 7 | 4 | 3 | 0 | open |
 | M086 | Umbra armor | 0 | 0 | 0 | 0 | done |
 | M087 | Transformers: living metal, convert | 14 | – | – | – | **taken** (issue #4616) |
-| M088 | Prototype | 13 | – | – | – | **taken** (PR #4562) |
+| M088 | Prototype | 0 | 0 | 0 | 0 | done |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
-| M090 | One-off mechanics | 13 | – | – | – | **taken** (PR #4568) |
+| M090 | One-off mechanics | 0 | 0 | 0 | 0 | done |
 | M091 | Champion | 12 | – | – | – | **taken** (issue #4617) |
 | M092 | Detain | 12 | – | – | – | **taken** (issue #4618) |
-| M093 | Extort | 8 | – | – | – | **taken** (PR #4557) |
-| M094 | Read Ahead | 8 | – | – | – | **taken** (PR #4569) |
+| M093 | Extort | 0 | 0 | 0 | 0 | done |
+| M094 | Read Ahead | 0 | 0 | 0 | 0 | done |
 
 ### Function
 
@@ -244,7 +244,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 |---|---|---|---|---|---|---|
 | [F001](clusters/F001.md) | Spells: Destroy or exile one target | 347 | 285 | 62 | 0 | open |
 | [F002](clusters/F002.md) | Spells: Deal damage | 283 | 243 | 40 | 0 | open |
-| [F003](clusters/F003.md) | Planeswalkers | 236 | 153 | 81 | 2 (Rulebreaker, Venture into the dungeon) | open |
+| [F003](clusters/F003.md) | Planeswalkers | 236 | 153 | 82 | 1 (Rulebreaker) | open |
 | [F004](clusters/F004.md) | Auras with triggers | 228 | 191 | 37 | 0 | open |
 | [F005](clusters/F005.md) | Spells: modal (choose one) | 213 | 165 | 48 | 0 | open |
 | [F006](clusters/F006.md) | Creatures: stop or force attacks, blocks, spells, always on | 210 | 180 | 30 | 0 | open |
@@ -318,49 +318,49 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F074](clusters/F074.md) | Spells: Fight or bite | 52 | 51 | 1 | 0 | open |
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 51 | 39 | 12 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 52 | 33 | 19 | 0 | open |
-| F077 | Creatures: create tokens, when it dies | 52 | – | – | – | **taken** (PR #4584) |
+| F077 | Creatures: create tokens, when it dies | 0 | 0 | 0 | 0 | done |
 | [F078](clusters/F078.md) | Artifacts: deal damage | 52 | 45 | 7 | 0 | open |
-| F079 | Creatures: return permanents to hand, activated | 49 | – | – | – | **taken** (PR #4582) |
-| F080 | Auras on lands | 50 | – | – | – | **taken** (PR #4561) |
+| F079 | Creatures: return permanents to hand, activated | 0 | 0 | 0 | 0 | done |
+| F080 | Auras on lands | 0 | 0 | 0 | 0 | done |
 | F081 | Enchantments: buff a group | 0 | 0 | 0 | 0 | done |
-| F082 | Creatures: life loss and drain, activated | 48 | – | – | – | **taken** (PR #4570) |
+| F082 | Creatures: life loss and drain, activated | 0 | 0 | 0 | 0 | done |
 | [F083](clusters/F083.md) | Spells: Copy spells, permanents, tokens | 48 | 36 | 12 | 0 | open |
 | [F084](clusters/F084.md) | Creatures: return creatures from graveyard to battlefield, mixed timing | 48 | 41 | 7 | 0 | open |
 | [F085](clusters/F085.md) | Creatures: library and graveyard order | 46 | 27 | 19 | 0 | open |
-| F086 | Creatures: look at or play cards from the library top, when it enters | 47 | – | – | – | **taken** (PR #4579) |
-| F087 | Creatures: stop or force attacks, blocks, spells, activated | 46 | – | – | – | **taken** (PR #4575) |
-| F088 | Creatures: gain life, mixed timing | 46 | – | – | – | **taken** (PR #4576) |
-| F089 | Enchantments: create tokens, on other triggers | 46 | – | – | – | **taken** (PR #4590) |
-| F090 | Creatures: return cards from graveyard to hand or library, when it enters | 45 | – | – | – | **taken** (PR #4572) |
+| F086 | Creatures: look at or play cards from the library top, when it enters | 0 | 0 | 0 | 0 | done |
+| F087 | Creatures: stop or force attacks, blocks, spells, activated | 0 | 0 | 0 | 0 | done |
+| [F088](clusters/F088.md) | Creatures: gain life, mixed timing | 1 | 0 | 1 | 0 | leftovers |
+| F089 | Enchantments: create tokens, on other triggers | 0 | 0 | 0 | 0 | done |
+| [F090](clusters/F090.md) | Creatures: return cards from graveyard to hand or library, when it enters | 1 | 1 | 0 | 0 | leftovers |
 | [F091](clusters/F091.md) | Enchantments: deal damage, on other triggers | 44 | 35 | 9 | 0 | open |
 | F092 | Creatures: discard and hand attack, mixed timing | 0 | 0 | 0 | 0 | done |
-| F093 | Creatures: tap, untap, freeze, in combat | 43 | – | – | – | **taken** (PR #4581) |
-| F094 | Creatures: counter spells | 42 | – | – | – | **taken** (PR #4495) |
-| F095 | Creatures: regenerate | 42 | – | – | – | **taken** (PR #4437) |
-| F096 | Creatures: return creatures from graveyard to battlefield, activated | 40 | – | – | – | **taken** (PR #4471) |
+| F093 | Creatures: tap, untap, freeze, in combat | 0 | 0 | 0 | 0 | done |
+| [F094](clusters/F094.md) | Creatures: counter spells | 1 | 1 | 0 | 0 | leftovers |
+| [F095](clusters/F095.md) | Creatures: regenerate | 1 | 0 | 1 | 0 | leftovers |
+| F096 | Creatures: return creatures from graveyard to battlefield, activated | 0 | 0 | 0 | 0 | done |
 | F097 | Creatures: deal damage, when it enters | 0 | 0 | 0 | 0 | done |
-| F098 | Artifacts: draw cards, activated | 41 | – | – | – | **taken** (PR #4447) |
-| F099 | Enchantments: destroy or exile one target | 39 | – | – | – | **taken** (PR #4567) |
-| F100 | Creatures: put or move counters, in combat | 41 | – | – | – | **taken** (PR #4578) |
-| F101 | Creatures: draw cards, when it enters | 41 | – | – | – | **taken** (PR #4566) |
-| F102 | Creatures: pump one creature, in combat | 40 | – | – | – | **taken** (PR #4563) |
-| F103 | Spells: Unusual effects | 40 | – | – | – | **taken** (PR #4586) |
-| F104 | Enchantments: draw cards, on other triggers | 40 | – | – | – | **taken** (PR #4591) |
-| F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 39 | – | – | – | **taken** (PR #4589) |
-| F106 | Creatures: tap, untap, freeze, on other triggers | 39 | – | – | – | **taken** (PR #4571) |
+| [F098](clusters/F098.md) | Artifacts: draw cards, activated | 1 | 1 | 0 | 0 | leftovers |
+| F099 | Enchantments: destroy or exile one target | 0 | 0 | 0 | 0 | done |
+| F100 | Creatures: put or move counters, in combat | 0 | 0 | 0 | 0 | done |
+| F101 | Creatures: draw cards, when it enters | 0 | 0 | 0 | 0 | done |
+| F102 | Creatures: pump one creature, in combat | 0 | 0 | 0 | 0 | done |
+| F103 | Spells: Unusual effects | 0 | 0 | 0 | 0 | done |
+| [F104](clusters/F104.md) | Enchantments: draw cards, on other triggers | 1 | 0 | 1 | 0 | leftovers |
+| F105 | Creatures: stop or force attacks, blocks, spells, mixed timing | 0 | 0 | 0 | 0 | done |
+| F106 | Creatures: tap, untap, freeze, on other triggers | 0 | 0 | 0 | 0 | done |
 | [F107](clusters/F107.md) | Creatures: return cards from graveyard to hand or library, activated | 1 | 1 | 0 | 0 | leftovers |
-| F108 | Creatures: fight or bite | 38 | – | – | – | **taken** (PR #4577) |
-| F109 | Creatures: search a library, mixed timing | 38 | – | – | – | **taken** (PR #4594) |
-| F110 | Creatures: grant abilities, on other triggers | 38 | – | – | – | **taken** (PR #4588) |
-| F111 | Creatures: affect every creature or permanent at once, activated | 38 | – | – | – | **taken** (PR #4459) |
-| F112 | Creatures: look at or play cards from the library top, activated | 35 | – | – | – | **taken** (PR #4460) |
-| F113 | Artifacts: create tokens | 37 | – | – | – | **taken** (PR #4587) |
-| F114 | Enchantments: put or move counters, on other triggers | 29 | – | – | – | **taken** (PR #4593) |
+| F108 | Creatures: fight or bite | 0 | 0 | 0 | 0 | done |
+| F109 | Creatures: search a library, mixed timing | 0 | 0 | 0 | 0 | done |
+| F110 | Creatures: grant abilities, on other triggers | 0 | 0 | 0 | 0 | done |
+| F111 | Creatures: affect every creature or permanent at once, activated | 0 | 0 | 0 | 0 | done |
+| F112 | Creatures: look at or play cards from the library top, activated | 0 | 0 | 0 | 0 | done |
+| [F113](clusters/F113.md) | Artifacts: create tokens | 1 | 1 | 0 | 0 | leftovers |
+| F114 | Enchantments: put or move counters, on other triggers | 0 | 0 | 0 | 0 | done |
 | [F115](clusters/F115.md) | Creatures: add mana, activated | 1 | 1 | 0 | 0 | leftovers |
-| F116 | Creatures: tap, untap, freeze, when it enters | 37 | – | – | – | **taken** (PR #4436) |
+| F116 | Creatures: tap, untap, freeze, when it enters | 0 | 0 | 0 | 0 | done |
 | F117 | Creatures: animate or change types and colours, in combat | 0 | 0 | 0 | 0 | done |
-| F118 | Creatures: mixed small effects | 35 | – | – | – | **taken** (PR #4592) |
-| F119 | Creatures: draw cards, in combat | 34 | – | – | – | **taken** (PR #4601) |
+| [F118](clusters/F118.md) | Creatures: mixed small effects | 1 | 0 | 1 | 0 | leftovers |
+| F119 | Creatures: draw cards, in combat | 0 | 0 | 0 | 0 | done |
 | F120 | Creatures: gain life, on other triggers | 0 | 0 | 0 | 0 | done |
 | F121 | Creatures: return permanents to hand, on other triggers | 0 | 0 | 0 | 0 | done |
 | F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (PR #4635) |
@@ -370,28 +370,28 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F126 | Creatures: deal damage, in combat | 0 | 0 | 0 | 0 | done |
 | F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (PR #4637) |
 | F128 | Curses | 33 | – | – | – | **taken** (issue #4597) |
-| F129 | Creatures: deal damage, mixed timing | 33 | – | – | – | **taken** (PR #4470) |
+| F129 | Creatures: deal damage, mixed timing | 0 | 0 | 0 | 0 | done |
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
-| F131 | Spells: Add mana | 32 | – | – | – | **taken** (PR #4480) |
-| F132 | Creatures: buff a group, activated | 31 | – | – | – | **taken** (PR #4448) |
-| F133 | Creatures: prevent or redirect damage, always on | 32 | – | – | – | **taken** (issue #4598) |
-| F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 32 | – | – | – | **taken** (PR #4481) |
-| F135 | Creatures: copy spells, permanents, tokens, mixed timing | 32 | – | – | – | **taken** (PR #4580) |
-| F136 | Artifacts: tap, untap, freeze | 31 | – | – | – | **taken** (PR #4473) |
+| [F131](clusters/F131.md) | Spells: Add mana | 3 | 2 | 1 | 0 | leftovers |
+| F132 | Creatures: buff a group, activated | 0 | 0 | 0 | 0 | done |
+| F133 | Creatures: prevent or redirect damage, always on | 31 | – | – | – | **taken** (issue #4598) |
+| F134 | Creatures: return cards from graveyard to hand or library, on other triggers | 0 | 0 | 0 | 0 | done |
+| F135 | Creatures: copy spells, permanents, tokens, mixed timing | 0 | 0 | 0 | 0 | done |
+| [F136](clusters/F136.md) | Artifacts: tap, untap, freeze | 2 | 1 | 1 | 0 | leftovers |
 | F137 | Creatures: destroy or exile one target, in combat | 0 | 0 | 0 | 0 | done |
 | F138 | Creatures: copy spells, permanents, tokens, activated | 0 | 0 | 0 | 0 | done |
-| F139 | Creatures: search a library, activated | 29 | – | – | – | **taken** (PR #4450) |
+| F139 | Creatures: search a library, activated | 0 | 0 | 0 | 0 | done |
 | [F140](clusters/F140.md) | Enchantments: look at or play cards from the library top | 1 | 0 | 1 | 0 | leftovers |
-| F141 | Creatures: draw then discard (loot, rummage, wheel) | 30 | – | – | – | **taken** (PR #4475) |
-| F142 | Enchantments: gain life | 30 | – | – | – | **taken** (PR #4493) |
-| F143 | Creatures: create tokens, mixed timing | 29 | – | – | – | **taken** (PR #4517) |
-| F144 | Creatures: make a player sacrifice, on other triggers | 30 | – | – | – | **taken** (PR #4492) |
+| [F141](clusters/F141.md) | Creatures: draw then discard (loot, rummage, wheel) | 1 | 1 | 0 | 0 | leftovers |
+| F142 | Enchantments: gain life | 0 | 0 | 0 | 0 | done |
+| [F143](clusters/F143.md) | Creatures: create tokens, mixed timing | 2 | 0 | 2 | 0 | leftovers |
+| F144 | Creatures: make a player sacrifice, on other triggers | 0 | 0 | 0 | 0 | done |
 | F145 | Creatures: grant abilities, in combat | 29 | – | – | – | **taken** (issue #4599) |
 | F146 | Creatures: change combat rules, mixed timing | 29 | – | – | – | **taken** (issue #4600) |
 | F147 | Enchantments: deal damage, activated | 0 | 0 | 0 | 0 | done |
-| F148 | Creatures: gain life, activated | 29 | – | – | – | **taken** (PR #4494) |
-| F149 | Creatures: scry and surveil | 28 | – | – | – | **taken** (PR #4498) |
-| F150 | Creatures: buff a group, in combat | 29 | – | – | – | **taken** (PR #4469) |
+| F148 | Creatures: gain life, activated | 0 | 0 | 0 | 0 | done |
+| F149 | Creatures: scry and surveil | 0 | 0 | 0 | 0 | done |
+| F150 | Creatures: buff a group, in combat | 0 | 0 | 0 | 0 | done |
 | F151 | Creatures: unusual effects, activated | 27 | – | – | – | **taken** (issue #4602) |
 | F152 | Creatures: put cards from hand onto the battlefield | 28 | – | – | – | **taken** (issue #4603) |
 | F153 | Enchantments: unusual effects | 28 | – | – | – | **taken** (issue #4608) |
@@ -401,44 +401,44 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (issue #4607) |
 | F158 | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | – | – | – | **taken** (issue #4609) |
 | F159 | Enchantments: animate or change types and colours | 27 | – | – | – | **taken** (issue #4610) |
-| F160 | Creatures: gain life, when it enters | 27 | – | – | – | **taken** (PR #4506) |
-| F161 | Creatures: size that counts something, mixed timing | 27 | – | – | – | **taken** (PR #4507) |
+| F160 | Creatures: gain life, when it enters | 0 | 0 | 0 | 0 | done |
+| F161 | Creatures: size that counts something, mixed timing | 0 | 0 | 0 | 0 | done |
 | F162 | Spells: Mill and graveyard hate | 27 | – | – | – | **taken** (issue #4611) |
 | F163 | Enchantments: draw cards, mixed timing | 27 | – | – | – | **taken** (issue #4624) |
 | F164 | Creatures: discard and hand attack, when it enters | 26 | – | – | – | **taken** (issue #4625) |
 | F165 | Creatures: look at or play cards from the library top, on other triggers | 26 | – | – | – | **taken** (issue #4626) |
 | F166 | Creatures: affect every creature or permanent at once, mixed timing | 26 | – | – | – | **taken** (issue #4627) |
-| F167 | Enchantments: prevent or redirect damage | 26 | – | – | – | **taken** (PR #4532) |
+| F167 | Enchantments: prevent or redirect damage | 0 | 0 | 0 | 0 | done |
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
 | F169 | Artifacts: draw cards, mixed timing | 26 | – | – | – | **taken** (issue #4628) |
-| F170 | Artifacts: gain life | 26 | – | – | – | **taken** (PR #4518) |
+| [F170](clusters/F170.md) | Artifacts: gain life | 1 | 0 | 1 | 0 | leftovers |
 | F171 | Enchantments: deal damage, mixed timing | 26 | – | – | – | **taken** (issue #4629) |
 | F172 | Spells: Exile and return (flicker) | 25 | – | – | – | **taken** (issue #4630) |
 | F173 | Creatures: look at or play cards from the library top, always on | 24 | – | – | – | **taken** (issue #4644) |
-| F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 25 | – | – | – | **taken** (PR #4534) |
+| F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 0 | 0 | 0 | 0 | done |
 | F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (issue #4631) |
 | [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 24 | – | – | – | **taken** (issue #4632) |
 | [F177](clusters/F177.md) | Creatures: life loss and drain, when it enters | 1 | 0 | 1 | 0 | leftovers |
 | F178 | Enchantments: return permanents to hand | 24 | – | – | – | **taken** (issue #4633) |
 | F179 | Creatures: destroy or exile one target, on damage | 24 | – | – | – | **taken** (issue #4634) |
-| F180 | Creatures: size that counts something, activated | 24 | – | – | – | **taken** (PR #4535) |
-| F181 | Creatures: tap, untap, freeze, mixed timing | 24 | – | – | – | **taken** (PR #4533) |
+| F180 | Creatures: size that counts something, activated | 0 | 0 | 0 | 0 | done |
+| F181 | Creatures: tap, untap, freeze, mixed timing | 0 | 0 | 0 | 0 | done |
 | [F182](clusters/F182.md) | Creatures: unusual effects, when it enters | 24 | 16 | 8 | 0 | open |
 | [F183](clusters/F183.md) | Creatures: look at or play cards from the library top, mixed timing | 24 | 20 | 4 | 0 | open |
 | F184 | Creatures: mill and graveyard hate, when it enters | 0 | 0 | 0 | 0 | done |
 | [F185](clusters/F185.md) | Creatures: animate or change types and colours, mixed timing | 24 | 18 | 6 | 0 | open |
-| F186 | Creatures: discard and hand attack, activated | 24 | – | – | – | **taken** (PR #4540) |
-| F187 | Artifacts: destroy or exile one target | 24 | – | – | – | **taken** (PR #4555) |
+| F186 | Creatures: discard and hand attack, activated | 0 | 0 | 0 | 0 | done |
+| F187 | Artifacts: destroy or exile one target | 0 | 0 | 0 | 0 | done |
 | [F188](clusters/F188.md) | Creatures: buff a group, mixed timing | 23 | 19 | 4 | 0 | open |
 | F189 | Spells: Draw then discard (loot, rummage, wheel) | 0 | 0 | 0 | 0 | done |
 | [F190](clusters/F190.md) | Creatures: deal damage, always on | 23 | 18 | 5 | 0 | open |
 | [F191](clusters/F191.md) | Artifacts: affect every creature or permanent at once | 23 | 14 | 9 | 0 | open |
-| F192 | Creatures: make a player sacrifice, when it enters | 23 | – | – | – | **taken** (PR #4545) |
+| F192 | Creatures: make a player sacrifice, when it enters | 0 | 0 | 0 | 0 | done |
 | [F193](clusters/F193.md) | Enchantments: copy spells, permanents, tokens | 22 | 14 | 8 | 0 | open |
 | [F194](clusters/F194.md) | Enchantments: pump one creature | 22 | 18 | 4 | 0 | open |
 | [F195](clusters/F195.md) | Creatures: return cards from graveyard to hand or library, mixed timing | 22 | 19 | 3 | 0 | open |
 | [F196](clusters/F196.md) | Creatures: affect every creature or permanent at once, when it enters | 22 | 15 | 7 | 0 | open |
-| F197 | Creatures: when spells can be cast, how permanents enter | 22 | – | – | – | **taken** (PR #4542) |
+| F197 | Creatures: when spells can be cast, how permanents enter | 0 | 0 | 0 | 0 | done |
 | [F198](clusters/F198.md) | Artifacts: animate or change types and colours | 22 | 11 | 11 | 0 | open |
 | [F199](clusters/F199.md) | Creatures: doubling and replacement effects | 22 | 10 | 12 | 0 | open |
 | [F200](clusters/F200.md) | Creatures: exile and return (flicker) | 21 | 17 | 4 | 0 | open |
@@ -452,13 +452,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F208](clusters/F208.md) | Creatures: return creatures from graveyard to battlefield, on other triggers | 19 | 14 | 5 | 0 | open |
 | F209 | Artifacts: search a library | 0 | 0 | 0 | 0 | done |
 | [F210](clusters/F210.md) | Creatures: destroy or exile one target, always on | 20 | 15 | 5 | 0 | open |
-| F211 | Creatures: destroy or exile one target, when it dies | 20 | – | – | – | **taken** (PR #4544) |
+| F211 | Creatures: destroy or exile one target, when it dies | 0 | 0 | 0 | 0 | done |
 | [F212](clusters/F212.md) | Creatures: put or move counters, when it dies | 1 | 0 | 1 | 0 | leftovers |
 | [F213](clusters/F213.md) | Enchantments: discard and hand attack | 19 | 13 | 6 | 0 | open |
 | [F214](clusters/F214.md) | Creatures: copy spells, permanents, tokens, always on | 19 | 16 | 3 | 0 | open |
 | [F215](clusters/F215.md) | Artifacts: grant abilities | 19 | 9 | 10 | 0 | open |
 | [F216](clusters/F216.md) | Spells: Grant abilities | 1 | 0 | 1 | 0 | leftovers |
-| F217 | Lands: creature lands | 19 | – | – | – | **taken** (PR #4543) |
+| F217 | Lands: creature lands | 0 | 0 | 0 | 0 | done |
 | [F218](clusters/F218.md) | Creatures: add mana, on other triggers | 19 | 15 | 4 | 0 | open |
 | [F219](clusters/F219.md) | Vanilla and keyword-only | 2 | 2 | 0 | 0 | leftovers |
 | [F220](clusters/F220.md) | Creatures: look at or play cards from the library top, on damage | 18 | 16 | 2 | 0 | open |
