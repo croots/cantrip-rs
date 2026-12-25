@@ -292,7 +292,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F048](clusters/F048.md) | Creatures: size that counts something, always on | 73 | 61 | 12 | 0 | open |
 | [F049](clusters/F049.md) | Creatures: animate or change types and colours, activated | 74 | 37 | 37 | 0 | open |
 | [F050](clusters/F050.md) | Spells: Put or move counters | 73 | 67 | 6 | 0 | open |
-| F051 | Creatures: return permanents to hand, when it enters | 74 | – | – | – | **taken** (issue #4642) |
+| F051 | Creatures: return permanents to hand, when it enters | 74 | – | – | – | **taken** (PR #4708) |
 | [F052](clusters/F052.md) | Creatures: create tokens, when it enters | 73 | 64 | 9 | 0 | open |
 | [F053](clusters/F053.md) | Spells: Discard and hand attack | 72 | 62 | 10 | 0 | open |
 | [F054](clusters/F054.md) | Spells: Make a player sacrifice | 71 | 60 | 11 | 0 | open |
@@ -417,7 +417,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F173 | Creatures: look at or play cards from the library top, always on | 24 | – | – | – | **taken** (issue #4644) |
 | F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 0 | 0 | 0 | 0 | done |
 | F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (PR #4696) |
-| [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 24 | – | – | – | **taken** (issue #4632) |
+| [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 24 | – | – | – | **taken** (PR #4712) |
 | [F177](clusters/F177.md) | Creatures: life loss and drain, when it enters | 1 | 0 | 1 | 0 | leftovers |
 | F178 | Enchantments: return permanents to hand | 24 | – | – | – | **taken** (issue #4633) |
 | F179 | Creatures: destroy or exile one target, on damage | 24 | – | – | – | **taken** (issue #4634) |
