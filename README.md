@@ -406,7 +406,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F162 | Spells: Mill and graveyard hate | 27 | – | – | – | **taken** (issue #4611) |
 | F163 | Enchantments: draw cards, mixed timing | 27 | – | – | – | **taken** (issue #4624) |
 | F164 | Creatures: discard and hand attack, when it enters | 26 | – | – | – | **taken** (issue #4625) |
-| F165 | Creatures: look at or play cards from the library top, on other triggers | 26 | – | – | – | **taken** (issue #4626) |
+| F165 | Creatures: look at or play cards from the library top, on other triggers | 26 | – | – | – | **taken** (PR #4665) |
 | F166 | Creatures: affect every creature or permanent at once, mixed timing | 26 | – | – | – | **taken** (issue #4627) |
 | F167 | Enchantments: prevent or redirect damage | 0 | 0 | 0 | 0 | done |
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
