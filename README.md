@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 1,280 |
-| **Free to claim** | **14,267 in 228 clusters** |
+| In an open pull request, or being written now | 1,339 |
+| **Free to claim** | **14,208 in 227 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -306,7 +306,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F062](clusters/F062.md) | Creatures: life loss and drain, on other triggers | 62 | 48 | 14 | 0 | open |
 | [F063](clusters/F063.md) | Spells: Life loss and drain | 62 | 50 | 12 | 0 | open |
 | [F064](clusters/F064.md) | Spells: Gain life | 61 | 45 | 16 | 0 | open |
-| [F065](clusters/F065.md) | Creatures: tap, untap, freeze, activated | 59 | 54 | 5 | 0 | open |
+| F065 | Creatures: tap, untap, freeze, activated | 59 | – | – | – | **taken** (issue #4652) |
 | [F066](clusters/F066.md) | Creatures: unusual effects, always on | 60 | 29 | 31 | 0 | open |
 | [F067](clusters/F067.md) | Creatures: copy spells, permanents, tokens, on other triggers | 60 | 29 | 31 | 0 | open |
 | [F068](clusters/F068.md) | Auras on other things | 59 | 41 | 18 | 0 | open |
