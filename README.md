@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 1,395 |
-| **Free to claim** | **14,152 in 227 clusters** |
+| In an open pull request, or being written now | 1,419 |
+| **Free to claim** | **14,128 in 227 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -153,7 +153,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M008](clusters/M008.md) | Energy and rad counters | 137 | 93 | 44 | 0 | open |
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 134 | 101 | 33 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 133 | 110 | 23 | 0 | open |
-| [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 31 | 0 | 30 | 1 (Bolster, Convert, Living metal, More Than Meets the Eye) | leftovers |
+| [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 20 | 0 | 19 | 1 (Bolster, Convert, Living metal, More Than Meets the Eye) | leftovers |
 | [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 82 | 54 | 28 | 0 | open |
 | [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 121 | 98 | 23 | 0 | open |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 98 | 83 | 15 | 0 | open |
@@ -163,7 +163,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M018](clusters/M018.md) | Heroic, inspired, radiance | 84 | 73 | 11 | 0 | open |
 | [M019](clusters/M019.md) | Combat keywords: flanking, provoke, rampage, melee, myriad, battle cry, dethrone, exalted | 89 | 77 | 12 | 0 | open |
 | [M020](clusters/M020.md) | Vanishing, fading, echo, cumulative upkeep | 89 | 66 | 23 | 0 | open |
-| [M021](clusters/M021.md) | Spell-copy keywords: replicate, conspire, casualty, demonstrate, storm, cipher | 46 | 34 | 9 | 3 (Gravestorm) | open |
+| [M021](clusters/M021.md) | Spell-copy keywords: replicate, conspire, casualty, demonstrate, storm, cipher | 33 | 29 | 4 | 0 | open |
 | [M022](clusters/M022.md) | Dice | 87 | 13 | 74 | 0 | open |
 | [M023](clusters/M023.md) | Modal cost keywords: entwine, escalate, overload, cleave, strive | 35 | 24 | 11 | 0 | open |
 | [M024](clusters/M024.md) | Improvise, affinity, metalcraft | 85 | 65 | 20 | 0 | open |
