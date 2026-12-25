@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 1,339 |
-| **Free to claim** | **14,208 in 227 clusters** |
+| In an open pull request, or being written now | 1,375 |
+| **Free to claim** | **14,172 in 227 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -154,13 +154,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 134 | 101 | 33 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 133 | 110 | 23 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 31 | 0 | 30 | 1 (Bolster, Convert, Living metal, More Than Meets the Eye) | leftovers |
-| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 104 | 54 | 41 | 9 (Amplify) | open |
+| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 91 | 54 | 28 | 9 (Amplify) | open |
 | [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 121 | 98 | 23 | 0 | open |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 98 | 83 | 15 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 97 | 85 | 12 | 0 | open |
 | [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 97 | 85 | 12 | 0 | open |
 | [M017](clusters/M017.md) | Sagas | 97 | 54 | 43 | 0 | open |
-| [M018](clusters/M018.md) | Heroic, inspired, radiance | 94 | 76 | 18 | 0 | open |
+| [M018](clusters/M018.md) | Heroic, inspired, radiance | 84 | 73 | 11 | 0 | open |
 | [M019](clusters/M019.md) | Combat keywords: flanking, provoke, rampage, melee, myriad, battle cry, dethrone, exalted | 89 | 77 | 12 | 0 | open |
 | [M020](clusters/M020.md) | Vanishing, fading, echo, cumulative upkeep | 89 | 66 | 23 | 0 | open |
 | [M021](clusters/M021.md) | Spell-copy keywords: replicate, conspire, casualty, demonstrate, storm, cipher | 46 | 34 | 9 | 3 (Gravestorm) | open |
@@ -168,7 +168,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M023](clusters/M023.md) | Modal cost keywords: entwine, escalate, overload, cleave, strive | 35 | 24 | 11 | 0 | open |
 | [M024](clusters/M024.md) | Improvise, affinity, metalcraft | 85 | 65 | 20 | 0 | open |
 | [M025](clusters/M025.md) | Snow | 2 | 2 | 0 | 0 | leftovers |
-| [M026](clusters/M026.md) | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 82 | 54 | 28 | 0 | open |
+| [M026](clusters/M026.md) | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 69 | 41 | 28 | 0 | open |
 | [M027](clusters/M027.md) | Prowl, freerunning, spectacle, surge (alternative costs) | 2 | 1 | 1 | 0 | leftovers |
 | M028 | Time counters: suspend, time travel | 0 | 0 | 0 | 0 | done |
 | M029 | Goad | 0 | 0 | 0 | 0 | done |
