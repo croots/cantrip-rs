@@ -366,7 +366,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F122 | Creatures: make a player sacrifice, mixed timing | 34 | – | – | – | **taken** (PR #4635) |
 | F123 | Creatures: draw cards, on damage | 33 | – | – | – | **taken** (PR #4636) |
 | F124 | Creatures: add mana, mixed timing | 32 | – | – | – | **taken** (PR #4690) |
-| F125 | Everything else | 33 | – | – | – | **taken** (issue #4596) |
+| F125 | Everything else | 33 | – | – | – | **taken** (PR #4716) |
 | F126 | Creatures: deal damage, in combat | 0 | 0 | 0 | 0 | done |
 | F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (PR #4637) |
 | F128 | Curses | 33 | – | – | – | **taken** (PR #4698) |
@@ -399,7 +399,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F155 | Spells: Stop or force attacks, blocks, spells | 28 | – | – | – | **taken** (PR #4657) |
 | F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (issue #4606) |
 | F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (PR #4649) |
-| F158 | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | – | – | – | **taken** (issue #4609) |
+| F158 | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | – | – | – | **taken** (PR #4719) |
 | F159 | Enchantments: animate or change types and colours | 27 | – | – | – | **taken** (PR #4673) |
 | F160 | Creatures: gain life, when it enters | 0 | 0 | 0 | 0 | done |
 | F161 | Creatures: size that counts something, mixed timing | 0 | 0 | 0 | 0 | done |
@@ -413,7 +413,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F169 | Artifacts: draw cards, mixed timing | 26 | – | – | – | **taken** (issue #4628) |
 | [F170](clusters/F170.md) | Artifacts: gain life | 1 | 0 | 1 | 0 | leftovers |
 | F171 | Enchantments: deal damage, mixed timing | 26 | – | – | – | **taken** (issue #4629) |
-| F172 | Spells: Exile and return (flicker) | 25 | – | – | – | **taken** (issue #4630) |
+| F172 | Spells: Exile and return (flicker) | 25 | – | – | – | **taken** (PR #4720) |
 | F173 | Creatures: look at or play cards from the library top, always on | 24 | – | – | – | **taken** (issue #4644) |
 | F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 0 | 0 | 0 | 0 | done |
 | F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (PR #4696) |
