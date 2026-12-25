@@ -302,7 +302,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F058](clusters/F058.md) | Creatures: draw cards, activated | 65 | 52 | 13 | 0 | open |
 | [F059](clusters/F059.md) | Lands: mana only | 6 | 6 | 0 | 0 | leftovers |
 | [F060](clusters/F060.md) | Spells: Buff a group | 62 | 57 | 5 | 0 | open |
-| F061 | Creatures: pump one creature, on other triggers | 62 | – | – | – | **taken** (issue #4640) |
+| F061 | Creatures: pump one creature, on other triggers | 62 | – | – | – | **taken** (PR #4697) |
 | [F062](clusters/F062.md) | Creatures: life loss and drain, on other triggers | 62 | 48 | 14 | 0 | open |
 | [F063](clusters/F063.md) | Spells: Life loss and drain | 62 | 50 | 12 | 0 | open |
 | [F064](clusters/F064.md) | Spells: Gain life | 61 | 45 | 16 | 0 | open |
@@ -369,7 +369,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F125 | Everything else | 33 | – | – | – | **taken** (issue #4596) |
 | F126 | Creatures: deal damage, in combat | 0 | 0 | 0 | 0 | done |
 | F127 | Enchantments: life loss and drain | 33 | – | – | – | **taken** (PR #4637) |
-| F128 | Curses | 33 | – | – | – | **taken** (issue #4597) |
+| F128 | Curses | 33 | – | – | – | **taken** (PR #4698) |
 | F129 | Creatures: deal damage, mixed timing | 0 | 0 | 0 | 0 | done |
 | [F130](clusters/F130.md) | Creatures: change combat rules, always on | 4 | 0 | 4 | 0 | leftovers |
 | [F131](clusters/F131.md) | Spells: Add mana | 3 | 2 | 1 | 0 | leftovers |
@@ -416,7 +416,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F172 | Spells: Exile and return (flicker) | 25 | – | – | – | **taken** (issue #4630) |
 | F173 | Creatures: look at or play cards from the library top, always on | 24 | – | – | – | **taken** (issue #4644) |
 | F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 0 | 0 | 0 | 0 | done |
-| F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (issue #4631) |
+| F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (PR #4696) |
 | [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 24 | – | – | – | **taken** (issue #4632) |
 | [F177](clusters/F177.md) | Creatures: life loss and drain, when it enters | 1 | 0 | 1 | 0 | leftovers |
 | F178 | Enchantments: return permanents to hand | 24 | – | – | – | **taken** (issue #4633) |
