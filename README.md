@@ -229,7 +229,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M084 | Boast | 0 | 0 | 0 | 0 | done |
 | [M085](clusters/M085.md) | Meld pairs | 7 | 4 | 3 | 0 | open |
 | M086 | Umbra armor | 0 | 0 | 0 | 0 | done |
-| M087 | Transformers: living metal, convert | 14 | – | – | – | **taken** (issue #4616) |
+| M087 | Transformers: living metal, convert | 14 | – | – | – | **taken** (PR #4674) |
 | M088 | Prototype | 0 | 0 | 0 | 0 | done |
 | [M089](clusters/M089.md) | One-off mechanics, engine work first | 13 | 0 | 2 | 11 (Aura Swap, Fateseal, Fortify, Rulebreaker) | open |
 | M090 | One-off mechanics | 0 | 0 | 0 | 0 | done |
@@ -400,7 +400,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (issue #4606) |
 | F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (PR #4649) |
 | F158 | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | – | – | – | **taken** (issue #4609) |
-| F159 | Enchantments: animate or change types and colours | 27 | – | – | – | **taken** (issue #4610) |
+| F159 | Enchantments: animate or change types and colours | 27 | – | – | – | **taken** (PR #4673) |
 | F160 | Creatures: gain life, when it enters | 0 | 0 | 0 | 0 | done |
 | F161 | Creatures: size that counts something, mixed timing | 0 | 0 | 0 | 0 | done |
 | F162 | Spells: Mill and graveyard hate | 27 | – | – | – | **taken** (issue #4611) |
