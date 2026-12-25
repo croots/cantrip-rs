@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 1,375 |
-| **Free to claim** | **14,172 in 227 clusters** |
+| In an open pull request, or being written now | 1,386 |
+| **Free to claim** | **14,161 in 227 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 185 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -168,7 +168,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M023](clusters/M023.md) | Modal cost keywords: entwine, escalate, overload, cleave, strive | 35 | 24 | 11 | 0 | open |
 | [M024](clusters/M024.md) | Improvise, affinity, metalcraft | 85 | 65 | 20 | 0 | open |
 | [M025](clusters/M025.md) | Snow | 2 | 2 | 0 | 0 | leftovers |
-| [M026](clusters/M026.md) | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 69 | 41 | 28 | 0 | open |
+| [M026](clusters/M026.md) | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 58 | 41 | 17 | 0 | open |
 | [M027](clusters/M027.md) | Prowl, freerunning, spectacle, surge (alternative costs) | 2 | 1 | 1 | 0 | leftovers |
 | M028 | Time counters: suspend, time travel | 0 | 0 | 0 | 0 | done |
 | M029 | Goad | 0 | 0 | 0 | 0 | done |
