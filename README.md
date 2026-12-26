@@ -394,7 +394,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F150 | Creatures: buff a group, in combat | 0 | 0 | 0 | 0 | done |
 | F151 | Creatures: unusual effects, activated | 27 | – | – | – | **taken** (PR #4677) |
 | F152 | Creatures: put cards from hand onto the battlefield | 28 | – | – | – | **taken** (PR #4651) |
-| F153 | Enchantments: unusual effects | 28 | – | – | – | **taken** (issue #4608) |
+| F153 | Enchantments: unusual effects | 28 | – | – | – | **taken** (PR #4766) |
 | F154 | Creatures: draw cards, mixed timing | 28 | – | – | – | **taken** (PR #4679) |
 | F155 | Spells: Stop or force attacks, blocks, spells | 28 | – | – | – | **taken** (PR #4657) |
 | F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (issue #4606) |
