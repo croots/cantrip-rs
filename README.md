@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 3,564 |
-| **Free to claim** | **12,010 in 220 clusters** |
+| In an open pull request, or being written now | 3,636 |
+| **Free to claim** | **11,938 in 220 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -101,25 +101,25 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T001](clusters/T001.md) | Tribal: Zombie | 128 | 91 | 37 | 0 | open |
 | [T002](clusters/T002.md) | Tribal: Spirit | 114 | 75 | 39 | 0 | open |
 | [T003](clusters/T003.md) | Tribal: Human | 116 | 83 | 33 | 0 | open |
-| [T004](clusters/T004.md) | Tribal: choose a creature type | 117 | 63 | 54 | 0 | open |
+| [T004](clusters/T004.md) | Tribal: choose a creature type | 115 | 62 | 53 | 0 | open |
 | [T005](clusters/T005.md) | Tribal: small types | 115 | 66 | 49 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
-| [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 90 | 73 | 17 | 0 | open |
+| [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 89 | 72 | 17 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 83 | 52 | 31 | 0 | open |
-| [T009](clusters/T009.md) | Tribal: Goblin | 82 | 69 | 13 | 0 | open |
-| [T010](clusters/T010.md) | Tribal: Dragon | 78 | 55 | 23 | 0 | open |
+| [T009](clusters/T009.md) | Tribal: Goblin | 80 | 67 | 13 | 0 | open |
+| [T010](clusters/T010.md) | Tribal: Dragon | 76 | 53 | 23 | 0 | open |
 | [T011](clusters/T011.md) | Tribal: Ally | 66 | 56 | 10 | 0 | open |
 | [T012](clusters/T012.md) | Tribal: Vampire | 65 | 52 | 13 | 0 | open |
 | [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 61 | 40 | 21 | 0 | open |
 | [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 49 | 27 | 22 | 0 | open |
-| [T015](clusters/T015.md) | Tribal: Soldier | 56 | 44 | 12 | 0 | open |
+| [T015](clusters/T015.md) | Tribal: Soldier | 55 | 44 | 11 | 0 | open |
 | [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 54 | 34 | 20 | 0 | open |
 | [T017](clusters/T017.md) | Tribal: Giant, Ogre, Dwarf, Minotaur | 53 | 43 | 10 | 0 | open |
 | [T018](clusters/T018.md) | Tribal: Warrior, Berserker | 51 | 35 | 16 | 0 | open |
 | [T019](clusters/T019.md) | Tribal: Wizard | 49 | 38 | 11 | 0 | open |
 | T020 | Tribal: Merfolk | 0 | 0 | 0 | 0 | done |
 | [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 45 | 33 | 12 | 0 | open |
-| [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 42 | 33 | 9 | 0 | open |
+| [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 41 | 32 | 9 | 0 | open |
 | [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 35 | 25 | 10 | 0 | open |
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 39 | 24 | 15 | 0 | open |
 | [T025](clusters/T025.md) | Tribal: Knight | 37 | 32 | 5 | 0 | open |
@@ -131,8 +131,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T031](clusters/T031.md) | Tribal: Wall | 28 | 16 | 12 | 0 | open |
 | [T032](clusters/T032.md) | Tribal: Kithkin, Faerie, Shapeshifter | 27 | 23 | 4 | 0 | open |
 | T033 | Tribal: Rebel, Mercenary | 0 | 0 | 0 | 0 | done |
-| [T034](clusters/T034.md) | Tribal: Samurai, Snake, Fox, Monk, Shaman and similar | 24 | 18 | 6 | 0 | open |
-| [T035](clusters/T035.md) | Tribal: Cleric | 27 | 21 | 6 | 0 | open |
+| [T034](clusters/T034.md) | Tribal: Samurai, Snake, Fox, Monk, Shaman and similar | 23 | 17 | 6 | 0 | open |
+| [T035](clusters/T035.md) | Tribal: Cleric | 26 | 20 | 6 | 0 | open |
 | [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 22 | 13 | 9 | 0 | open |
 | [T037](clusters/T037.md) | Tribal: Serpent, Leviathan, Octopus, Kraken, Fish and similar | 17 | 12 | 5 | 0 | open |
 | [T038](clusters/T038.md) | Shrines | 17 | 13 | 4 | 0 | open |
@@ -147,7 +147,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M002](clusters/M002.md) | Double-faced and flip cards | 174 | 133 | 41 | 0 | open |
 | [M003](clusters/M003.md) | Cycling (all kinds) | 87 | 72 | 15 | 0 | open |
 | [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 177 | 129 | 48 | 0 | open |
-| [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 117 | 96 | 21 | 0 | open |
+| [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 57 | 51 | 6 | 0 | open |
 | [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 77 | 75 | 2 | 0 | open |
 | [M007](clusters/M007.md) | Flashback | 29 | 23 | 6 | 0 | leftovers |
 | [M008](clusters/M008.md) | Energy and rad counters | 61 | 29 | 32 | 0 | open |
@@ -284,7 +284,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F040](clusters/F040.md) | Creatures: buff a group, always on | 90 | 74 | 16 | 0 | open |
 | [F041](clusters/F041.md) | Creatures: change what things cost, always on | 85 | 76 | 9 | 0 | open |
 | [F042](clusters/F042.md) | Auras with activated or granted abilities | 76 | 73 | 3 | 0 | open |
-| [F043](clusters/F043.md) | Creatures: mana dorks | 79 | 64 | 15 | 0 | open |
+| [F043](clusters/F043.md) | Creatures: mana dorks | 78 | 64 | 14 | 0 | open |
 | [F044](clusters/F044.md) | Creatures: deal damage, on other triggers | 78 | 63 | 15 | 0 | open |
 | [F045](clusters/F045.md) | Spells: Look at or play cards from the library top | 70 | 64 | 6 | 0 | open |
 | [F046](clusters/F046.md) | Creatures: search a library, when it enters | 76 | 71 | 5 | 0 | open |
