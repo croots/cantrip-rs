@@ -739,6 +739,24 @@ fn largest_sharing_a_card_type(q: &dyn Query, choice: &Choice, _: u32) -> Vec<Ob
     CardType::ALL.into_iter().map(with).max_by_key(Vec::len).unwrap_or_default()
 }
 
+fn different_controllers(q: &dyn Query, choice: &Choice, _: u32) -> Verdict {
+    let chosen: Vec<PlayerId> = choice.selected.iter().map(|&c| q.controller(c)).collect();
+    let complete = chosen.iter().enumerate().all(|(i, p)| !chosen[..i].contains(p));
+    let addable = Bits::of(choice.candidates.len(), |i| !chosen.contains(&q.controller(choice.candidates[i])));
+    Verdict { complete, addable }
+}
+
+/// A largest set controlled by different players: the first permanent of each controller.
+fn largest_different_controllers(q: &dyn Query, choice: &Choice, _: u32) -> Vec<ObjectId> {
+    cantrip_api::select::largest_distinct(choice, |c| q.controller(c))
+}
+
+/// "Controlled by different players" (CR 601.2c): no two of the permanents chosen are under one player's control, judged again as the
+/// spell or ability resolves, a permanent that has left read as it last was (CR 608.2b, Run Away Together's ruling). Run Away Together,
+/// Kitsune, Dragon's Daughter and Modify Memory print it of targets.
+pub const CONTROLLED_BY_DIFFERENT_PLAYERS: Part =
+    set_part(&(different_controllers as SelectFn), &(largest_different_controllers as LargestFn), 0, "controlled by different players");
+
 /// A largest set with different mana values: the first card of each mana value.
 fn largest_different_mana_values(q: &dyn Query, choice: &Choice, _: u32) -> Vec<ObjectId> {
     cantrip_api::select::largest_distinct(choice, |c| q.mana_value(c))
