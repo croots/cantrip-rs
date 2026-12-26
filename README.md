@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 4,005 |
-| **Free to claim** | **11,569 in 219 clusters** |
+| In an open pull request, or being written now | 4,085 |
+| **Free to claim** | **11,489 in 219 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -133,7 +133,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | T033 | Tribal: Rebel, Mercenary | 0 | 0 | 0 | 0 | done |
 | [T034](clusters/T034.md) | Tribal: Samurai, Snake, Fox, Monk, Shaman and similar | 23 | 17 | 6 | 0 | open |
 | [T035](clusters/T035.md) | Tribal: Cleric | 26 | 20 | 6 | 0 | open |
-| [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 21 | 12 | 9 | 0 | open |
+| [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 17 | 9 | 8 | 0 | open |
 | [T037](clusters/T037.md) | Tribal: Serpent, Leviathan, Octopus, Kraken, Fish and similar | 16 | 11 | 5 | 0 | open |
 | [T038](clusters/T038.md) | Shrines | 16 | 12 | 4 | 0 | open |
 | [T039](clusters/T039.md) | Tribal: Dalek, Cyberman, Alien, Astartes, Tyranid and similar | 11 | 3 | 8 | 0 | open |
@@ -155,7 +155,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 109 | 92 | 17 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 19 | 0 | 18 | 1 (Bolster, Convert, Living metal, More Than Meets the Eye) | leftovers |
 | [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 45 | 38 | 7 | 0 | open |
-| [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 114 | 95 | 19 | 0 | open |
+| [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 38 | 30 | 8 | 0 | open |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 75 | 66 | 9 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 57 | 49 | 8 | 0 | open |
 | [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 53 | 45 | 8 | 0 | open |
