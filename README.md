@@ -306,7 +306,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F062](clusters/F062.md) | Creatures: life loss and drain, on other triggers | 61 | 47 | 14 | 0 | open |
 | [F063](clusters/F063.md) | Spells: Life loss and drain | 60 | 48 | 12 | 0 | open |
 | [F064](clusters/F064.md) | Spells: Gain life | 60 | 45 | 15 | 0 | open |
-| F065 | Creatures: tap, untap, freeze, activated | 59 | – | – | – | **taken** (issue #4652) |
+| F065 | Creatures: tap, untap, freeze, activated | 59 | – | – | – | **taken** (PR #4811) |
 | [F066](clusters/F066.md) | Creatures: unusual effects, always on | 32 | 22 | 10 | 0 | open |
 | [F067](clusters/F067.md) | Creatures: copy spells, permanents, tokens, on other triggers | 31 | 16 | 15 | 0 | open |
 | [F068](clusters/F068.md) | Auras on other things | 56 | 40 | 16 | 0 | open |
