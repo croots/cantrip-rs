@@ -397,7 +397,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F153 | Enchantments: unusual effects | 28 | – | – | – | **taken** (PR #4766) |
 | F154 | Creatures: draw cards, mixed timing | 28 | – | – | – | **taken** (PR #4679) |
 | F155 | Spells: Stop or force attacks, blocks, spells | 28 | – | – | – | **taken** (PR #4657) |
-| F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (issue #4606) |
+| F156 | Enchantments: put or move counters, mixed timing | 27 | – | – | – | **taken** (PR #4788) |
 | F157 | Spells: Library and graveyard order | 27 | – | – | – | **taken** (PR #4649) |
 | F158 | Creatures: drawbacks: sacrifice it unless, sacrifice when, on other triggers | 27 | – | – | – | **taken** (PR #4719) |
 | F159 | Enchantments: animate or change types and colours | 27 | – | – | – | **taken** (PR #4673) |
@@ -412,7 +412,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F168 | Spells: Size that counts something | 0 | 0 | 0 | 0 | done |
 | F169 | Artifacts: draw cards, mixed timing | 26 | – | – | – | **taken** (PR #4741) |
 | [F170](clusters/F170.md) | Artifacts: gain life | 1 | 0 | 1 | 0 | leftovers |
-| F171 | Enchantments: deal damage, mixed timing | 26 | – | – | – | **taken** (issue #4629) |
+| F171 | Enchantments: deal damage, mixed timing | 26 | – | – | – | **taken** (PR #4785) |
 | F172 | Spells: Exile and return (flicker) | 25 | – | – | – | **taken** (PR #4720) |
 | F173 | Creatures: look at or play cards from the library top, always on | 24 | – | – | – | **taken** (PR #4742) |
 | F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 0 | 0 | 0 | 0 | done |
