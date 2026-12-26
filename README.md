@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 3,432 |
-| **Free to claim** | **12,142 in 220 clusters** |
+| In an open pull request, or being written now | 3,459 |
+| **Free to claim** | **12,115 in 220 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -244,7 +244,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 |---|---|---|---|---|---|---|
 | [F001](clusters/F001.md) | Spells: Destroy or exile one target | 316 | 261 | 55 | 0 | open |
 | [F002](clusters/F002.md) | Spells: Deal damage | 265 | 228 | 37 | 0 | open |
-| [F003](clusters/F003.md) | Planeswalkers | 37 | 20 | 16 | 1 (Rulebreaker) | leftovers |
+| [F003](clusters/F003.md) | Planeswalkers | 10 | 4 | 6 | 0 | leftovers |
 | [F004](clusters/F004.md) | Auras with triggers | 221 | 186 | 35 | 0 | open |
 | [F005](clusters/F005.md) | Spells: modal (choose one) | 201 | 157 | 44 | 0 | open |
 | [F006](clusters/F006.md) | Creatures: stop or force attacks, blocks, spells, always on | 207 | 179 | 28 | 0 | open |
