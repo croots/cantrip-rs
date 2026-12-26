@@ -404,7 +404,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F160 | Creatures: gain life, when it enters | 0 | 0 | 0 | 0 | done |
 | F161 | Creatures: size that counts something, mixed timing | 0 | 0 | 0 | 0 | done |
 | F162 | Spells: Mill and graveyard hate | 27 | – | – | – | **taken** (PR #4691) |
-| F163 | Enchantments: draw cards, mixed timing | 27 | – | – | – | **taken** (issue #4624) |
+| F163 | Enchantments: draw cards, mixed timing | 27 | – | – | – | **taken** (PR #4753) |
 | F164 | Creatures: discard and hand attack, when it enters | 26 | – | – | – | **taken** (PR #4692) |
 | F165 | Creatures: look at or play cards from the library top, on other triggers | 26 | – | – | – | **taken** (PR #4665) |
 | F166 | Creatures: affect every creature or permanent at once, mixed timing | 26 | – | – | – | **taken** (PR #4693) |
@@ -419,8 +419,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F175 | Creatures: return permanents to hand, mixed timing | 25 | – | – | – | **taken** (PR #4696) |
 | [F176](clusters/F176.md) | Enchantments: stop or force attacks, blocks, spells | 24 | – | – | – | **taken** (PR #4712) |
 | [F177](clusters/F177.md) | Creatures: life loss and drain, when it enters | 1 | 0 | 1 | 0 | leftovers |
-| F178 | Enchantments: return permanents to hand | 24 | – | – | – | **taken** (issue #4633) |
-| F179 | Creatures: destroy or exile one target, on damage | 24 | – | – | – | **taken** (issue #4634) |
+| F178 | Enchantments: return permanents to hand | 24 | – | – | – | **taken** (PR #4754) |
+| F179 | Creatures: destroy or exile one target, on damage | 24 | – | – | – | **taken** (PR #4755) |
 | F180 | Creatures: size that counts something, activated | 0 | 0 | 0 | 0 | done |
 | F181 | Creatures: tap, untap, freeze, mixed timing | 0 | 0 | 0 | 0 | done |
 | [F182](clusters/F182.md) | Creatures: unusual effects, when it enters | 24 | 16 | 8 | 0 | open |
