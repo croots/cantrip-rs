@@ -4253,6 +4253,9 @@ made has its number still (`GameState::carry`); then a
 603.7e). Each `Event::ManaSpent` names the rider of the mana it records. On a `SpellCast` the ability triggers once for
 each mana of its rider spent to cast that spell, when its own matcher accepts the spell as cast - wherever the source has
 gone; once none of its mana is left in a pool (spent, or lost as a step ends) it is dropped (`drop_spent_mana_riders`).
+"When you spend this mana to cast [a spell] this turn, [effect]" of a spell or ability that adds the mana as it resolves
+(The Unluckiest Planeswalker) is
+`Game::add_mana_when_spent_this_turn`: the same, as `DelayedWhen::ThatManaThisTurn`, which the cleanup step ends too.
 
 Every triggered mana ability states what it adds (`TriggeredDef::mana_yield`, a `TriggeredMana`: one mana of a type, several of it,
 one of a type the permanent produced, one of its source's chosen color, one of any color, several in any combination of

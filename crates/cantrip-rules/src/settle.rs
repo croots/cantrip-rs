@@ -2226,7 +2226,7 @@ pub fn collect_batch(cx: &mut Cx, events: &[Event], before: Option<Before>, star
                     // "When that mana is spent" triggers once for each mana of it spent to cast this spell (`DelayedWhen::ThatMana`),
                     // on nothing but a spell being cast; every other one once.
                     let times = match d.when {
-                        DelayedWhen::ThatMana(rider) => that_mana_spent(cx, rider, event),
+                        DelayedWhen::ThatMana(rider) | DelayedWhen::ThatManaThisTurn(rider) => that_mana_spent(cx, rider, event),
                         _ => 1,
                     };
                     if d.when.is_event()
@@ -2701,6 +2701,7 @@ pub fn step_began(cx: &mut Cx, step: Step) {
             | DelayedWhen::ThroughNextTurnOf { .. }
             | DelayedWhen::NextThisTurn
             | DelayedWhen::WhenEvent
+            | DelayedWhen::ThatManaThisTurn(_)
             | DelayedWhen::ThatMana(_)
             | DelayedWhen::AnyOfObjectsLeaves => {
                 (false, false)
