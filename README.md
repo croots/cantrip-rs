@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 3,459 |
-| **Free to claim** | **12,115 in 220 clusters** |
+| In an open pull request, or being written now | 3,564 |
+| **Free to claim** | **12,010 in 220 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -98,13 +98,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
-| [T001](clusters/T001.md) | Tribal: Zombie | 129 | 92 | 37 | 0 | open |
+| [T001](clusters/T001.md) | Tribal: Zombie | 128 | 91 | 37 | 0 | open |
 | [T002](clusters/T002.md) | Tribal: Spirit | 114 | 75 | 39 | 0 | open |
 | [T003](clusters/T003.md) | Tribal: Human | 116 | 83 | 33 | 0 | open |
-| [T004](clusters/T004.md) | Tribal: choose a creature type | 119 | 65 | 54 | 0 | open |
+| [T004](clusters/T004.md) | Tribal: choose a creature type | 117 | 63 | 54 | 0 | open |
 | [T005](clusters/T005.md) | Tribal: small types | 115 | 66 | 49 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
-| [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 91 | 74 | 17 | 0 | open |
+| [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 90 | 73 | 17 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 83 | 52 | 31 | 0 | open |
 | [T009](clusters/T009.md) | Tribal: Goblin | 82 | 69 | 13 | 0 | open |
 | [T010](clusters/T010.md) | Tribal: Dragon | 78 | 55 | 23 | 0 | open |
@@ -112,13 +112,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T012](clusters/T012.md) | Tribal: Vampire | 65 | 52 | 13 | 0 | open |
 | [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 61 | 40 | 21 | 0 | open |
 | [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 49 | 27 | 22 | 0 | open |
-| [T015](clusters/T015.md) | Tribal: Soldier | 57 | 45 | 12 | 0 | open |
+| [T015](clusters/T015.md) | Tribal: Soldier | 56 | 44 | 12 | 0 | open |
 | [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 54 | 34 | 20 | 0 | open |
 | [T017](clusters/T017.md) | Tribal: Giant, Ogre, Dwarf, Minotaur | 53 | 43 | 10 | 0 | open |
 | [T018](clusters/T018.md) | Tribal: Warrior, Berserker | 51 | 35 | 16 | 0 | open |
-| [T019](clusters/T019.md) | Tribal: Wizard | 50 | 38 | 12 | 0 | open |
+| [T019](clusters/T019.md) | Tribal: Wizard | 49 | 38 | 11 | 0 | open |
 | T020 | Tribal: Merfolk | 0 | 0 | 0 | 0 | done |
-| [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 46 | 33 | 13 | 0 | open |
+| [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 45 | 33 | 12 | 0 | open |
 | [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 42 | 33 | 9 | 0 | open |
 | [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 35 | 25 | 10 | 0 | open |
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 39 | 24 | 15 | 0 | open |
@@ -134,9 +134,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T034](clusters/T034.md) | Tribal: Samurai, Snake, Fox, Monk, Shaman and similar | 24 | 18 | 6 | 0 | open |
 | [T035](clusters/T035.md) | Tribal: Cleric | 27 | 21 | 6 | 0 | open |
 | [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 22 | 13 | 9 | 0 | open |
-| [T037](clusters/T037.md) | Tribal: Serpent, Leviathan, Octopus, Kraken, Fish and similar | 18 | 13 | 5 | 0 | open |
+| [T037](clusters/T037.md) | Tribal: Serpent, Leviathan, Octopus, Kraken, Fish and similar | 17 | 12 | 5 | 0 | open |
 | [T038](clusters/T038.md) | Shrines | 17 | 13 | 4 | 0 | open |
-| [T039](clusters/T039.md) | Tribal: Dalek, Cyberman, Alien, Astartes, Tyranid and similar | 14 | 3 | 11 | 0 | open |
+| [T039](clusters/T039.md) | Tribal: Dalek, Cyberman, Alien, Astartes, Tyranid and similar | 11 | 3 | 8 | 0 | open |
 | [T040](clusters/T040.md) | Tribal: Orc, Army, Goat | 8 | 6 | 2 | 0 | open |
 
 ### Mechanic
@@ -145,20 +145,20 @@ Many branches are open at once, and git merges some conflicts without a word int
 |---|---|---|---|---|---|---|
 | [M001](clusters/M001.md) | Kicker and multikicker | 121 | 94 | 27 | 0 | open |
 | [M002](clusters/M002.md) | Double-faced and flip cards | 174 | 133 | 41 | 0 | open |
-| [M003](clusters/M003.md) | Cycling (all kinds) | 120 | 93 | 27 | 0 | open |
+| [M003](clusters/M003.md) | Cycling (all kinds) | 87 | 72 | 15 | 0 | open |
 | [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 177 | 129 | 48 | 0 | open |
-| [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 118 | 97 | 21 | 0 | open |
+| [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 117 | 96 | 21 | 0 | open |
 | [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 77 | 75 | 2 | 0 | open |
-| [M007](clusters/M007.md) | Flashback | 61 | 47 | 14 | 0 | open |
+| [M007](clusters/M007.md) | Flashback | 29 | 23 | 6 | 0 | leftovers |
 | [M008](clusters/M008.md) | Energy and rad counters | 61 | 29 | 32 | 0 | open |
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 111 | 86 | 25 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 109 | 92 | 17 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 19 | 0 | 18 | 1 (Bolster, Convert, Living metal, More Than Meets the Eye) | leftovers |
 | [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 45 | 38 | 7 | 0 | open |
-| [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 115 | 95 | 20 | 0 | open |
+| [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 114 | 95 | 19 | 0 | open |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 75 | 66 | 9 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 57 | 49 | 8 | 0 | open |
-| [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 54 | 46 | 8 | 0 | open |
+| [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 53 | 45 | 8 | 0 | open |
 | [M017](clusters/M017.md) | Sagas | 68 | 34 | 34 | 0 | open |
 | [M018](clusters/M018.md) | Heroic, inspired, radiance | 79 | 69 | 10 | 0 | open |
 | [M019](clusters/M019.md) | Combat keywords: flanking, provoke, rampage, melee, myriad, battle cry, dethrone, exalted | 38 | 32 | 6 | 0 | open |
@@ -248,9 +248,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F004](clusters/F004.md) | Auras with triggers | 221 | 186 | 35 | 0 | open |
 | [F005](clusters/F005.md) | Spells: modal (choose one) | 201 | 157 | 44 | 0 | open |
 | [F006](clusters/F006.md) | Creatures: stop or force attacks, blocks, spells, always on | 207 | 179 | 28 | 0 | open |
-| [F007](clusters/F007.md) | Artifacts: mixed small effects | 175 | 124 | 51 | 0 | open |
+| [F007](clusters/F007.md) | Artifacts: mixed small effects | 171 | 122 | 49 | 0 | open |
 | [F008](clusters/F008.md) | Spells: Draw cards | 197 | 156 | 41 | 0 | open |
-| [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 185 | 142 | 43 | 0 | open |
+| [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 184 | 142 | 42 | 0 | open |
 | [F010](clusters/F010.md) | Creatures: pump one creature, activated | 186 | 185 | 1 | 0 | open |
 | [F011](clusters/F011.md) | Creatures: put or move counters, on other triggers | 183 | 160 | 23 | 0 | open |
 | [F012](clusters/F012.md) | Lands: utility | 173 | 149 | 24 | 0 | open |
@@ -263,15 +263,15 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F019](clusters/F019.md) | Auras: lock down, shrink or steal | 136 | 114 | 22 | 0 | open |
 | [F020](clusters/F020.md) | Legendary and historic matter | 121 | 102 | 19 | 0 | open |
 | [F021](clusters/F021.md) | Auras: buffs and keywords | 130 | 116 | 14 | 0 | open |
-| [F022](clusters/F022.md) | Equipment with triggers | 108 | 83 | 25 | 0 | open |
-| [F023](clusters/F023.md) | Spells: Search a library | 125 | 109 | 16 | 0 | open |
+| [F022](clusters/F022.md) | Equipment with triggers | 107 | 82 | 25 | 0 | open |
+| [F023](clusters/F023.md) | Spells: Search a library | 124 | 108 | 16 | 0 | open |
 | [F024](clusters/F024.md) | Creatures: put or move counters, always on | 127 | 104 | 23 | 0 | open |
 | [F025](clusters/F025.md) | Equipment: stats and keywords | 81 | 66 | 15 | 0 | open |
 | [F026](clusters/F026.md) | Spells: Return permanents to hand | 112 | 101 | 11 | 0 | open |
-| [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 113 | 95 | 18 | 0 | open |
+| [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 112 | 94 | 18 | 0 | open |
 | [F028](clusters/F028.md) | Equipment and Aura support | 110 | 81 | 29 | 0 | open |
 | [F029](clusters/F029.md) | Choose a colour | 106 | 84 | 22 | 0 | open |
-| [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 106 | 79 | 27 | 0 | open |
+| [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 105 | 78 | 27 | 0 | open |
 | [F031](clusters/F031.md) | Creatures: put or move counters, activated | 103 | 87 | 16 | 0 | open |
 | [F032](clusters/F032.md) | Creatures: grant abilities, always on | 96 | 60 | 36 | 0 | open |
 | [F033](clusters/F033.md) | Creatures: pump one creature, always on | 101 | 97 | 4 | 0 | open |
@@ -281,12 +281,12 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F037](clusters/F037.md) | Spells: Create tokens | 88 | 73 | 15 | 0 | open |
 | [F038](clusters/F038.md) | Spells: Return cards from graveyard to hand or library | 90 | 78 | 12 | 0 | open |
 | [F039](clusters/F039.md) | Creatures: destroy or exile one target, when it enters | 88 | 81 | 7 | 0 | open |
-| [F040](clusters/F040.md) | Creatures: buff a group, always on | 91 | 75 | 16 | 0 | open |
-| [F041](clusters/F041.md) | Creatures: change what things cost, always on | 86 | 76 | 10 | 0 | open |
+| [F040](clusters/F040.md) | Creatures: buff a group, always on | 90 | 74 | 16 | 0 | open |
+| [F041](clusters/F041.md) | Creatures: change what things cost, always on | 85 | 76 | 9 | 0 | open |
 | [F042](clusters/F042.md) | Auras with activated or granted abilities | 76 | 73 | 3 | 0 | open |
 | [F043](clusters/F043.md) | Creatures: mana dorks | 79 | 64 | 15 | 0 | open |
 | [F044](clusters/F044.md) | Creatures: deal damage, on other triggers | 78 | 63 | 15 | 0 | open |
-| [F045](clusters/F045.md) | Spells: Look at or play cards from the library top | 72 | 65 | 7 | 0 | open |
+| [F045](clusters/F045.md) | Spells: Look at or play cards from the library top | 70 | 64 | 6 | 0 | open |
 | [F046](clusters/F046.md) | Creatures: search a library, when it enters | 76 | 71 | 5 | 0 | open |
 | [F047](clusters/F047.md) | Creatures: mill and graveyard hate, mixed timing | 74 | 63 | 11 | 0 | open |
 | [F048](clusters/F048.md) | Creatures: size that counts something, always on | 73 | 61 | 12 | 0 | open |
@@ -294,7 +294,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F050](clusters/F050.md) | Spells: Put or move counters | 70 | 64 | 6 | 0 | open |
 | F051 | Creatures: return permanents to hand, when it enters | 74 | – | – | – | **taken** (PR #4708) |
 | [F052](clusters/F052.md) | Creatures: create tokens, when it enters | 72 | 63 | 9 | 0 | open |
-| [F053](clusters/F053.md) | Spells: Discard and hand attack | 70 | 60 | 10 | 0 | open |
+| [F053](clusters/F053.md) | Spells: Discard and hand attack | 69 | 59 | 10 | 0 | open |
 | [F054](clusters/F054.md) | Spells: Make a player sacrifice | 71 | 60 | 11 | 0 | open |
 | [F055](clusters/F055.md) | Creatures: create tokens, activated | 69 | 57 | 12 | 0 | open |
 | [F056](clusters/F056.md) | Creatures: put or move counters, when it enters | 67 | 48 | 19 | 0 | open |
@@ -312,10 +312,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F068](clusters/F068.md) | Auras on other things | 56 | 40 | 16 | 0 | open |
 | F069 | Spells: Gain or exchange control | 0 | 0 | 0 | 0 | done |
 | [F070](clusters/F070.md) | Spells: Tap, untap, freeze | 56 | 49 | 7 | 0 | open |
-| [F071](clusters/F071.md) | Spells: Prevent or redirect damage | 46 | 40 | 6 | 0 | open |
+| [F071](clusters/F071.md) | Spells: Prevent or redirect damage | 45 | 39 | 6 | 0 | open |
 | [F072](clusters/F072.md) | Creatures: prevent or redirect damage, activated | 5 | 4 | 1 | 0 | leftovers |
 | [F073](clusters/F073.md) | Artifacts: put or move counters | 53 | 36 | 17 | 0 | open |
-| [F074](clusters/F074.md) | Spells: Fight or bite | 52 | 51 | 1 | 0 | open |
+| [F074](clusters/F074.md) | Spells: Fight or bite | 51 | 50 | 1 | 0 | open |
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 48 | 38 | 10 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 47 | 33 | 14 | 0 | open |
 | F077 | Creatures: create tokens, when it dies | 0 | 0 | 0 | 0 | done |
@@ -423,8 +423,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F179 | Creatures: destroy or exile one target, on damage | 24 | – | – | – | **taken** (PR #4755) |
 | F180 | Creatures: size that counts something, activated | 0 | 0 | 0 | 0 | done |
 | F181 | Creatures: tap, untap, freeze, mixed timing | 0 | 0 | 0 | 0 | done |
-| [F182](clusters/F182.md) | Creatures: unusual effects, when it enters | 24 | 16 | 8 | 0 | open |
-| [F183](clusters/F183.md) | Creatures: look at or play cards from the library top, mixed timing | 24 | 20 | 4 | 0 | open |
+| [F182](clusters/F182.md) | Creatures: unusual effects, when it enters | 23 | 16 | 7 | 0 | open |
+| [F183](clusters/F183.md) | Creatures: look at or play cards from the library top, mixed timing | 23 | 19 | 4 | 0 | open |
 | F184 | Creatures: mill and graveyard hate, when it enters | 0 | 0 | 0 | 0 | done |
 | [F185](clusters/F185.md) | Creatures: animate or change types and colours, mixed timing | 24 | 18 | 6 | 0 | open |
 | F186 | Creatures: discard and hand attack, activated | 0 | 0 | 0 | 0 | done |
@@ -432,10 +432,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F188](clusters/F188.md) | Creatures: buff a group, mixed timing | 23 | 19 | 4 | 0 | open |
 | F189 | Spells: Draw then discard (loot, rummage, wheel) | 0 | 0 | 0 | 0 | done |
 | [F190](clusters/F190.md) | Creatures: deal damage, always on | 23 | 18 | 5 | 0 | open |
-| [F191](clusters/F191.md) | Artifacts: affect every creature or permanent at once | 22 | 13 | 9 | 0 | open |
+| [F191](clusters/F191.md) | Artifacts: affect every creature or permanent at once | 20 | 13 | 7 | 0 | open |
 | F192 | Creatures: make a player sacrifice, when it enters | 0 | 0 | 0 | 0 | done |
 | [F193](clusters/F193.md) | Enchantments: copy spells, permanents, tokens | 11 | 5 | 6 | 0 | open |
-| [F194](clusters/F194.md) | Enchantments: pump one creature | 22 | 18 | 4 | 0 | open |
+| [F194](clusters/F194.md) | Enchantments: pump one creature | 21 | 18 | 3 | 0 | open |
 | [F195](clusters/F195.md) | Creatures: return cards from graveyard to hand or library, mixed timing | 22 | 19 | 3 | 0 | open |
 | [F196](clusters/F196.md) | Creatures: affect every creature or permanent at once, when it enters | 22 | 15 | 7 | 0 | open |
 | F197 | Creatures: when spells can be cast, how permanents enter | 0 | 0 | 0 | 0 | done |
@@ -449,7 +449,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F205](clusters/F205.md) | Enchantments: affect every creature or permanent at once | 20 | 11 | 9 | 0 | open |
 | [F206](clusters/F206.md) | Creatures: put or move counters, on damage | 20 | 14 | 6 | 0 | open |
 | [F207](clusters/F207.md) | Enchantments: create tokens, activated | 20 | 14 | 6 | 0 | open |
-| [F208](clusters/F208.md) | Creatures: return creatures from graveyard to battlefield, on other triggers | 18 | 13 | 5 | 0 | open |
+| [F208](clusters/F208.md) | Creatures: return creatures from graveyard to battlefield, on other triggers | 17 | 12 | 5 | 0 | open |
 | F209 | Artifacts: search a library | 0 | 0 | 0 | 0 | done |
 | [F210](clusters/F210.md) | Creatures: destroy or exile one target, always on | 20 | 15 | 5 | 0 | open |
 | F211 | Creatures: destroy or exile one target, when it dies | 0 | 0 | 0 | 0 | done |
@@ -459,18 +459,18 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F215](clusters/F215.md) | Artifacts: grant abilities | 17 | 9 | 8 | 0 | open |
 | [F216](clusters/F216.md) | Spells: Grant abilities | 1 | 0 | 1 | 0 | leftovers |
 | F217 | Lands: creature lands | 0 | 0 | 0 | 0 | done |
-| [F218](clusters/F218.md) | Creatures: add mana, on other triggers | 19 | 15 | 4 | 0 | open |
+| [F218](clusters/F218.md) | Creatures: add mana, on other triggers | 18 | 14 | 4 | 0 | open |
 | [F219](clusters/F219.md) | Vanilla and keyword-only | 2 | 2 | 0 | 0 | leftovers |
 | [F220](clusters/F220.md) | Creatures: look at or play cards from the library top, on damage | 18 | 16 | 2 | 0 | open |
 | [F221](clusters/F221.md) | Creatures: unusual effects, mixed timing | 18 | 12 | 6 | 0 | open |
 | [F222](clusters/F222.md) | Enchantments: grant abilities | 16 | 12 | 4 | 0 | open |
-| [F223](clusters/F223.md) | Artifacts: look at or play cards from the library top | 18 | 13 | 5 | 0 | open |
+| [F223](clusters/F223.md) | Artifacts: look at or play cards from the library top | 16 | 11 | 5 | 0 | open |
 | [F224](clusters/F224.md) | Creatures: unusual effects, on other triggers | 17 | 14 | 3 | 0 | open |
 | [F225](clusters/F225.md) | Creatures: change what things cost, mixed timing | 18 | 10 | 8 | 0 | open |
 | [F226](clusters/F226.md) | Equipment that grants abilities | 15 | 10 | 5 | 0 | open |
 | F227 | Spells: Extra turns, phases, combats | 0 | 0 | 0 | 0 | done |
 | [F228](clusters/F228.md) | Creatures: grant abilities, mixed timing | 14 | 9 | 5 | 0 | open |
-| [F229](clusters/F229.md) | Creatures: drawbacks: sacrifice it unless, sacrifice when, mixed timing | 13 | 9 | 4 | 0 | open |
+| [F229](clusters/F229.md) | Creatures: drawbacks: sacrifice it unless, sacrifice when, mixed timing | 12 | 8 | 4 | 0 | open |
 | F230 | Lands: fetching | 0 | 0 | 0 | 0 | done |
 | [F231](clusters/F231.md) | Spells: Put cards from hand onto the battlefield | 12 | 7 | 5 | 0 | open |
 | [F232](clusters/F232.md) | Creatures: destroy or exile one target, mixed timing | 12 | 5 | 7 | 0 | open |
