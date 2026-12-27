@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 4,242 |
-| **Free to claim** | **11,332 in 219 clusters** |
+| In an open pull request, or being written now | 4,311 |
+| **Free to claim** | **11,263 in 218 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -110,16 +110,16 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T010](clusters/T010.md) | Tribal: Dragon | 70 | 49 | 21 | 0 | open |
 | [T011](clusters/T011.md) | Tribal: Ally | 66 | 56 | 10 | 0 | open |
 | [T012](clusters/T012.md) | Tribal: Vampire | 64 | 51 | 13 | 0 | open |
-| [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 57 | 39 | 18 | 0 | open |
+| [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 56 | 39 | 17 | 0 | open |
 | [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 39 | 20 | 19 | 0 | open |
 | [T015](clusters/T015.md) | Tribal: Soldier | 55 | 44 | 11 | 0 | open |
-| [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 52 | 32 | 20 | 0 | open |
+| [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 51 | 32 | 19 | 0 | open |
 | [T017](clusters/T017.md) | Tribal: Giant, Ogre, Dwarf, Minotaur | 50 | 41 | 9 | 0 | open |
 | [T018](clusters/T018.md) | Tribal: Warrior, Berserker | 50 | 34 | 16 | 0 | open |
 | [T019](clusters/T019.md) | Tribal: Wizard | 49 | 38 | 11 | 0 | open |
 | T020 | Tribal: Merfolk | 0 | 0 | 0 | 0 | done |
-| [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 45 | 33 | 12 | 0 | open |
-| [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 41 | 32 | 9 | 0 | open |
+| [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 44 | 33 | 11 | 0 | open |
+| [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 40 | 32 | 8 | 0 | open |
 | [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 35 | 25 | 10 | 0 | open |
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 39 | 24 | 15 | 0 | open |
 | [T025](clusters/T025.md) | Tribal: Knight | 37 | 32 | 5 | 0 | open |
@@ -133,7 +133,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | T033 | Tribal: Rebel, Mercenary | 0 | 0 | 0 | 0 | done |
 | [T034](clusters/T034.md) | Tribal: Samurai, Snake, Fox, Monk, Shaman and similar | 23 | 17 | 6 | 0 | open |
 | [T035](clusters/T035.md) | Tribal: Cleric | 26 | 20 | 6 | 0 | open |
-| [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 17 | 9 | 8 | 0 | open |
+| [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 11 | 6 | 5 | 0 | open |
 | [T037](clusters/T037.md) | Tribal: Serpent, Leviathan, Octopus, Kraken, Fish and similar | 16 | 11 | 5 | 0 | open |
 | [T038](clusters/T038.md) | Shrines | 16 | 12 | 4 | 0 | open |
 | [T039](clusters/T039.md) | Tribal: Dalek, Cyberman, Alien, Astartes, Tyranid and similar | 11 | 3 | 8 | 0 | open |
@@ -144,9 +144,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
 | [M001](clusters/M001.md) | Kicker and multikicker | 119 | 92 | 27 | 0 | open |
-| [M002](clusters/M002.md) | Double-faced and flip cards | 162 | 124 | 38 | 0 | open |
+| [M002](clusters/M002.md) | Double-faced and flip cards | 160 | 123 | 37 | 0 | open |
 | [M003](clusters/M003.md) | Cycling (all kinds) | 85 | 70 | 15 | 0 | open |
-| [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 102 | 63 | 39 | 0 | open |
+| [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 84 | 51 | 33 | 0 | open |
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 57 | 51 | 6 | 0 | open |
 | [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 77 | 75 | 2 | 0 | open |
 | [M007](clusters/M007.md) | Flashback | 1 | 1 | 0 | 0 | leftovers |
@@ -155,11 +155,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 109 | 92 | 17 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 19 | 0 | 18 | 1 (Bolster, Convert, Living metal, More Than Meets the Eye) | leftovers |
 | [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 44 | 37 | 7 | 0 | open |
-| [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 38 | 30 | 8 | 0 | open |
+| M013 | Annihilator, ingest, devoid (Eldrazi) | 0 | 0 | 0 | 0 | done |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 74 | 65 | 9 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 56 | 48 | 8 | 0 | open |
 | [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 53 | 45 | 8 | 0 | open |
-| [M017](clusters/M017.md) | Sagas | 49 | 18 | 31 | 0 | open |
+| [M017](clusters/M017.md) | Sagas | 48 | 18 | 30 | 0 | open |
 | [M018](clusters/M018.md) | Heroic, inspired, radiance | 39 | 30 | 9 | 0 | open |
 | [M019](clusters/M019.md) | Combat keywords: flanking, provoke, rampage, melee, myriad, battle cry, dethrone, exalted | 38 | 32 | 6 | 0 | open |
 | [M020](clusters/M020.md) | Vanishing, fading, echo, cumulative upkeep | 3 | 3 | 0 | 0 | leftovers |
