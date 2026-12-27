@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 4,203 |
-| **Free to claim** | **11,371 in 219 clusters** |
+| In an open pull request, or being written now | 4,242 |
+| **Free to claim** | **11,332 in 219 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -100,9 +100,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 |---|---|---|---|---|---|---|
 | [T001](clusters/T001.md) | Tribal: Zombie | 124 | 88 | 36 | 0 | open |
 | [T002](clusters/T002.md) | Tribal: Spirit | 111 | 73 | 38 | 0 | open |
-| [T003](clusters/T003.md) | Tribal: Human | 113 | 81 | 32 | 0 | open |
+| [T003](clusters/T003.md) | Tribal: Human | 112 | 80 | 32 | 0 | open |
 | [T004](clusters/T004.md) | Tribal: choose a creature type | 113 | 60 | 53 | 0 | open |
-| [T005](clusters/T005.md) | Tribal: small types | 112 | 64 | 48 | 0 | open |
+| [T005](clusters/T005.md) | Tribal: small types | 111 | 63 | 48 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
 | [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 85 | 68 | 17 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 79 | 50 | 29 | 0 | open |
@@ -110,10 +110,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T010](clusters/T010.md) | Tribal: Dragon | 70 | 49 | 21 | 0 | open |
 | [T011](clusters/T011.md) | Tribal: Ally | 66 | 56 | 10 | 0 | open |
 | [T012](clusters/T012.md) | Tribal: Vampire | 64 | 51 | 13 | 0 | open |
-| [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 59 | 39 | 20 | 0 | open |
+| [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 57 | 39 | 18 | 0 | open |
 | [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 39 | 20 | 19 | 0 | open |
 | [T015](clusters/T015.md) | Tribal: Soldier | 55 | 44 | 11 | 0 | open |
-| [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 53 | 33 | 20 | 0 | open |
+| [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 52 | 32 | 20 | 0 | open |
 | [T017](clusters/T017.md) | Tribal: Giant, Ogre, Dwarf, Minotaur | 50 | 41 | 9 | 0 | open |
 | [T018](clusters/T018.md) | Tribal: Warrior, Berserker | 50 | 34 | 16 | 0 | open |
 | [T019](clusters/T019.md) | Tribal: Wizard | 49 | 38 | 11 | 0 | open |
@@ -145,8 +145,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 |---|---|---|---|---|---|---|
 | [M001](clusters/M001.md) | Kicker and multikicker | 119 | 92 | 27 | 0 | open |
 | [M002](clusters/M002.md) | Double-faced and flip cards | 162 | 124 | 38 | 0 | open |
-| [M003](clusters/M003.md) | Cycling (all kinds) | 86 | 71 | 15 | 0 | open |
-| [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 135 | 94 | 41 | 0 | open |
+| [M003](clusters/M003.md) | Cycling (all kinds) | 85 | 70 | 15 | 0 | open |
+| [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 102 | 63 | 39 | 0 | open |
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 57 | 51 | 6 | 0 | open |
 | [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 77 | 75 | 2 | 0 | open |
 | [M007](clusters/M007.md) | Flashback | 1 | 1 | 0 | 0 | leftovers |
