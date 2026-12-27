@@ -9,8 +9,8 @@ Lists made on 24 December 2026, from `main` at `79e0fcd566`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 5,189 |
-| In an open pull request, or being written now | 4,161 |
-| **Free to claim** | **11,413 in 219 clusters** |
+| In an open pull request, or being written now | 4,203 |
+| **Free to claim** | **11,371 in 219 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -146,7 +146,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M001](clusters/M001.md) | Kicker and multikicker | 119 | 92 | 27 | 0 | open |
 | [M002](clusters/M002.md) | Double-faced and flip cards | 162 | 124 | 38 | 0 | open |
 | [M003](clusters/M003.md) | Cycling (all kinds) | 86 | 71 | 15 | 0 | open |
-| [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 174 | 128 | 46 | 0 | open |
+| [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 135 | 94 | 41 | 0 | open |
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 57 | 51 | 6 | 0 | open |
 | [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 77 | 75 | 2 | 0 | open |
 | [M007](clusters/M007.md) | Flashback | 1 | 1 | 0 | 0 | leftovers |
@@ -154,7 +154,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 65 | 50 | 15 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 109 | 92 | 17 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 19 | 0 | 18 | 1 (Bolster, Convert, Living metal, More Than Meets the Eye) | leftovers |
-| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 45 | 38 | 7 | 0 | open |
+| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 44 | 37 | 7 | 0 | open |
 | [M013](clusters/M013.md) | Annihilator, ingest, devoid (Eldrazi) | 38 | 30 | 8 | 0 | open |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 74 | 65 | 9 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 56 | 48 | 8 | 0 | open |
@@ -242,7 +242,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
-| [F001](clusters/F001.md) | Spells: Destroy or exile one target | 310 | 256 | 54 | 0 | open |
+| [F001](clusters/F001.md) | Spells: Destroy or exile one target | 308 | 255 | 53 | 0 | open |
 | [F002](clusters/F002.md) | Spells: Deal damage | 262 | 226 | 36 | 0 | open |
 | [F003](clusters/F003.md) | Planeswalkers | 9 | 4 | 5 | 0 | leftovers |
 | [F004](clusters/F004.md) | Auras with triggers | 217 | 183 | 34 | 0 | open |
