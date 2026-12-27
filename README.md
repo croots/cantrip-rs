@@ -9,8 +9,8 @@ Lists made on 27 December 2026, from `main` at `87c36d22f8`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 8,630 |
-| In an open pull request, or being written now | 1,375 |
-| **Free to claim** | **10,759 in 216 clusters** |
+| In an open pull request, or being written now | 1,413 |
+| **Free to claim** | **10,721 in 216 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -154,9 +154,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 61 | 47 | 14 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 107 | 90 | 17 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 18 | 0 | 18 | 0 | leftovers |
-| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 43 | 37 | 6 | 0 | open |
+| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 29 | 23 | 6 | 0 | leftovers |
 | M013 | Annihilator, ingest, devoid (Eldrazi) | 0 | 0 | 0 | 0 | done |
-| [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 73 | 65 | 8 | 0 | open |
+| [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 49 | 42 | 7 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 20 | 14 | 6 | 0 | leftovers |
 | [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 53 | 45 | 8 | 0 | open |
 | [M017](clusters/M017.md) | Sagas | 43 | 17 | 26 | 0 | open |
