@@ -9,8 +9,8 @@ Lists made on 28 December 2026, from `main` at `295b5410ed`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 9,996 |
-| In an open pull request, or being written now | 1,728 |
-| **Free to claim** | **9,040 in 213 clusters** |
+| In an open pull request, or being written now | 1,767 |
+| **Free to claim** | **9,001 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -99,7 +99,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
 | [T001](clusters/T001.md) | Tribal: Zombie | 78 | 56 | 22 | 0 | open |
-| [T002](clusters/T002.md) | Tribal: Spirit | 99 | 69 | 30 | 0 | open |
+| [T002](clusters/T002.md) | Tribal: Spirit | 98 | 69 | 29 | 0 | open |
 | [T003](clusters/T003.md) | Tribal: Human | 96 | 71 | 25 | 0 | open |
 | [T004](clusters/T004.md) | Tribal: choose a creature type | 95 | 49 | 46 | 0 | open |
 | [T005](clusters/T005.md) | Tribal: small types | 86 | 53 | 33 | 0 | open |
@@ -166,7 +166,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M021 | Spell-copy keywords: replicate, conspire, casualty, demonstrate, storm, cipher | 0 | 0 | 0 | 0 | done |
 | [M022](clusters/M022.md) | Dice | 21 | 5 | 16 | 0 | leftovers |
 | M023 | Modal cost keywords: entwine, escalate, overload, cleave, strive | 0 | 0 | 0 | 0 | done |
-| [M024](clusters/M024.md) | Improvise, affinity, metalcraft | 50 | 35 | 15 | 0 | open |
+| [M024](clusters/M024.md) | Improvise, affinity, metalcraft | 12 | 11 | 1 | 0 | leftovers |
 | [M025](clusters/M025.md) | Snow | 1 | 1 | 0 | 0 | leftovers |
 | [M026](clusters/M026.md) | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 24 | 23 | 1 | 0 | open |
 | [M027](clusters/M027.md) | Prowl, freerunning, spectacle, surge (alternative costs) | 2 | 1 | 1 | 0 | leftovers |
