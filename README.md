@@ -9,8 +9,8 @@ Lists made on 28 December 2026, from `main` at `68fffc0e77`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 9,397 |
-| In an open pull request, or being written now | 1,850 |
-| **Free to claim** | **9,517 in 213 clusters** |
+| In an open pull request, or being written now | 1,890 |
+| **Free to claim** | **9,477 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -105,7 +105,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T005](clusters/T005.md) | Tribal: small types | 86 | 53 | 33 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
 | [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 58 | 46 | 12 | 0 | open |
-| [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 62 | 40 | 22 | 0 | open |
+| [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 59 | 38 | 21 | 0 | open |
 | [T009](clusters/T009.md) | Tribal: Goblin | 54 | 46 | 8 | 0 | open |
 | [T010](clusters/T010.md) | Tribal: Dragon | 50 | 35 | 15 | 0 | open |
 | [T011](clusters/T011.md) | Tribal: Ally | 63 | 53 | 10 | 0 | open |
@@ -118,7 +118,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T018](clusters/T018.md) | Tribal: Warrior, Berserker | 46 | 31 | 15 | 0 | open |
 | [T019](clusters/T019.md) | Tribal: Wizard | 38 | 32 | 6 | 0 | open |
 | T020 | Tribal: Merfolk | 0 | 0 | 0 | 0 | done |
-| [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 39 | 32 | 7 | 0 | open |
+| [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 38 | 31 | 7 | 0 | open |
 | [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 33 | 27 | 6 | 0 | open |
 | [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 29 | 21 | 8 | 0 | open |
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 33 | 20 | 13 | 0 | open |
@@ -150,8 +150,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 55 | 49 | 6 | 0 | open |
 | [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 75 | 73 | 2 | 0 | open |
 | [M007](clusters/M007.md) | Flashback | 1 | 1 | 0 | 0 | leftovers |
-| [M008](clusters/M008.md) | Energy and rad counters | 48 | 26 | 22 | 0 | open |
-| [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 39 | 33 | 6 | 0 | open |
+| [M008](clusters/M008.md) | Energy and rad counters | 46 | 25 | 21 | 0 | open |
+| [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 38 | 32 | 6 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 102 | 86 | 16 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 15 | 0 | 15 | 0 | leftovers |
 | [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 27 | 21 | 6 | 0 | leftovers |
@@ -256,12 +256,12 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F012](clusters/F012.md) | Lands: utility | 139 | 118 | 21 | 0 | open |
 | [F013](clusters/F013.md) | Enchantments: mixed small effects | 137 | 80 | 57 | 0 | open |
 | [F014](clusters/F014.md) | Creatures: grant abilities, activated | 155 | 145 | 10 | 0 | open |
-| [F015](clusters/F015.md) | Vehicles and vehicle support | 122 | 94 | 28 | 0 | open |
+| [F015](clusters/F015.md) | Vehicles and vehicle support | 90 | 68 | 22 | 0 | open |
 | [F016](clusters/F016.md) | Artifacts: mana rocks | 109 | 92 | 17 | 0 | open |
 | [F017](clusters/F017.md) | Spells: Counter spells | 50 | 39 | 11 | 0 | open |
 | [F018](clusters/F018.md) | Creatures: deal damage, activated | 117 | 108 | 9 | 0 | open |
 | [F019](clusters/F019.md) | Auras: lock down, shrink or steal | 126 | 107 | 19 | 0 | open |
-| [F020](clusters/F020.md) | Legendary and historic matter | 94 | 79 | 15 | 0 | open |
+| [F020](clusters/F020.md) | Legendary and historic matter | 93 | 78 | 15 | 0 | open |
 | [F021](clusters/F021.md) | Auras: buffs and keywords | 113 | 101 | 12 | 0 | open |
 | [F022](clusters/F022.md) | Equipment with triggers | 79 | 59 | 20 | 0 | open |
 | [F023](clusters/F023.md) | Spells: Search a library | 73 | 58 | 15 | 0 | open |
