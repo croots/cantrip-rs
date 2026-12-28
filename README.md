@@ -9,8 +9,8 @@ Lists made on 28 December 2026, from `main` at `295b5410ed`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 9,996 |
-| In an open pull request, or being written now | 2,093 |
-| **Free to claim** | **8,675 in 213 clusters** |
+| In an open pull request, or being written now | 2,134 |
+| **Free to claim** | **8,634 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -100,7 +100,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 |---|---|---|---|---|---|---|
 | [T001](clusters/T001.md) | Tribal: Zombie | 77 | 55 | 22 | 0 | open |
 | [T002](clusters/T002.md) | Tribal: Spirit | 97 | 69 | 28 | 0 | open |
-| [T003](clusters/T003.md) | Tribal: Human | 92 | 67 | 25 | 0 | open |
+| [T003](clusters/T003.md) | Tribal: Human | 90 | 65 | 25 | 0 | open |
 | [T004](clusters/T004.md) | Tribal: choose a creature type | 94 | 48 | 46 | 0 | open |
 | [T005](clusters/T005.md) | Tribal: small types | 85 | 53 | 32 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
@@ -144,7 +144,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
 | [M001](clusters/M001.md) | Kicker and multikicker | 115 | 89 | 26 | 0 | open |
-| [M002](clusters/M002.md) | Double-faced and flip cards | 141 | 108 | 33 | 0 | open |
+| [M002](clusters/M002.md) | Double-faced and flip cards | 102 | 73 | 29 | 0 | open |
 | [M003](clusters/M003.md) | Cycling (all kinds) | 19 | 11 | 8 | 0 | leftovers |
 | [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 69 | 44 | 25 | 0 | open |
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 21 | 17 | 4 | 0 | leftovers |
