@@ -9,8 +9,8 @@ Lists made on 28 December 2026, from `main` at `295b5410ed`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 9,996 |
-| In an open pull request, or being written now | 1,689 |
-| **Free to claim** | **9,079 in 213 clusters** |
+| In an open pull request, or being written now | 1,728 |
+| **Free to claim** | **9,040 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -101,7 +101,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T001](clusters/T001.md) | Tribal: Zombie | 78 | 56 | 22 | 0 | open |
 | [T002](clusters/T002.md) | Tribal: Spirit | 99 | 69 | 30 | 0 | open |
 | [T003](clusters/T003.md) | Tribal: Human | 96 | 71 | 25 | 0 | open |
-| [T004](clusters/T004.md) | Tribal: choose a creature type | 96 | 49 | 47 | 0 | open |
+| [T004](clusters/T004.md) | Tribal: choose a creature type | 95 | 49 | 46 | 0 | open |
 | [T005](clusters/T005.md) | Tribal: small types | 86 | 53 | 33 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
 | [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 53 | 42 | 11 | 0 | open |
@@ -158,7 +158,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M013 | Annihilator, ingest, devoid (Eldrazi) | 0 | 0 | 0 | 0 | done |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 48 | 41 | 7 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 19 | 13 | 6 | 0 | leftovers |
-| [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 49 | 42 | 7 | 0 | open |
+| [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 11 | 6 | 5 | 0 | leftovers |
 | [M017](clusters/M017.md) | Sagas | 39 | 16 | 23 | 0 | open |
 | [M018](clusters/M018.md) | Heroic, inspired, radiance | 21 | 18 | 3 | 0 | leftovers |
 | [M019](clusters/M019.md) | Combat keywords: flanking, provoke, rampage, melee, myriad, battle cry, dethrone, exalted | 33 | 28 | 5 | 0 | open |
