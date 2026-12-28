@@ -9,8 +9,8 @@ Lists made on 28 December 2026, from `main` at `295b5410ed`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 9,996 |
-| In an open pull request, or being written now | 1,835 |
-| **Free to claim** | **8,933 in 213 clusters** |
+| In an open pull request, or being written now | 1,877 |
+| **Free to claim** | **8,891 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -113,13 +113,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 38 | 26 | 12 | 0 | open |
 | [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 25 | 13 | 12 | 0 | open |
 | [T015](clusters/T015.md) | Tribal: Soldier | 48 | 40 | 8 | 0 | open |
-| [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 46 | 28 | 18 | 0 | open |
+| [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 45 | 27 | 18 | 0 | open |
 | [T017](clusters/T017.md) | Tribal: Giant, Ogre, Dwarf, Minotaur | 45 | 38 | 7 | 0 | open |
 | [T018](clusters/T018.md) | Tribal: Warrior, Berserker | 46 | 31 | 15 | 0 | open |
 | [T019](clusters/T019.md) | Tribal: Wizard | 35 | 30 | 5 | 0 | open |
 | T020 | Tribal: Merfolk | 0 | 0 | 0 | 0 | done |
 | [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 36 | 29 | 7 | 0 | open |
-| [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 30 | 24 | 6 | 0 | open |
+| [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 29 | 23 | 6 | 0 | open |
 | [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 28 | 21 | 7 | 0 | open |
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 30 | 17 | 13 | 0 | open |
 | [T025](clusters/T025.md) | Tribal: Knight | 36 | 32 | 4 | 0 | open |
@@ -152,7 +152,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M007](clusters/M007.md) | Flashback | 1 | 1 | 0 | 0 | leftovers |
 | [M008](clusters/M008.md) | Energy and rad counters | 44 | 24 | 20 | 0 | open |
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 38 | 32 | 6 | 0 | open |
-| [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 101 | 85 | 16 | 0 | open |
+| [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 62 | 47 | 15 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 15 | 0 | 15 | 0 | leftovers |
 | [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 27 | 21 | 6 | 0 | leftovers |
 | M013 | Annihilator, ingest, devoid (Eldrazi) | 0 | 0 | 0 | 0 | done |
@@ -319,7 +319,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 42 | 34 | 8 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 24 | 14 | 10 | 0 | open |
 | F077 | Creatures: create tokens, when it dies | 0 | 0 | 0 | 0 | done |
-| [F078](clusters/F078.md) | Artifacts: deal damage | 38 | 32 | 6 | 0 | open |
+| [F078](clusters/F078.md) | Artifacts: deal damage | 37 | 31 | 6 | 0 | open |
 | F079 | Creatures: return permanents to hand, activated | 0 | 0 | 0 | 0 | done |
 | F080 | Auras on lands | 0 | 0 | 0 | 0 | done |
 | F081 | Enchantments: buff a group | 0 | 0 | 0 | 0 | done |
