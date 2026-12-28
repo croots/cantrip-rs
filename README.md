@@ -9,8 +9,8 @@ Lists made on 27 December 2026, from `main` at `87c36d22f8`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 8,630 |
-| In an open pull request, or being written now | 1,498 |
-| **Free to claim** | **10,636 in 216 clusters** |
+| In an open pull request, or being written now | 1,542 |
+| **Free to claim** | **10,592 in 216 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -105,9 +105,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T005](clusters/T005.md) | Tribal: small types | 103 | 59 | 44 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
 | [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 77 | 63 | 14 | 0 | open |
-| [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 68 | 46 | 22 | 0 | open |
+| [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 67 | 45 | 22 | 0 | open |
 | [T009](clusters/T009.md) | Tribal: Goblin | 70 | 61 | 9 | 0 | open |
-| [T010](clusters/T010.md) | Tribal: Dragon | 62 | 44 | 18 | 0 | open |
+| [T010](clusters/T010.md) | Tribal: Dragon | 61 | 43 | 18 | 0 | open |
 | [T011](clusters/T011.md) | Tribal: Ally | 65 | 55 | 10 | 0 | open |
 | [T012](clusters/T012.md) | Tribal: Vampire | 56 | 44 | 12 | 0 | open |
 | [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 48 | 35 | 13 | 0 | open |
@@ -243,14 +243,14 @@ Many branches are open at once, and git merges some conflicts without a word int
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
 | [F001](clusters/F001.md) | Spells: Destroy or exile one target | 273 | 224 | 49 | 0 | open |
-| [F002](clusters/F002.md) | Spells: Deal damage | 259 | 225 | 34 | 0 | open |
+| [F002](clusters/F002.md) | Spells: Deal damage | 234 | 201 | 33 | 0 | open |
 | [F003](clusters/F003.md) | Planeswalkers | 8 | 4 | 4 | 0 | leftovers |
 | [F004](clusters/F004.md) | Auras with triggers | 206 | 173 | 33 | 0 | open |
 | [F005](clusters/F005.md) | Spells: modal (choose one) | 191 | 150 | 41 | 0 | open |
 | [F006](clusters/F006.md) | Creatures: stop or force attacks, blocks, spells, always on | 204 | 176 | 28 | 0 | open |
 | [F007](clusters/F007.md) | Artifacts: mixed small effects | 161 | 116 | 45 | 0 | open |
 | [F008](clusters/F008.md) | Spells: Draw cards | 193 | 153 | 40 | 0 | open |
-| [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 181 | 141 | 40 | 0 | open |
+| [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 172 | 132 | 40 | 0 | open |
 | [F010](clusters/F010.md) | Creatures: pump one creature, activated | 178 | 177 | 1 | 0 | open |
 | [F011](clusters/F011.md) | Creatures: put or move counters, on other triggers | 181 | 158 | 23 | 0 | open |
 | [F012](clusters/F012.md) | Lands: utility | 168 | 144 | 24 | 0 | open |
@@ -259,7 +259,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F015](clusters/F015.md) | Vehicles and vehicle support | 128 | 97 | 31 | 0 | open |
 | [F016](clusters/F016.md) | Artifacts: mana rocks | 134 | 115 | 19 | 0 | open |
 | [F017](clusters/F017.md) | Spells: Counter spells | 132 | 110 | 22 | 0 | open |
-| [F018](clusters/F018.md) | Creatures: deal damage, activated | 140 | 131 | 9 | 0 | open |
+| [F018](clusters/F018.md) | Creatures: deal damage, activated | 134 | 125 | 9 | 0 | open |
 | [F019](clusters/F019.md) | Auras: lock down, shrink or steal | 131 | 112 | 19 | 0 | open |
 | [F020](clusters/F020.md) | Legendary and historic matter | 108 | 89 | 19 | 0 | open |
 | [F021](clusters/F021.md) | Auras: buffs and keywords | 122 | 109 | 13 | 0 | open |
@@ -319,7 +319,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 47 | 38 | 9 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 26 | 16 | 10 | 0 | open |
 | F077 | Creatures: create tokens, when it dies | 0 | 0 | 0 | 0 | done |
-| [F078](clusters/F078.md) | Artifacts: deal damage | 50 | 43 | 7 | 0 | open |
+| [F078](clusters/F078.md) | Artifacts: deal damage | 48 | 42 | 6 | 0 | open |
 | F079 | Creatures: return permanents to hand, activated | 0 | 0 | 0 | 0 | done |
 | F080 | Auras on lands | 0 | 0 | 0 | 0 | done |
 | F081 | Enchantments: buff a group | 0 | 0 | 0 | 0 | done |
