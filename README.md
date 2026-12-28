@@ -9,8 +9,8 @@ Lists made on 28 December 2026, from `main` at `295b5410ed`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 9,996 |
-| In an open pull request, or being written now | 2,134 |
-| **Free to claim** | **8,634 in 213 clusters** |
+| In an open pull request, or being written now | 2,169 |
+| **Free to claim** | **8,599 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -100,9 +100,9 @@ Many branches are open at once, and git merges some conflicts without a word int
 |---|---|---|---|---|---|---|
 | [T001](clusters/T001.md) | Tribal: Zombie | 77 | 55 | 22 | 0 | open |
 | [T002](clusters/T002.md) | Tribal: Spirit | 97 | 69 | 28 | 0 | open |
-| [T003](clusters/T003.md) | Tribal: Human | 90 | 65 | 25 | 0 | open |
+| [T003](clusters/T003.md) | Tribal: Human | 88 | 64 | 24 | 0 | open |
 | [T004](clusters/T004.md) | Tribal: choose a creature type | 94 | 48 | 46 | 0 | open |
-| [T005](clusters/T005.md) | Tribal: small types | 85 | 53 | 32 | 0 | open |
+| [T005](clusters/T005.md) | Tribal: small types | 84 | 52 | 32 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
 | [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 51 | 40 | 11 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 56 | 35 | 21 | 0 | open |
@@ -120,11 +120,11 @@ Many branches are open at once, and git merges some conflicts without a word int
 | T020 | Tribal: Merfolk | 0 | 0 | 0 | 0 | done |
 | [T021](clusters/T021.md) | Tribal: Hero, Villain, Mutant, Avenger, Gamma | 36 | 29 | 7 | 0 | open |
 | [T022](clusters/T022.md) | Tribal: Beast, Kavu, Bear, Hydra, Wurm | 28 | 22 | 6 | 0 | open |
-| [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 28 | 21 | 7 | 0 | open |
+| [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 25 | 18 | 7 | 0 | open |
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 28 | 15 | 13 | 0 | open |
 | [T025](clusters/T025.md) | Tribal: Knight | 35 | 31 | 4 | 0 | open |
 | [T026](clusters/T026.md) | Tribal: Demon, Devil, Horror, Imp, Nightmare and similar | 27 | 15 | 12 | 0 | open |
-| [T027](clusters/T027.md) | Tribal: several tribes at once | 29 | 8 | 21 | 0 | open |
+| [T027](clusters/T027.md) | Tribal: several tribes at once | 28 | 8 | 20 | 0 | open |
 | [T028](clusters/T028.md) | Tribal: Dinosaur | 20 | 17 | 3 | 0 | open |
 | [T029](clusters/T029.md) | Tribal: Elemental | 23 | 16 | 7 | 0 | open |
 | T030 | Party | 0 | 0 | 0 | 0 | done |
@@ -133,7 +133,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | T033 | Tribal: Rebel, Mercenary | 0 | 0 | 0 | 0 | done |
 | [T034](clusters/T034.md) | Tribal: Samurai, Snake, Fox, Monk, Shaman and similar | 18 | 12 | 6 | 0 | open |
 | [T035](clusters/T035.md) | Tribal: Cleric | 23 | 18 | 5 | 0 | open |
-| [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 9 | 6 | 3 | 0 | open |
+| [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 8 | 5 | 3 | 0 | open |
 | [T037](clusters/T037.md) | Tribal: Serpent, Leviathan, Octopus, Kraken, Fish and similar | 11 | 8 | 3 | 0 | open |
 | [T038](clusters/T038.md) | Shrines | 10 | 8 | 2 | 0 | open |
 | [T039](clusters/T039.md) | Tribal: Dalek, Cyberman, Alien, Astartes, Tyranid and similar | 11 | 3 | 8 | 0 | open |
@@ -144,7 +144,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
 | [M001](clusters/M001.md) | Kicker and multikicker | 115 | 89 | 26 | 0 | open |
-| [M002](clusters/M002.md) | Double-faced and flip cards | 102 | 73 | 29 | 0 | open |
+| [M002](clusters/M002.md) | Double-faced and flip cards | 75 | 55 | 20 | 0 | open |
 | [M003](clusters/M003.md) | Cycling (all kinds) | 19 | 11 | 8 | 0 | leftovers |
 | [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 69 | 44 | 25 | 0 | open |
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 21 | 17 | 4 | 0 | leftovers |
