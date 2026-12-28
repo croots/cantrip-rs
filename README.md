@@ -9,8 +9,8 @@ Lists made on 27 December 2026, from `main` at `87c36d22f8`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 8,630 |
-| In an open pull request, or being written now | 1,454 |
-| **Free to claim** | **10,680 in 216 clusters** |
+| In an open pull request, or being written now | 1,498 |
+| **Free to claim** | **10,636 in 216 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -99,12 +99,12 @@ Many branches are open at once, and git merges some conflicts without a word int
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
 | [T001](clusters/T001.md) | Tribal: Zombie | 114 | 81 | 33 | 0 | open |
-| [T002](clusters/T002.md) | Tribal: Spirit | 109 | 71 | 38 | 0 | open |
-| [T003](clusters/T003.md) | Tribal: Human | 105 | 77 | 28 | 0 | open |
+| [T002](clusters/T002.md) | Tribal: Spirit | 107 | 71 | 36 | 0 | open |
+| [T003](clusters/T003.md) | Tribal: Human | 104 | 77 | 27 | 0 | open |
 | [T004](clusters/T004.md) | Tribal: choose a creature type | 111 | 60 | 51 | 0 | open |
 | [T005](clusters/T005.md) | Tribal: small types | 103 | 59 | 44 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 4 | 0 | 3 | 1 (Fateseal) | leftovers |
-| [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 78 | 63 | 15 | 0 | open |
+| [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 77 | 63 | 14 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 68 | 46 | 22 | 0 | open |
 | [T009](clusters/T009.md) | Tribal: Goblin | 70 | 61 | 9 | 0 | open |
 | [T010](clusters/T010.md) | Tribal: Dragon | 62 | 44 | 18 | 0 | open |
@@ -242,7 +242,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
-| [F001](clusters/F001.md) | Spells: Destroy or exile one target | 308 | 255 | 53 | 0 | open |
+| [F001](clusters/F001.md) | Spells: Destroy or exile one target | 273 | 224 | 49 | 0 | open |
 | [F002](clusters/F002.md) | Spells: Deal damage | 259 | 225 | 34 | 0 | open |
 | [F003](clusters/F003.md) | Planeswalkers | 8 | 4 | 4 | 0 | leftovers |
 | [F004](clusters/F004.md) | Auras with triggers | 206 | 173 | 33 | 0 | open |
@@ -261,15 +261,15 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F017](clusters/F017.md) | Spells: Counter spells | 132 | 110 | 22 | 0 | open |
 | [F018](clusters/F018.md) | Creatures: deal damage, activated | 140 | 131 | 9 | 0 | open |
 | [F019](clusters/F019.md) | Auras: lock down, shrink or steal | 131 | 112 | 19 | 0 | open |
-| [F020](clusters/F020.md) | Legendary and historic matter | 110 | 91 | 19 | 0 | open |
+| [F020](clusters/F020.md) | Legendary and historic matter | 108 | 89 | 19 | 0 | open |
 | [F021](clusters/F021.md) | Auras: buffs and keywords | 122 | 109 | 13 | 0 | open |
 | [F022](clusters/F022.md) | Equipment with triggers | 95 | 72 | 23 | 0 | open |
 | [F023](clusters/F023.md) | Spells: Search a library | 75 | 60 | 15 | 0 | open |
 | [F024](clusters/F024.md) | Creatures: put or move counters, always on | 126 | 103 | 23 | 0 | open |
 | [F025](clusters/F025.md) | Equipment: stats and keywords | 56 | 44 | 12 | 0 | open |
 | [F026](clusters/F026.md) | Spells: Return permanents to hand | 111 | 100 | 11 | 0 | open |
-| [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 112 | 94 | 18 | 0 | open |
-| [F028](clusters/F028.md) | Equipment and Aura support | 101 | 73 | 28 | 0 | open |
+| [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 110 | 92 | 18 | 0 | open |
+| [F028](clusters/F028.md) | Equipment and Aura support | 100 | 73 | 27 | 0 | open |
 | [F029](clusters/F029.md) | Choose a colour | 87 | 67 | 20 | 0 | open |
 | [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 99 | 75 | 24 | 0 | open |
 | [F031](clusters/F031.md) | Creatures: put or move counters, activated | 99 | 83 | 16 | 0 | open |
