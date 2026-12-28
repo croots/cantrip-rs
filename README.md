@@ -9,8 +9,8 @@ Lists made on 28 December 2026, from `main` at `295b5410ed`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 9,996 |
-| In an open pull request, or being written now | 2,005 |
-| **Free to claim** | **8,763 in 213 clusters** |
+| In an open pull request, or being written now | 2,049 |
+| **Free to claim** | **8,719 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -111,7 +111,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T011](clusters/T011.md) | Tribal: Ally | 61 | 51 | 10 | 0 | open |
 | [T012](clusters/T012.md) | Tribal: Vampire | 47 | 36 | 11 | 0 | open |
 | [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 38 | 26 | 12 | 0 | open |
-| [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 25 | 13 | 12 | 0 | open |
+| [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 24 | 13 | 11 | 0 | open |
 | [T015](clusters/T015.md) | Tribal: Soldier | 48 | 40 | 8 | 0 | open |
 | [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 45 | 27 | 18 | 0 | open |
 | [T017](clusters/T017.md) | Tribal: Giant, Ogre, Dwarf, Minotaur | 45 | 38 | 7 | 0 | open |
@@ -144,20 +144,20 @@ Many branches are open at once, and git merges some conflicts without a word int
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
 | [M001](clusters/M001.md) | Kicker and multikicker | 115 | 89 | 26 | 0 | open |
-| [M002](clusters/M002.md) | Double-faced and flip cards | 142 | 108 | 34 | 0 | open |
-| [M003](clusters/M003.md) | Cycling (all kinds) | 20 | 11 | 9 | 0 | leftovers |
+| [M002](clusters/M002.md) | Double-faced and flip cards | 141 | 108 | 33 | 0 | open |
+| [M003](clusters/M003.md) | Cycling (all kinds) | 19 | 11 | 8 | 0 | leftovers |
 | [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 69 | 44 | 25 | 0 | open |
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 21 | 17 | 4 | 0 | leftovers |
 | [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 75 | 73 | 2 | 0 | open |
 | [M007](clusters/M007.md) | Flashback | 1 | 1 | 0 | 0 | leftovers |
-| [M008](clusters/M008.md) | Energy and rad counters | 44 | 24 | 20 | 0 | open |
+| [M008](clusters/M008.md) | Energy and rad counters | 5 | 1 | 4 | 0 | leftovers |
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 38 | 32 | 6 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 61 | 46 | 15 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 14 | 0 | 14 | 0 | leftovers |
 | [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 27 | 21 | 6 | 0 | leftovers |
 | M013 | Annihilator, ingest, devoid (Eldrazi) | 0 | 0 | 0 | 0 | done |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 47 | 40 | 7 | 0 | open |
-| [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 18 | 12 | 6 | 0 | leftovers |
+| [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 17 | 11 | 6 | 0 | leftovers |
 | [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 11 | 6 | 5 | 0 | leftovers |
 | [M017](clusters/M017.md) | Sagas | 39 | 16 | 23 | 0 | open |
 | [M018](clusters/M018.md) | Heroic, inspired, radiance | 21 | 18 | 3 | 0 | leftovers |
@@ -181,7 +181,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M036](clusters/M036.md) | Coin flips | 1 | 1 | 0 | 0 | leftovers |
 | [M037](clusters/M037.md) | Hideaway, imprint, learn | 1 | 0 | 1 | 0 | leftovers |
 | M038 | Votes and group choices | 0 | 0 | 0 | 0 | done |
-| [M039](clusters/M039.md) | Unearth | 4 | 1 | 3 | 0 | leftovers |
+| [M039](clusters/M039.md) | Unearth | 3 | 1 | 2 | 0 | leftovers |
 | [M040](clusters/M040.md) | Cascade, discover, miracle | 1 | 0 | 1 | 0 | leftovers |
 | M041 | Split cards | 0 | 0 | 0 | 0 | done |
 | [M042](clusters/M042.md) | Amass | 2 | 1 | 1 | 0 | leftovers |
