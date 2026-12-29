@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `04b6c5686b`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 11,148 |
-| In an open pull request, or being written now | 1,973 |
-| **Free to claim** | **7,643 in 212 clusters** |
+| In an open pull request, or being written now | 1,996 |
+| **Free to claim** | **7,620 in 211 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -106,7 +106,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T006](clusters/T006.md) | Tribal: Slivers | 3 | 0 | 2 | 1 (Fateseal) | leftovers |
 | [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 41 | 31 | 10 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 53 | 34 | 19 | 0 | open |
-| [T009](clusters/T009.md) | Tribal: Goblin | 49 | 42 | 7 | 0 | open |
+| [T009](clusters/T009.md) | Tribal: Goblin | 48 | 41 | 7 | 0 | open |
 | [T010](clusters/T010.md) | Tribal: Dragon | 41 | 30 | 11 | 0 | open |
 | [T011](clusters/T011.md) | Tribal: Ally | 57 | 47 | 10 | 0 | open |
 | [T012](clusters/T012.md) | Tribal: Vampire | 39 | 30 | 9 | 0 | open |
@@ -124,7 +124,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 23 | 14 | 9 | 0 | open |
 | [T025](clusters/T025.md) | Tribal: Knight | 34 | 30 | 4 | 0 | open |
 | [T026](clusters/T026.md) | Tribal: Demon, Devil, Horror, Imp, Nightmare and similar | 23 | 14 | 9 | 0 | open |
-| [T027](clusters/T027.md) | Tribal: several tribes at once | 26 | 8 | 18 | 0 | open |
+| [T027](clusters/T027.md) | Tribal: several tribes at once | 25 | 8 | 17 | 0 | open |
 | [T028](clusters/T028.md) | Tribal: Dinosaur | 17 | 15 | 2 | 0 | open |
 | [T029](clusters/T029.md) | Tribal: Elemental | 21 | 14 | 7 | 0 | open |
 | T030 | Party | 0 | 0 | 0 | 0 | done |
@@ -154,7 +154,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 36 | 30 | 6 | 0 | open |
 | [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 59 | 45 | 14 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 12 | 0 | 12 | 0 | leftovers |
-| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 24 | 19 | 5 | 0 | leftovers |
+| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 8 | 3 | 5 | 0 | leftovers |
 | M013 | Annihilator, ingest, devoid (Eldrazi) | 0 | 0 | 0 | 0 | done |
 | [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 44 | 38 | 6 | 0 | open |
 | [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 17 | 11 | 6 | 0 | leftovers |
@@ -181,7 +181,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M036](clusters/M036.md) | Coin flips | 1 | 1 | 0 | 0 | leftovers |
 | [M037](clusters/M037.md) | Hideaway, imprint, learn | 1 | 0 | 1 | 0 | leftovers |
 | M038 | Votes and group choices | 0 | 0 | 0 | 0 | done |
-| [M039](clusters/M039.md) | Unearth | 3 | 1 | 2 | 0 | leftovers |
+| M039 | Unearth | 0 | 0 | 0 | 0 | done |
 | [M040](clusters/M040.md) | Cascade, discover, miracle | 1 | 0 | 1 | 0 | leftovers |
 | M041 | Split cards | 0 | 0 | 0 | 0 | done |
 | [M042](clusters/M042.md) | Amass | 2 | 1 | 1 | 0 | leftovers |
@@ -273,7 +273,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F029](clusters/F029.md) | Choose a colour | 53 | 40 | 13 | 0 | open |
 | [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 69 | 52 | 17 | 0 | open |
 | [F031](clusters/F031.md) | Creatures: put or move counters, activated | 74 | 63 | 11 | 0 | open |
-| [F032](clusters/F032.md) | Creatures: grant abilities, always on | 90 | 58 | 32 | 0 | open |
+| [F032](clusters/F032.md) | Creatures: grant abilities, always on | 88 | 56 | 32 | 0 | open |
 | [F033](clusters/F033.md) | Creatures: pump one creature, always on | 97 | 93 | 4 | 0 | open |
 | [F034](clusters/F034.md) | Commander matters | 67 | 48 | 19 | 0 | open |
 | F035 | Spells: Pump one creature | 0 | – | – | – | **taken** (PR #4740) |
