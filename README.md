@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `9af1177613`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 11,853 |
-| In an open pull request, or being written now | 2,173 |
-| **Free to claim** | **6,738 in 208 clusters** |
+| In an open pull request, or being written now | 2,194 |
+| **Free to claim** | **6,717 in 208 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -123,7 +123,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T023](clusters/T023.md) | Tribal: Wolf, Werewolf | 24 | 17 | 7 | 0 | open |
 | [T024](clusters/T024.md) | Tribal: Angel, Bird, Griffin, Pegasus | 21 | 14 | 7 | 0 | open |
 | [T025](clusters/T025.md) | Tribal: Knight | 31 | 27 | 4 | 0 | open |
-| [T026](clusters/T026.md) | Tribal: Demon, Devil, Horror, Imp, Nightmare and similar | 20 | 13 | 7 | 0 | open |
+| [T026](clusters/T026.md) | Tribal: Demon, Devil, Horror, Imp, Nightmare and similar | 19 | 12 | 7 | 0 | open |
 | [T027](clusters/T027.md) | Tribal: several tribes at once | 23 | 8 | 15 | 0 | open |
 | [T028](clusters/T028.md) | Tribal: Dinosaur | 14 | 12 | 2 | 0 | open |
 | [T029](clusters/T029.md) | Tribal: Elemental | 21 | 14 | 7 | 0 | open |
@@ -260,7 +260,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F016](clusters/F016.md) | Artifacts: mana rocks | 50 | 39 | 11 | 0 | open |
 | [F017](clusters/F017.md) | Spells: Counter spells | 40 | 32 | 8 | 0 | open |
 | [F018](clusters/F018.md) | Creatures: deal damage, activated | 98 | 90 | 8 | 0 | open |
-| [F019](clusters/F019.md) | Auras: lock down, shrink or steal | 120 | 101 | 19 | 0 | open |
+| [F019](clusters/F019.md) | Auras: lock down, shrink or steal | 107 | 91 | 16 | 0 | open |
 | [F020](clusters/F020.md) | Legendary and historic matter | 68 | 56 | 12 | 0 | open |
 | [F021](clusters/F021.md) | Auras: buffs and keywords | 102 | 92 | 10 | 0 | open |
 | [F022](clusters/F022.md) | Equipment with triggers | 77 | 57 | 20 | 0 | open |
@@ -269,13 +269,13 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F025](clusters/F025.md) | Equipment: stats and keywords | 49 | 39 | 10 | 0 | open |
 | [F026](clusters/F026.md) | Spells: Return permanents to hand | 69 | 60 | 9 | 0 | open |
 | [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 41 | 29 | 12 | 0 | open |
-| [F028](clusters/F028.md) | Equipment and Aura support | 77 | 56 | 21 | 0 | open |
+| [F028](clusters/F028.md) | Equipment and Aura support | 76 | 56 | 20 | 0 | open |
 | [F029](clusters/F029.md) | Choose a colour | 48 | 37 | 11 | 0 | open |
 | [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 50 | 34 | 16 | 0 | open |
 | [F031](clusters/F031.md) | Creatures: put or move counters, activated | 63 | 52 | 11 | 0 | open |
 | [F032](clusters/F032.md) | Creatures: grant abilities, always on | 81 | 49 | 32 | 0 | open |
 | [F033](clusters/F033.md) | Creatures: pump one creature, always on | 96 | 92 | 4 | 0 | open |
-| [F034](clusters/F034.md) | Commander matters | 60 | 43 | 17 | 0 | open |
+| [F034](clusters/F034.md) | Commander matters | 59 | 43 | 16 | 0 | open |
 | F035 | Spells: Pump one creature | 0 | – | – | – | **taken** (PR #4740) |
 | [F036](clusters/F036.md) | Creatures: create tokens, on other triggers | 67 | 53 | 14 | 0 | open |
 | [F037](clusters/F037.md) | Spells: Create tokens | 64 | 54 | 10 | 0 | open |
@@ -309,7 +309,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F065 | Creatures: tap, untap, freeze, activated | 0 | – | – | – | **taken** (PR #4811) |
 | [F066](clusters/F066.md) | Creatures: unusual effects, always on | 33 | 20 | 13 | 0 | open |
 | [F067](clusters/F067.md) | Creatures: copy spells, permanents, tokens, on other triggers | 10 | 3 | 7 | 0 | leftovers |
-| [F068](clusters/F068.md) | Auras on other things | 46 | 35 | 11 | 0 | open |
+| [F068](clusters/F068.md) | Auras on other things | 41 | 33 | 8 | 0 | open |
 | F069 | Spells: Gain or exchange control | 0 | 0 | 0 | 0 | done |
 | [F070](clusters/F070.md) | Spells: Tap, untap, freeze | 38 | 31 | 7 | 0 | open |
 | [F071](clusters/F071.md) | Spells: Prevent or redirect damage | 17 | 14 | 3 | 0 | open |
