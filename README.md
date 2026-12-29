@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `9af1177613`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 11,853 |
-| In an open pull request, or being written now | 2,299 |
-| **Free to claim** | **6,612 in 206 clusters** |
+| In an open pull request, or being written now | 2,343 |
+| **Free to claim** | **6,568 in 206 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -242,15 +242,15 @@ Many branches are open at once, and git merges some conflicts without a word int
 
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
-| [F001](clusters/F001.md) | Spells: Destroy or exile one target | 116 | 85 | 31 | 0 | open |
-| [F002](clusters/F002.md) | Spells: Deal damage | 170 | 148 | 22 | 0 | open |
+| [F001](clusters/F001.md) | Spells: Destroy or exile one target | 109 | 78 | 31 | 0 | open |
+| [F002](clusters/F002.md) | Spells: Deal damage | 160 | 138 | 22 | 0 | open |
 | [F003](clusters/F003.md) | Planeswalkers | 5 | 2 | 3 | 0 | leftovers |
 | [F004](clusters/F004.md) | Auras with triggers | 155 | 129 | 26 | 0 | open |
 | [F005](clusters/F005.md) | Spells: modal (choose one) | 118 | 90 | 28 | 0 | open |
 | [F006](clusters/F006.md) | Creatures: stop or force attacks, blocks, spells, always on | 191 | 164 | 27 | 0 | open |
 | [F007](clusters/F007.md) | Artifacts: mixed small effects | 94 | 63 | 31 | 0 | open |
 | [F008](clusters/F008.md) | Spells: Draw cards | 68 | 51 | 17 | 0 | open |
-| [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 94 | 72 | 22 | 0 | open |
+| [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 82 | 60 | 22 | 0 | open |
 | [F010](clusters/F010.md) | Creatures: pump one creature, activated | 91 | 90 | 1 | 0 | open |
 | [F011](clusters/F011.md) | Creatures: put or move counters, on other triggers | 96 | 80 | 16 | 0 | open |
 | [F012](clusters/F012.md) | Lands: utility | 42 | 27 | 15 | 0 | leftovers |
@@ -267,7 +267,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F023](clusters/F023.md) | Spells: Search a library | 57 | 45 | 12 | 0 | open |
 | [F024](clusters/F024.md) | Creatures: put or move counters, always on | 82 | 64 | 18 | 0 | open |
 | [F025](clusters/F025.md) | Equipment: stats and keywords | 49 | 39 | 10 | 0 | open |
-| [F026](clusters/F026.md) | Spells: Return permanents to hand | 69 | 60 | 9 | 0 | open |
+| [F026](clusters/F026.md) | Spells: Return permanents to hand | 63 | 54 | 9 | 0 | open |
 | [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 41 | 29 | 12 | 0 | open |
 | [F028](clusters/F028.md) | Equipment and Aura support | 76 | 56 | 20 | 0 | open |
 | [F029](clusters/F029.md) | Choose a colour | 48 | 37 | 11 | 0 | open |
@@ -294,8 +294,8 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F050](clusters/F050.md) | Spells: Put or move counters | 32 | 27 | 5 | 0 | open |
 | F051 | Creatures: return permanents to hand, when it enters | 0 | – | – | – | **taken** (PR #4708) |
 | [F052](clusters/F052.md) | Creatures: create tokens, when it enters | 56 | 49 | 7 | 0 | open |
-| [F053](clusters/F053.md) | Spells: Discard and hand attack | 35 | 29 | 6 | 0 | open |
-| [F054](clusters/F054.md) | Spells: Make a player sacrifice | 58 | 50 | 8 | 0 | open |
+| [F053](clusters/F053.md) | Spells: Discard and hand attack | 34 | 28 | 6 | 0 | open |
+| [F054](clusters/F054.md) | Spells: Make a player sacrifice | 53 | 45 | 8 | 0 | open |
 | [F055](clusters/F055.md) | Creatures: create tokens, activated | 41 | 33 | 8 | 0 | open |
 | [F056](clusters/F056.md) | Creatures: put or move counters, when it enters | 52 | 34 | 18 | 0 | open |
 | [F057](clusters/F057.md) | Spells: Return creatures from graveyard to battlefield | 40 | 34 | 6 | 0 | open |
@@ -315,7 +315,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F071](clusters/F071.md) | Spells: Prevent or redirect damage | 17 | 14 | 3 | 0 | open |
 | [F072](clusters/F072.md) | Creatures: prevent or redirect damage, activated | 5 | 4 | 1 | 0 | leftovers |
 | [F073](clusters/F073.md) | Artifacts: put or move counters | 40 | 24 | 16 | 0 | open |
-| [F074](clusters/F074.md) | Spells: Fight or bite | 42 | 42 | 0 | 0 | open |
+| [F074](clusters/F074.md) | Spells: Fight or bite | 39 | 39 | 0 | 0 | open |
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 30 | 22 | 8 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 3 | 0 | 3 | 0 | leftovers |
 | F077 | Creatures: create tokens, when it dies | 0 | 0 | 0 | 0 | done |
