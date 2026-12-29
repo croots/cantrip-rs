@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `7058d9b20f`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 11,983 |
-| In an open pull request, or being written now | 2,365 |
-| **Free to claim** | **6,416 in 206 clusters** |
+| In an open pull request, or being written now | 2,401 |
+| **Free to claim** | **6,380 in 206 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -277,7 +277,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F033](clusters/F033.md) | Creatures: pump one creature, always on | 96 | 92 | 4 | 0 | open |
 | [F034](clusters/F034.md) | Commander matters | 46 | 40 | 6 | 0 | open |
 | F035 | Spells: Pump one creature | 0 | – | – | – | **taken** (PR #4740) |
-| [F036](clusters/F036.md) | Creatures: create tokens, on other triggers | 65 | 51 | 14 | 0 | open |
+| [F036](clusters/F036.md) | Creatures: create tokens, on other triggers | 42 | 28 | 14 | 0 | open |
 | [F037](clusters/F037.md) | Spells: Create tokens | 64 | 54 | 10 | 0 | open |
 | [F038](clusters/F038.md) | Spells: Return cards from graveyard to hand or library | 62 | 51 | 11 | 0 | open |
 | [F039](clusters/F039.md) | Creatures: destroy or exile one target, when it enters | 30 | 25 | 5 | 0 | open |
@@ -293,7 +293,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F049](clusters/F049.md) | Creatures: animate or change types and colours, activated | 63 | 31 | 32 | 0 | open |
 | [F050](clusters/F050.md) | Spells: Put or move counters | 32 | 27 | 5 | 0 | open |
 | F051 | Creatures: return permanents to hand, when it enters | 0 | – | – | – | **taken** (PR #4708) |
-| [F052](clusters/F052.md) | Creatures: create tokens, when it enters | 56 | 49 | 7 | 0 | open |
+| [F052](clusters/F052.md) | Creatures: create tokens, when it enters | 46 | 39 | 7 | 0 | open |
 | [F053](clusters/F053.md) | Spells: Discard and hand attack | 34 | 28 | 6 | 0 | open |
 | [F054](clusters/F054.md) | Spells: Make a player sacrifice | 53 | 45 | 8 | 0 | open |
 | [F055](clusters/F055.md) | Creatures: create tokens, activated | 41 | 33 | 8 | 0 | open |
@@ -445,7 +445,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F201](clusters/F201.md) | Creatures: return permanents to hand, in combat | 17 | 10 | 7 | 0 | open |
 | [F202](clusters/F202.md) | Enchantments: tap, untap, freeze | 17 | 14 | 3 | 0 | open |
 | F203 | Creatures: pump one creature, when it enters | 0 | 0 | 0 | 0 | done |
-| [F204](clusters/F204.md) | Creatures: create tokens, on damage | 10 | 8 | 2 | 0 | open |
+| [F204](clusters/F204.md) | Creatures: create tokens, on damage | 7 | 5 | 2 | 0 | open |
 | [F205](clusters/F205.md) | Enchantments: affect every creature or permanent at once | 16 | 10 | 6 | 0 | open |
 | [F206](clusters/F206.md) | Creatures: put or move counters, on damage | 16 | 11 | 5 | 0 | open |
 | [F207](clusters/F207.md) | Enchantments: create tokens, activated | 12 | 8 | 4 | 0 | open |
