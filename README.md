@@ -9,9 +9,9 @@ Lists made on 29 December 2026, from `main` at `04b6c5686b`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 11,148 |
-| In an open pull request, or being written now | 1,996 |
+| In an open pull request, or being written now | 1,995 |
 | **Free to claim** | **7,620 in 211 clusters** |
-| Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
+| Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 158 |
 
 - [Claim a cluster](#claim-a-cluster)
 - [How we work](#how-we-work)
