@@ -9,8 +9,8 @@ Lists made on 28 December 2026, from `main` at `2df2b91f95`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 10,085 |
-| In an open pull request, or being written now | 2,443 |
-| **Free to claim** | **8,237 in 213 clusters** |
+| In an open pull request, or being written now | 2,478 |
+| **Free to claim** | **8,202 in 213 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 156 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -101,10 +101,10 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T001](clusters/T001.md) | Tribal: Zombie | 76 | 55 | 21 | 0 | open |
 | [T002](clusters/T002.md) | Tribal: Spirit | 93 | 66 | 27 | 0 | open |
 | [T003](clusters/T003.md) | Tribal: Human | 87 | 63 | 24 | 0 | open |
-| [T004](clusters/T004.md) | Tribal: choose a creature type | 93 | 47 | 46 | 0 | open |
+| [T004](clusters/T004.md) | Tribal: choose a creature type | 80 | 36 | 44 | 0 | open |
 | [T005](clusters/T005.md) | Tribal: small types | 82 | 51 | 31 | 0 | open |
 | [T006](clusters/T006.md) | Tribal: Slivers | 3 | 0 | 2 | 1 (Fateseal) | leftovers |
-| [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 49 | 39 | 10 | 0 | open |
+| [T007](clusters/T007.md) | Tribal: Elf, Druid, Archer | 48 | 38 | 10 | 0 | open |
 | [T008](clusters/T008.md) | Tribal: Pirate, Ninja, Rogue, Assassin, Outlaw | 54 | 34 | 20 | 0 | open |
 | [T009](clusters/T009.md) | Tribal: Goblin | 49 | 42 | 7 | 0 | open |
 | [T010](clusters/T010.md) | Tribal: Dragon | 43 | 31 | 12 | 0 | open |
@@ -128,7 +128,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T028](clusters/T028.md) | Tribal: Dinosaur | 19 | 16 | 3 | 0 | open |
 | [T029](clusters/T029.md) | Tribal: Elemental | 23 | 16 | 7 | 0 | open |
 | T030 | Party | 0 | 0 | 0 | 0 | done |
-| [T031](clusters/T031.md) | Tribal: Wall | 25 | 13 | 12 | 0 | open |
+| [T031](clusters/T031.md) | Tribal: Wall | 21 | 13 | 8 | 0 | open |
 | [T032](clusters/T032.md) | Tribal: Kithkin, Faerie, Shapeshifter | 19 | 15 | 4 | 0 | open |
 | T033 | Tribal: Rebel, Mercenary | 0 | 0 | 0 | 0 | done |
 | [T034](clusters/T034.md) | Tribal: Samurai, Snake, Fox, Monk, Shaman and similar | 15 | 10 | 5 | 0 | open |
@@ -270,7 +270,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F026](clusters/F026.md) | Spells: Return permanents to hand | 73 | 64 | 9 | 0 | open |
 | [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 84 | 69 | 15 | 0 | open |
 | [F028](clusters/F028.md) | Equipment and Aura support | 91 | 67 | 24 | 0 | open |
-| [F029](clusters/F029.md) | Choose a colour | 72 | 54 | 18 | 0 | open |
+| [F029](clusters/F029.md) | Choose a colour | 55 | 41 | 14 | 0 | open |
 | [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 78 | 60 | 18 | 0 | open |
 | [F031](clusters/F031.md) | Creatures: put or move counters, activated | 83 | 70 | 13 | 0 | open |
 | [F032](clusters/F032.md) | Creatures: grant abilities, always on | 92 | 59 | 33 | 0 | open |
