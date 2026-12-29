@@ -3,14 +3,14 @@
 The engine still lacks about 9,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 29 December 2026, from `main` at `5e13dd1635`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
+Lists made on 29 December 2026, from `main` at `9af1177613`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 11,754 |
-| In an open pull request, or being written now | 2,084 |
-| **Free to claim** | **6,926 in 208 clusters** |
+| Landed on `main` since | 11,853 |
+| In an open pull request, or being written now | 1,986 |
+| **Free to claim** | **6,925 in 208 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -278,7 +278,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F034](clusters/F034.md) | Commander matters | 60 | 43 | 17 | 0 | open |
 | F035 | Spells: Pump one creature | 0 | – | – | – | **taken** (PR #4740) |
 | [F036](clusters/F036.md) | Creatures: create tokens, on other triggers | 68 | 54 | 14 | 0 | open |
-| [F037](clusters/F037.md) | Spells: Create tokens | 66 | 56 | 10 | 0 | open |
+| [F037](clusters/F037.md) | Spells: Create tokens | 65 | 55 | 10 | 0 | open |
 | [F038](clusters/F038.md) | Spells: Return cards from graveyard to hand or library | 64 | 53 | 11 | 0 | open |
 | [F039](clusters/F039.md) | Creatures: destroy or exile one target, when it enters | 40 | 35 | 5 | 0 | open |
 | [F040](clusters/F040.md) | Creatures: buff a group, always on | 73 | 58 | 15 | 0 | open |
