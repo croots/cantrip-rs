@@ -1,17 +1,17 @@
 # Card sprint: every remaining card, by cluster
 
-The engine still lacks about 11,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
+The engine still lacks about 10,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 28 December 2026, from `main` at `2df2b91f95`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
+Lists made on 28 December 2026, from `main` at `9e900921e3`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 10,085 |
-| In an open pull request, or being written now | 2,557 |
-| **Free to claim** | **8,123 in 213 clusters** |
-| Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 156 |
+| Landed on `main` since | 10,773 |
+| In an open pull request, or being written now | 1,869 |
+| **Free to claim** | **8,122 in 213 clusters** |
+| Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
 - [How we work](#how-we-work)
@@ -319,7 +319,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 32 | 24 | 8 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 4 | 0 | 4 | 0 | leftovers |
 | F077 | Creatures: create tokens, when it dies | 0 | 0 | 0 | 0 | done |
-| [F078](clusters/F078.md) | Artifacts: deal damage | 36 | 30 | 6 | 0 | open |
+| [F078](clusters/F078.md) | Artifacts: deal damage | 35 | 29 | 6 | 0 | open |
 | F079 | Creatures: return permanents to hand, activated | 0 | 0 | 0 | 0 | done |
 | F080 | Auras on lands | 0 | 0 | 0 | 0 | done |
 | F081 | Enchantments: buff a group | 0 | 0 | 0 | 0 | done |
