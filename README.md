@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `04b6c5686b`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 11,148 |
-| In an open pull request, or being written now | 1,927 |
-| **Free to claim** | **7,689 in 212 clusters** |
+| In an open pull request, or being written now | 1,973 |
+| **Free to claim** | **7,643 in 212 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -110,7 +110,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T010](clusters/T010.md) | Tribal: Dragon | 41 | 30 | 11 | 0 | open |
 | [T011](clusters/T011.md) | Tribal: Ally | 57 | 47 | 10 | 0 | open |
 | [T012](clusters/T012.md) | Tribal: Vampire | 39 | 30 | 9 | 0 | open |
-| [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 34 | 23 | 11 | 0 | open |
+| [T013](clusters/T013.md) | Tribal: Rat, Squirrel, Spider, Insect, Cat and similar | 32 | 21 | 11 | 0 | open |
 | [T014](clusters/T014.md) | Tribal: Phyrexian, Myr, Golem, Construct, Thopter and similar | 24 | 13 | 11 | 0 | open |
 | [T015](clusters/T015.md) | Tribal: Soldier | 43 | 35 | 8 | 0 | open |
 | [T016](clusters/T016.md) | Tribal: Treefolk, Saproling, Fungus, Plant, Dryad and similar | 43 | 26 | 17 | 0 | open |
@@ -134,7 +134,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [T034](clusters/T034.md) | Tribal: Samurai, Snake, Fox, Monk, Shaman and similar | 9 | 7 | 2 | 0 | open |
 | [T035](clusters/T035.md) | Tribal: Cleric | 22 | 17 | 5 | 0 | open |
 | [T036](clusters/T036.md) | Tribal: Eldrazi, Drone | 8 | 5 | 3 | 0 | open |
-| [T037](clusters/T037.md) | Tribal: Serpent, Leviathan, Octopus, Kraken, Fish and similar | 11 | 8 | 3 | 0 | open |
+| [T037](clusters/T037.md) | Tribal: Serpent, Leviathan, Octopus, Kraken, Fish and similar | 10 | 8 | 2 | 0 | open |
 | [T038](clusters/T038.md) | Shrines | 9 | 7 | 2 | 0 | open |
 | [T039](clusters/T039.md) | Tribal: Dalek, Cyberman, Alien, Astartes, Tyranid and similar | 11 | 3 | 8 | 0 | open |
 | [T040](clusters/T040.md) | Tribal: Orc, Army, Goat | 2 | 1 | 1 | 0 | open |
@@ -148,7 +148,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [M003](clusters/M003.md) | Cycling (all kinds) | 18 | 10 | 8 | 0 | leftovers |
 | [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 33 | 18 | 15 | 0 | leftovers |
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 21 | 17 | 4 | 0 | leftovers |
-| [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 71 | 69 | 2 | 0 | open |
+| [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 28 | 27 | 1 | 0 | leftovers |
 | [M007](clusters/M007.md) | Flashback | 1 | 1 | 0 | 0 | leftovers |
 | [M008](clusters/M008.md) | Energy and rad counters | 4 | 1 | 3 | 0 | leftovers |
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 36 | 30 | 6 | 0 | open |
