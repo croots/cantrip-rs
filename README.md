@@ -1,16 +1,16 @@
 # Card sprint: every remaining card, by cluster
 
-The engine still lacks about 9,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
+The engine still lacks about 8,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 29 December 2026, from `main` at `7d3c3ee71e`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
+Lists made on 30 December 2026, from `main` at `23725d571d`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 12,206 |
-| In an open pull request, or being written now | 3,196 |
-| **Free to claim** | **5,362 in 196 clusters** |
+| Landed on `main` since | 12,875 |
+| In an open pull request, or being written now | 2,528 |
+| **Free to claim** | **5,361 in 196 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -231,7 +231,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M086 | Umbra armor | 0 | 0 | 0 | 0 | done |
 | M087 | Transformers: living metal, convert | 0 | – | – | – | **taken** (PR #4674) |
 | M088 | Prototype | 0 | 0 | 0 | 0 | done |
-| [M089](clusters/M089.md) | One-off mechanics, engine work first | 10 | 0 | 2 | 8 (Fateseal, Fortify, Rulebreaker) | open |
+| [M089](clusters/M089.md) | One-off mechanics, engine work first | 10 | 0 | 3 | 7 (Fateseal, Rulebreaker) | open |
 | M090 | One-off mechanics | 0 | 0 | 0 | 0 | done |
 | M091 | Champion | 0 | – | – | – | **taken** (PR #4658) |
 | M092 | Detain | 0 | – | – | – | **taken** (PR #4682) |
@@ -253,7 +253,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 72 | 57 | 15 | 0 | open |
 | [F010](clusters/F010.md) | Creatures: pump one creature, activated | 87 | 86 | 1 | 0 | open |
 | [F011](clusters/F011.md) | Creatures: put or move counters, on other triggers | 74 | 62 | 12 | 0 | open |
-| [F012](clusters/F012.md) | Lands: utility | 37 | 27 | 10 | 0 | leftovers |
+| [F012](clusters/F012.md) | Lands: utility | 36 | 26 | 10 | 0 | leftovers |
 | [F013](clusters/F013.md) | Enchantments: mixed small effects | 86 | 47 | 39 | 0 | open |
 | [F014](clusters/F014.md) | Creatures: grant abilities, activated | 127 | 119 | 8 | 0 | open |
 | [F015](clusters/F015.md) | Vehicles and vehicle support | 61 | 47 | 14 | 0 | open |
