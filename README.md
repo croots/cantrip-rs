@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `7d3c3ee71e`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 12,206 |
-| In an open pull request, or being written now | 3,156 |
-| **Free to claim** | **5,402 in 196 clusters** |
+| In an open pull request, or being written now | 3,196 |
+| **Free to claim** | **5,362 in 196 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -242,22 +242,22 @@ Many branches are open at once, and git merges some conflicts without a word int
 
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
-| [F001](clusters/F001.md) | Spells: Destroy or exile one target | 103 | 75 | 28 | 0 | open |
+| [F001](clusters/F001.md) | Spells: Destroy or exile one target | 84 | 61 | 23 | 0 | leftovers |
 | [F002](clusters/F002.md) | Spells: Deal damage | 152 | 134 | 18 | 0 | open |
 | [F003](clusters/F003.md) | Planeswalkers | 4 | 1 | 3 | 0 | leftovers |
-| [F004](clusters/F004.md) | Auras with triggers | 142 | 118 | 24 | 0 | open |
-| [F005](clusters/F005.md) | Spells: modal (choose one) | 103 | 77 | 26 | 0 | open |
+| [F004](clusters/F004.md) | Auras with triggers | 141 | 117 | 24 | 0 | open |
+| [F005](clusters/F005.md) | Spells: modal (choose one) | 95 | 69 | 26 | 0 | open |
 | [F006](clusters/F006.md) | Creatures: stop or force attacks, blocks, spells, always on | 168 | 148 | 20 | 0 | open |
 | [F007](clusters/F007.md) | Artifacts: mixed small effects | 75 | 49 | 26 | 0 | open |
 | [F008](clusters/F008.md) | Spells: Draw cards | 55 | 43 | 12 | 0 | open |
-| [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 73 | 58 | 15 | 0 | open |
+| [F009](clusters/F009.md) | Spells: Affect every creature or permanent at once | 72 | 57 | 15 | 0 | open |
 | [F010](clusters/F010.md) | Creatures: pump one creature, activated | 87 | 86 | 1 | 0 | open |
 | [F011](clusters/F011.md) | Creatures: put or move counters, on other triggers | 74 | 62 | 12 | 0 | open |
 | [F012](clusters/F012.md) | Lands: utility | 37 | 27 | 10 | 0 | leftovers |
 | [F013](clusters/F013.md) | Enchantments: mixed small effects | 86 | 47 | 39 | 0 | open |
 | [F014](clusters/F014.md) | Creatures: grant abilities, activated | 127 | 119 | 8 | 0 | open |
 | [F015](clusters/F015.md) | Vehicles and vehicle support | 61 | 47 | 14 | 0 | open |
-| [F016](clusters/F016.md) | Artifacts: mana rocks | 38 | 29 | 9 | 0 | open |
+| [F016](clusters/F016.md) | Artifacts: mana rocks | 37 | 28 | 9 | 0 | open |
 | [F017](clusters/F017.md) | Spells: Counter spells | 34 | 26 | 8 | 0 | leftovers |
 | [F018](clusters/F018.md) | Creatures: deal damage, activated | 91 | 83 | 8 | 0 | open |
 | [F019](clusters/F019.md) | Auras: lock down, shrink or steal | 101 | 88 | 13 | 0 | open |
@@ -268,19 +268,19 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F024](clusters/F024.md) | Creatures: put or move counters, always on | 64 | 50 | 14 | 0 | open |
 | [F025](clusters/F025.md) | Equipment: stats and keywords | 43 | 34 | 9 | 0 | open |
 | [F026](clusters/F026.md) | Spells: Return permanents to hand | 62 | 54 | 8 | 0 | open |
-| [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 35 | 24 | 11 | 0 | open |
-| [F028](clusters/F028.md) | Equipment and Aura support | 56 | 40 | 16 | 0 | open |
+| [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 30 | 21 | 9 | 0 | open |
+| [F028](clusters/F028.md) | Equipment and Aura support | 55 | 40 | 15 | 0 | open |
 | [F029](clusters/F029.md) | Choose a colour | 42 | 34 | 8 | 0 | open |
 | [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 27 | 22 | 5 | 0 | open |
-| [F031](clusters/F031.md) | Creatures: put or move counters, activated | 49 | 38 | 11 | 0 | open |
+| [F031](clusters/F031.md) | Creatures: put or move counters, activated | 48 | 38 | 10 | 0 | open |
 | [F032](clusters/F032.md) | Creatures: grant abilities, always on | 67 | 42 | 25 | 0 | open |
 | [F033](clusters/F033.md) | Creatures: pump one creature, always on | 94 | 90 | 4 | 0 | open |
 | [F034](clusters/F034.md) | Commander matters | 23 | 18 | 5 | 0 | leftovers |
 | F035 | Spells: Pump one creature | 0 | – | – | – | **taken** (PR #4740) |
 | [F036](clusters/F036.md) | Creatures: create tokens, on other triggers | 36 | 28 | 8 | 0 | open |
 | [F037](clusters/F037.md) | Spells: Create tokens | 52 | 46 | 6 | 0 | open |
-| [F038](clusters/F038.md) | Spells: Return cards from graveyard to hand or library | 54 | 43 | 11 | 0 | open |
-| [F039](clusters/F039.md) | Creatures: destroy or exile one target, when it enters | 29 | 25 | 4 | 0 | open |
+| [F038](clusters/F038.md) | Spells: Return cards from graveyard to hand or library | 53 | 42 | 11 | 0 | open |
+| [F039](clusters/F039.md) | Creatures: destroy or exile one target, when it enters | 28 | 24 | 4 | 0 | open |
 | [F040](clusters/F040.md) | Creatures: buff a group, always on | 55 | 45 | 10 | 0 | open |
 | [F041](clusters/F041.md) | Creatures: change what things cost, always on | 46 | 41 | 5 | 0 | open |
 | [F042](clusters/F042.md) | Auras with activated or granted abilities | 52 | 49 | 3 | 0 | open |
@@ -473,7 +473,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F229](clusters/F229.md) | Creatures: drawbacks: sacrifice it unless, sacrifice when, mixed timing | 11 | 7 | 4 | 0 | open |
 | F230 | Lands: fetching | 0 | 0 | 0 | 0 | done |
 | [F231](clusters/F231.md) | Spells: Put cards from hand onto the battlefield | 9 | 6 | 3 | 0 | open |
-| [F232](clusters/F232.md) | Creatures: destroy or exile one target, mixed timing | 7 | 3 | 4 | 0 | open |
+| [F232](clusters/F232.md) | Creatures: destroy or exile one target, mixed timing | 6 | 3 | 3 | 0 | open |
 | [F233](clusters/F233.md) | Spells: Animate or change types and colours | 10 | 8 | 2 | 0 | open |
 | [F234](clusters/F234.md) | Spells: Doubling and replacement effects | 2 | 2 | 0 | 0 | leftovers |
 | [F235](clusters/F235.md) | Spells: Change what things cost | 5 | 5 | 0 | 0 | open |
