@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `7058d9b20f`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 11,983 |
-| In an open pull request, or being written now | 2,418 |
-| **Free to claim** | **6,363 in 206 clusters** |
+| In an open pull request, or being written now | 2,459 |
+| **Free to claim** | **6,322 in 203 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -143,25 +143,25 @@ Many branches are open at once, and git merges some conflicts without a word int
 
 | ID | Cluster | Left | Straightforward | Harder | Engine first | Status |
 |---|---|---|---|---|---|---|
-| [M001](clusters/M001.md) | Kicker and multikicker | 101 | 76 | 25 | 0 | open |
+| [M001](clusters/M001.md) | Kicker and multikicker | 97 | 72 | 25 | 0 | open |
 | [M002](clusters/M002.md) | Double-faced and flip cards | 62 | 44 | 18 | 0 | open |
 | [M003](clusters/M003.md) | Cycling (all kinds) | 17 | 10 | 7 | 0 | leftovers |
 | [M004](clusters/M004.md) | Clue, Food, Blood, Map, Powerstone tokens | 27 | 13 | 14 | 0 | leftovers |
 | [M005](clusters/M005.md) | Face-down: morph, megamorph, disguise, manifest, cloak | 18 | 14 | 4 | 0 | leftovers |
-| [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 26 | 25 | 1 | 0 | leftovers |
+| [M006](clusters/M006.md) | Graveyard-count conditions: threshold, delirium, undergrowth, spell mastery | 23 | 22 | 1 | 0 | leftovers |
 | [M007](clusters/M007.md) | Flashback | 1 | 1 | 0 | 0 | leftovers |
 | [M008](clusters/M008.md) | Energy and rad counters | 3 | 1 | 2 | 0 | leftovers |
 | [M009](clusters/M009.md) | Poison: toxic, corrupted, infect, proliferate | 34 | 29 | 5 | 0 | open |
-| [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 55 | 43 | 12 | 0 | open |
+| [M010](clusters/M010.md) | Hellbent, domain, chroma, fateful hour, lieutenant, addendum (counted or gated bonuses) | 45 | 33 | 12 | 0 | open |
 | [M011](clusters/M011.md) | Bloodthirst, renown, monstrosity, tribute, bolster, support (one-time growth) | 8 | 0 | 8 | 0 | leftovers |
-| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 8 | 3 | 5 | 0 | leftovers |
+| [M012](clusters/M012.md) | Graft, modular, evolve, adapt, outlast, fabricate (counter bodies) | 7 | 2 | 5 | 0 | leftovers |
 | M013 | Annihilator, ingest, devoid (Eldrazi) | 0 | 0 | 0 | 0 | done |
-| [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 40 | 34 | 6 | 0 | open |
-| [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 11 | 7 | 4 | 0 | leftovers |
+| [M014](clusters/M014.md) | Attack-group conditions: battalion, pack tactics, raid, formidable, ferocious, coven | 36 | 30 | 6 | 0 | open |
+| [M015](clusters/M015.md) | Rally, cohort, alliance, landfall | 8 | 4 | 4 | 0 | leftovers |
 | [M016](clusters/M016.md) | Convoke, assist, delve, undaunted, offering (cost helpers) | 8 | 4 | 4 | 0 | leftovers |
 | [M017](clusters/M017.md) | Sagas | 29 | 10 | 19 | 0 | open |
 | [M018](clusters/M018.md) | Heroic, inspired, radiance | 3 | 2 | 1 | 0 | leftovers |
-| [M019](clusters/M019.md) | Combat keywords: flanking, provoke, rampage, melee, myriad, battle cry, dethrone, exalted | 29 | 24 | 5 | 0 | open |
+| [M019](clusters/M019.md) | Combat keywords: flanking, provoke, rampage, melee, myriad, battle cry, dethrone, exalted | 24 | 19 | 5 | 0 | open |
 | [M020](clusters/M020.md) | Vanishing, fading, echo, cumulative upkeep | 3 | 3 | 0 | 0 | leftovers |
 | M021 | Spell-copy keywords: replicate, conspire, casualty, demonstrate, storm, cipher | 0 | 0 | 0 | 0 | done |
 | [M022](clusters/M022.md) | Dice | 15 | 3 | 12 | 0 | leftovers |
@@ -176,7 +176,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M031 | Evasion keywords: shadow, horsemanship, skulk, unleash, riot | 0 | 0 | 0 | 0 | done |
 | M032 | Monarch and initiative | 0 | 0 | 0 | 0 | done |
 | M033 | Adventures | 0 | 0 | 0 | 0 | done |
-| [M034](clusters/M034.md) | Madness | 1 | 1 | 0 | 0 | leftovers |
+| M034 | Madness | 0 | 0 | 0 | 0 | done |
 | [M035](clusters/M035.md) | Partner with pairs | 1 | 0 | 1 | 0 | leftovers |
 | [M036](clusters/M036.md) | Coin flips | 1 | 1 | 0 | 0 | leftovers |
 | [M037](clusters/M037.md) | Hideaway, imprint, learn | 1 | 0 | 1 | 0 | leftovers |
@@ -189,7 +189,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M044 | Bestow | 0 | 0 | 0 | 0 | done |
 | [M045](clusters/M045.md) | Foretell | 1 | 0 | 1 | 0 | leftovers |
 | [M046](clusters/M046.md) | Living weapon, For Mirrodin!, reconfigure | 1 | 1 | 0 | 0 | leftovers |
-| [M047](clusters/M047.md) | Morbid and revolt | 1 | 1 | 0 | 0 | leftovers |
+| M047 | Morbid and revolt | 0 | 0 | 0 | 0 | done |
 | [M048](clusters/M048.md) | Fuse and aftermath split cards | 1 | 1 | 0 | 0 | leftovers |
 | M049 | Venture into the dungeon | 0 | 0 | 0 | 0 | done |
 | M050 | Buyback | 0 | 0 | 0 | 0 | done |
@@ -199,7 +199,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M054 | Persist, undying, wither | 0 | 0 | 0 | 0 | done |
 | M055 | Daybound | 0 | 0 | 0 | 0 | done |
 | M056 | Mutate | 0 | 0 | 0 | 0 | done |
-| [M057](clusters/M057.md) | Constellation | 1 | 1 | 0 | 0 | leftovers |
+| M057 | Constellation | 0 | 0 | 0 | 0 | done |
 | M058 | Exert | 0 | 0 | 0 | 0 | done |
 | M059 | Afterlife, afflict, soulshift, haunt | 0 | 0 | 0 | 0 | done |
 | M060 | Clash and kinship | 0 | 0 | 0 | 0 | done |
@@ -297,7 +297,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F053](clusters/F053.md) | Spells: Discard and hand attack | 33 | 28 | 5 | 0 | open |
 | [F054](clusters/F054.md) | Spells: Make a player sacrifice | 52 | 45 | 7 | 0 | open |
 | [F055](clusters/F055.md) | Creatures: create tokens, activated | 41 | 33 | 8 | 0 | open |
-| [F056](clusters/F056.md) | Creatures: put or move counters, when it enters | 52 | 34 | 18 | 0 | open |
+| [F056](clusters/F056.md) | Creatures: put or move counters, when it enters | 47 | 29 | 18 | 0 | open |
 | [F057](clusters/F057.md) | Spells: Return creatures from graveyard to battlefield | 40 | 34 | 6 | 0 | open |
 | [F058](clusters/F058.md) | Creatures: draw cards, activated | 24 | 17 | 7 | 0 | open |
 | [F059](clusters/F059.md) | Lands: mana only | 3 | 3 | 0 | 0 | leftovers |
@@ -314,7 +314,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F070](clusters/F070.md) | Spells: Tap, untap, freeze | 38 | 31 | 7 | 0 | open |
 | [F071](clusters/F071.md) | Spells: Prevent or redirect damage | 17 | 14 | 3 | 0 | open |
 | [F072](clusters/F072.md) | Creatures: prevent or redirect damage, activated | 5 | 4 | 1 | 0 | leftovers |
-| [F073](clusters/F073.md) | Artifacts: put or move counters | 40 | 24 | 16 | 0 | open |
+| [F073](clusters/F073.md) | Artifacts: put or move counters | 37 | 21 | 16 | 0 | open |
 | [F074](clusters/F074.md) | Spells: Fight or bite | 39 | 39 | 0 | 0 | open |
 | [F075](clusters/F075.md) | Creatures: life loss and drain, mixed timing | 26 | 18 | 8 | 0 | open |
 | [F076](clusters/F076.md) | Creatures: gain or exchange control | 3 | 0 | 3 | 0 | leftovers |
