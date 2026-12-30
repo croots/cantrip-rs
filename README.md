@@ -3,13 +3,13 @@
 The engine still lacks about 9,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 29 December 2026, from `main` at `7058d9b20f`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
+Lists made on 29 December 2026, from `main` at `7d3c3ee71e`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 11,983 |
-| In an open pull request, or being written now | 2,597 |
+| Landed on `main` since | 12,206 |
+| In an open pull request, or being written now | 2,374 |
 | **Free to claim** | **6,184 in 199 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
