@@ -1,16 +1,16 @@
 # Card sprint: every remaining card, by cluster
 
-The engine still lacks about 8,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
+The engine still lacks about 7,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 30 December 2026, from `main` at `23725d571d`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
+Lists made on 30 December 2026, from `main` at `18f5bcc2ee`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 12,875 |
-| In an open pull request, or being written now | 2,567 |
-| **Free to claim** | **5,322 in 193 clusters** |
+| Landed on `main` since | 13,540 |
+| In an open pull request, or being written now | 1,903 |
+| **Free to claim** | **5,321 in 193 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -231,7 +231,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M086 | Umbra armor | 0 | 0 | 0 | 0 | done |
 | M087 | Transformers: living metal, convert | 0 | – | – | – | **taken** (PR #4674) |
 | M088 | Prototype | 0 | 0 | 0 | 0 | done |
-| [M089](clusters/M089.md) | One-off mechanics, engine work first | 10 | 0 | 3 | 7 (Fateseal, Rulebreaker) | open |
+| [M089](clusters/M089.md) | One-off mechanics, engine work first | 10 | 0 | 9 | 1 (Fateseal) | open |
 | M090 | One-off mechanics | 0 | 0 | 0 | 0 | done |
 | M091 | Champion | 0 | – | – | – | **taken** (PR #4658) |
 | M092 | Detain | 0 | – | – | – | **taken** (PR #4682) |
@@ -417,7 +417,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | F173 | Creatures: look at or play cards from the library top, always on | 2 | – | – | – | **taken** (PR #4742) |
 | F174 | Creatures: drawbacks: sacrifice it unless, sacrifice when, when it enters | 0 | 0 | 0 | 0 | done |
 | F175 | Creatures: return permanents to hand, mixed timing | 0 | – | – | – | **taken** (PR #4696) |
-| F176 | Enchantments: stop or force attacks, blocks, spells | 1 | – | – | – | **taken** (PR #4712) |
+| F176 | Enchantments: stop or force attacks, blocks, spells | 0 | – | – | – | **taken** (PR #4712) |
 | [F177](clusters/F177.md) | Creatures: life loss and drain, when it enters | 1 | 0 | 1 | 0 | leftovers |
 | F178 | Enchantments: return permanents to hand | 0 | – | – | – | **taken** (PR #4754) |
 | F179 | Creatures: destroy or exile one target, on damage | 0 | – | – | – | **taken** (PR #4755) |
@@ -456,7 +456,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F212](clusters/F212.md) | Creatures: put or move counters, when it dies | 1 | 0 | 1 | 0 | leftovers |
 | [F213](clusters/F213.md) | Enchantments: discard and hand attack | 8 | 5 | 3 | 0 | open |
 | [F214](clusters/F214.md) | Creatures: copy spells, permanents, tokens, always on | 1 | 0 | 1 | 0 | leftovers |
-| [F215](clusters/F215.md) | Artifacts: grant abilities | 10 | 6 | 4 | 0 | open |
+| [F215](clusters/F215.md) | Artifacts: grant abilities | 9 | 5 | 4 | 0 | open |
 | [F216](clusters/F216.md) | Spells: Grant abilities | 1 | 0 | 1 | 0 | leftovers |
 | F217 | Lands: creature lands | 0 | 0 | 0 | 0 | done |
 | [F218](clusters/F218.md) | Creatures: add mana, on other triggers | 8 | 5 | 3 | 0 | open |
