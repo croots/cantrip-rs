@@ -3,14 +3,14 @@
 The engine still lacks about 7,000 cards. We sorted them into groups of cards that work alike, so that one person or one agent can write a
 whole group with the same few helpers. This page says how to take a group, how we work, and what is left.
 
-Lists made on 30 December 2026, from `main` at `18f5bcc2ee`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
+Lists made on 30 December 2026, from `main` at `aed0bcc1fd`. Claims are made on [the sprint issue](https://github.com/cantrip-rs/cantrip-rs/issues/4406): **the comments there are always newer than the tables here.**
 
 | | Cards |
 |---|---|
 | Sorted on 21 December | 20,921 |
-| Landed on `main` since | 13,540 |
-| In an open pull request, or being written now | 1,903 |
-| **Free to claim** | **5,321 in 193 clusters** |
+| Landed on `main` since | 13,624 |
+| In an open pull request, or being written now | 1,820 |
+| **Free to claim** | **5,320 in 193 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -307,7 +307,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F063](clusters/F063.md) | Spells: Life loss and drain | 24 | 17 | 7 | 0 | open |
 | [F064](clusters/F064.md) | Spells: Gain life | 12 | 7 | 5 | 0 | leftovers |
 | F065 | Creatures: tap, untap, freeze, activated | 0 | – | – | – | **taken** (PR #4811) |
-| [F066](clusters/F066.md) | Creatures: unusual effects, always on | 31 | 20 | 11 | 0 | open |
+| [F066](clusters/F066.md) | Creatures: unusual effects, always on | 30 | 20 | 10 | 0 | open |
 | [F067](clusters/F067.md) | Creatures: copy spells, permanents, tokens, on other triggers | 4 | 0 | 4 | 0 | leftovers |
 | [F068](clusters/F068.md) | Auras on other things | 39 | 32 | 7 | 0 | open |
 | F069 | Spells: Gain or exchange control | 0 | 0 | 0 | 0 | done |
