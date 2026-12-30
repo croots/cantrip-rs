@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `7d3c3ee71e`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 12,206 |
-| In an open pull request, or being written now | 3,106 |
-| **Free to claim** | **5,452 in 196 clusters** |
+| In an open pull request, or being written now | 3,116 |
+| **Free to claim** | **5,442 in 196 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -290,7 +290,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F046](clusters/F046.md) | Creatures: search a library, when it enters | 20 | 18 | 2 | 0 | open |
 | [F047](clusters/F047.md) | Creatures: mill and graveyard hate, mixed timing | 26 | 18 | 8 | 0 | open |
 | [F048](clusters/F048.md) | Creatures: size that counts something, always on | 45 | 40 | 5 | 0 | open |
-| [F049](clusters/F049.md) | Creatures: animate or change types and colours, activated | 63 | 31 | 32 | 0 | open |
+| [F049](clusters/F049.md) | Creatures: animate or change types and colours, activated | 53 | 31 | 22 | 0 | open |
 | [F050](clusters/F050.md) | Spells: Put or move counters | 31 | 27 | 4 | 0 | open |
 | F051 | Creatures: return permanents to hand, when it enters | 0 | – | – | – | **taken** (PR #4708) |
 | [F052](clusters/F052.md) | Creatures: create tokens, when it enters | 41 | 39 | 2 | 0 | open |
