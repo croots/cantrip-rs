@@ -9,8 +9,8 @@ Lists made on 29 December 2026, from `main` at `7d3c3ee71e`. Claims are made on 
 |---|---|
 | Sorted on 21 December | 20,921 |
 | Landed on `main` since | 12,206 |
-| In an open pull request, or being written now | 2,812 |
-| **Free to claim** | **5,746 in 198 clusters** |
+| In an open pull request, or being written now | 2,845 |
+| **Free to claim** | **5,713 in 198 clusters** |
 | Set aside, not part of the sprint (stickers, attractions, conspiracies, draft and ante cards) | 157 |
 
 - [Claim a cluster](#claim-a-cluster)
@@ -166,7 +166,7 @@ Many branches are open at once, and git merges some conflicts without a word int
 | M021 | Spell-copy keywords: replicate, conspire, casualty, demonstrate, storm, cipher | 0 | 0 | 0 | 0 | done |
 | [M022](clusters/M022.md) | Dice | 13 | 3 | 10 | 0 | leftovers |
 | M023 | Modal cost keywords: entwine, escalate, overload, cleave, strive | 0 | 0 | 0 | 0 | done |
-| [M024](clusters/M024.md) | Improvise, affinity, metalcraft | 10 | 9 | 1 | 0 | leftovers |
+| [M024](clusters/M024.md) | Improvise, affinity, metalcraft | 7 | 6 | 1 | 0 | leftovers |
 | [M025](clusters/M025.md) | Snow | 1 | 1 | 0 | 0 | leftovers |
 | M026 | Hand-ability keywords: bloodrush, reinforce, forecast, transmute, channel, grandeur | 0 | 0 | 0 | 0 | done |
 | [M027](clusters/M027.md) | Prowl, freerunning, spectacle, surge (alternative costs) | 2 | 1 | 1 | 0 | leftovers |
@@ -256,20 +256,20 @@ Many branches are open at once, and git merges some conflicts without a word int
 | [F012](clusters/F012.md) | Lands: utility | 37 | 27 | 10 | 0 | leftovers |
 | [F013](clusters/F013.md) | Enchantments: mixed small effects | 98 | 58 | 40 | 0 | open |
 | [F014](clusters/F014.md) | Creatures: grant abilities, activated | 127 | 119 | 8 | 0 | open |
-| [F015](clusters/F015.md) | Vehicles and vehicle support | 63 | 49 | 14 | 0 | open |
+| [F015](clusters/F015.md) | Vehicles and vehicle support | 61 | 47 | 14 | 0 | open |
 | [F016](clusters/F016.md) | Artifacts: mana rocks | 40 | 31 | 9 | 0 | open |
 | [F017](clusters/F017.md) | Spells: Counter spells | 40 | 32 | 8 | 0 | open |
 | [F018](clusters/F018.md) | Creatures: deal damage, activated | 92 | 84 | 8 | 0 | open |
 | [F019](clusters/F019.md) | Auras: lock down, shrink or steal | 101 | 88 | 13 | 0 | open |
 | [F020](clusters/F020.md) | Legendary and historic matter | 55 | 48 | 7 | 0 | open |
 | [F021](clusters/F021.md) | Auras: buffs and keywords | 99 | 89 | 10 | 0 | open |
-| [F022](clusters/F022.md) | Equipment with triggers | 70 | 56 | 14 | 0 | open |
+| [F022](clusters/F022.md) | Equipment with triggers | 59 | 45 | 14 | 0 | open |
 | [F023](clusters/F023.md) | Spells: Search a library | 49 | 37 | 12 | 0 | open |
 | [F024](clusters/F024.md) | Creatures: put or move counters, always on | 64 | 50 | 14 | 0 | open |
-| [F025](clusters/F025.md) | Equipment: stats and keywords | 46 | 37 | 9 | 0 | open |
+| [F025](clusters/F025.md) | Equipment: stats and keywords | 43 | 34 | 9 | 0 | open |
 | [F026](clusters/F026.md) | Spells: Return permanents to hand | 62 | 54 | 8 | 0 | open |
 | [F027](clusters/F027.md) | Creatures: destroy or exile one target, activated | 35 | 24 | 11 | 0 | open |
-| [F028](clusters/F028.md) | Equipment and Aura support | 70 | 54 | 16 | 0 | open |
+| [F028](clusters/F028.md) | Equipment and Aura support | 56 | 40 | 16 | 0 | open |
 | [F029](clusters/F029.md) | Choose a colour | 46 | 37 | 9 | 0 | open |
 | [F030](clusters/F030.md) | Creatures: draw cards, on other triggers | 28 | 23 | 5 | 0 | open |
 | [F031](clusters/F031.md) | Creatures: put or move counters, activated | 49 | 38 | 11 | 0 | open |
